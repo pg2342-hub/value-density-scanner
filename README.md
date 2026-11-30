@@ -28,7 +28,7 @@ value density  = net / loop cost
 | Emailed order entry | 8 | 0 | 4.9x | $10,546 |
 | AP invoice match | 8 | 0 | 4.9x | $8,685 |
 
-With no wrong answers on the sample, the order comes from the minutes each item takes today, which is an assumption. The quote-request pilot: 84 of 84 agent-handled requests right over four weeks (21 a week, the other 9 priced by the portal), no wrong quotes, value density 6.0x in week 1, 6.5x in week 2 and 6.9x from week 3 as the part-number table learned from staff corrections; HOLD in week 1, WIDEN from week 2. The pilot sits below the scan's 8.8x because its mix includes requests a person still handles (unmapped part numbers, descriptions that fit more than one item, items not in the catalog).
+With no wrong answers on the sample, the order comes from the minutes each item takes today, which is an assumption. The quote-request pilot: 84 of 84 agent-handled requests right over four weeks (21 a week, the other 9 priced by the portal), no wrong quotes, value density 6.0x in week 1, 6.5x in week 2 and 6.9x from week 3 as the part-number table learned from staff corrections; HOLD in week 1, WIDEN from week 2 (the plan makes the widen call at week 4, after two passing weeks). The pilot sits below the scan's 8.8x because its mix includes requests a person still handles (unmapped part numbers, descriptions that fit more than one item, items not in the catalog).
 
 Items rules already handle today count on neither side. A pilot week passes when no wrong quote reaches review and at least 85% of proposals are approved as is; two passing weeks in a row move the decision from HOLD to WIDEN (clean quotes go out without waiting for review). All of this is in `data/company.json` and `vdscan/value.py`.
 

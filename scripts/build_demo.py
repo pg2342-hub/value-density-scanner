@@ -159,7 +159,7 @@ function legend(){
 }
 function kpis(m, extra){
   document.getElementById("kpis").innerHTML = [
-    [m.value_density===null?"n/a":m.value_density+"x","value density: net per dollar of loop cost"],
+    [m.value_density===null?"n/a":m.value_density.toFixed(1)+"x","value density: net per dollar of loop cost"],
     [usd(m.net_usd),"net verified improvement a month"],
     [m.hours_today+" h","staff hours a month today on these items"],
     [m.hours_after+" h", "staff hours a month with the agent, review included"],
@@ -190,7 +190,7 @@ function render(){
     vis.innerHTML=`<div class="tiles">${S.ranking.map((k,i)=>{const w=S.workflows[k],m=w.monthly;
       return `<button type="button" class="tile" data-w="${k}" aria-expanded="${sel==k}" aria-controls="detail">
       <span class="top"><span class="name">${L[k]}</span><span class="rank">#${i+1}</span></span>
-      <span class="dens"><b>${m.value_density===null?"n/a":m.value_density+"x"}</b> <span>value density</span></span>
+      <span class="dens"><b>${m.value_density===null?"n/a":m.value_density.toFixed(1)+"x"}</b> <span>value density</span></span>
       <span class="sub">${usd(m.net_usd)} net a month, ${m.hours_today} to ${m.hours_after} staff hours</span>
       <span class="mini" aria-hidden="true">${w.cases.map(c=>`<i class="cell ${cellClass(c)}"></i>`).join("")}</span></button>`;}).join("")}</div>`;
     vis.querySelectorAll(".tile").forEach(b=>b.addEventListener("click",()=>{sel=sel==b.dataset.w?null:b.dataset.w; render();}));
@@ -230,7 +230,7 @@ function chart(){
   W.forEach((x,i)=>{const m=x.monthly, x0=pad+i*(bw+gap), cost=m.verification_usd+m.model_usd+m.risk_usd;
     s+=`<rect x="${x0}" y="${y(m.gross_usd)}" width="${bw}" height="${y(0)-y(m.gross_usd)}" fill="var(--green-wash)" stroke="var(--green)"/>`;
     s+=`<rect x="${x0}" y="${y(cost)}" width="${bw}" height="${y(0)-y(cost)}" fill="var(--ink)"/>`;
-    s+=`<text class="big" x="${x0+bw/2}" y="${y(m.gross_usd)-8}" text-anchor="middle">${m.value_density}x</text>`;
+    s+=`<text class="big" x="${x0+bw/2}" y="${y(m.gross_usd)-8}" text-anchor="middle">${m.value_density.toFixed(1)}x</text>`;
     s+=`<text x="${x0+bw/2}" y="${y(0)+16}" text-anchor="middle">Week ${x.week}</text>`;
     s+=`<text x="${x0+bw/2}" y="${y(0)+31}" text-anchor="middle">${usd(m.net_usd)} net</text>`;});
   s+=`</svg>`;
@@ -292,7 +292,8 @@ def build(results: Path) -> str:
         "labels": LABELS,
         "kinds": KINDS,
         "gate": cfg["pilot_gate"],
-        "assume": f"Loaded wage ${cfg['labor']['loaded_hourly_usd']:.2f} an hour ({cfg['labor']['basis']}) "
+        "assume": f"Quote requests use a loaded wage of ${cfg['workflows']['quotes']['loaded_hourly_usd']:.2f} an hour "
+        f"({cfg['workflows']['quotes']['basis'].split('. ')[0]}); each workflow's wage is in data/company.json. "
         f"Review takes {a['review_min_per_item']:g} minute per proposal and catches {round(a['review_catch_rate'] * 100)}% of wrong ones "
         "(assumptions a pilot measures in week one). Volumes, minutes and error costs per workflow, with sources, are in data/company.json.",
         "datanote": "All customers, prices, quote requests and cases are synthetic and seeded. Wages come from BLS; volumes, minutes and error "
