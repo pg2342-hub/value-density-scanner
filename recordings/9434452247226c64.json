@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C020\", \"applications\": [{\"invoice\": \"INV-119214\", \"amount\": 3104.24}, {\"invoice\": \"INV-119217\", \"amount\": 2472.01}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Parent Ironbridge Transport Co paid C020's two open November invoices, which total exactly 5,576.25.\"}",
+ "input_tokens": 6101,
+ "output_tokens": 215,
+ "cost_usd": 0.0287,
+ "latency_s": 2.93
+}

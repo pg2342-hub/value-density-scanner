@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C012\", \"applications\": [{\"invoice\": \"INV-133338\", \"amount\": 15908.51}], \"deductions\": [{\"invoice\": \"INV-133338\", \"amount\": 599.80, \"code\": \"FREIGHT\"}], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Remittance names open invoice INV-133338 (16,508.31); payment of 15,908.51 plus deduction ALW4 of 599.80 ties exactly, and ALW4 maps to FREIGHT for C012.\"}",
+ "input_tokens": 6211,
+ "output_tokens": 254,
+ "cost_usd": 0.02992,
+ "latency_s": 2.45
+}

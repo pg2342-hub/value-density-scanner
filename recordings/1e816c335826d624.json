@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "```json\n{\"lines\": [], \"needs_review\": true, \"reason\": \"The order asks for 10 boxes of nitrile gloves without a size, which could be GL-NIT-L (large) or GL-NIT-M (medium), so the size needs confirming.\"}\n```",
+ "input_tokens": 771,
+ "output_tokens": 118,
+ "cost_usd": 0.00544,
+ "latency_s": 1.42
+}

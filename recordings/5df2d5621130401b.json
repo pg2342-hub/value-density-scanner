@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C016\", \"applications\": [{\"invoice\": \"INV-134225\", \"amount\": 5990.76}, {\"invoice\": \"INV-134155\", \"amount\": 16712.10}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"The remittance cites POs 41544 and 58521, which match open C016 invoices INV-134225 (5,990.76) and INV-134155 (16,712.10), and these total exactly 22,702.86.\"}",
+ "input_tokens": 6209,
+ "output_tokens": 223,
+ "cost_usd": 0.0293,
+ "latency_s": 2.11
+}

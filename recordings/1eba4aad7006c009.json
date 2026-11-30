@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C017\", \"applications\": [{\"invoice\": \"INV-126489\", \"amount\": 1616.43}], \"deductions\": [{\"invoice\": \"INV-126489\", \"amount\": 232.91, \"code\": \"DAMAGED\"}], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Hartwell paid INV-126489 (open 1,849.34) and deducted 232.91 for damaged cartons, which accounts for the full balance.\"}",
+ "input_tokens": 6569,
+ "output_tokens": 240,
+ "cost_usd": 0.03108,
+ "latency_s": 2.62
+}

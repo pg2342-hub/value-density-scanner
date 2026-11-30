@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C011\", \"applications\": [{\"invoice\": \"INV-109530\", \"amount\": 2448.82}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"The remittance cites INV-105930, which does not exist; this looks like a transposition of INV-109530, Summit Cold Storage's open invoice for exactly 2,448.82.\"}",
+ "input_tokens": 5949,
+ "output_tokens": 308,
+ "cost_usd": 0.02996,
+ "latency_s": 3.87
+}

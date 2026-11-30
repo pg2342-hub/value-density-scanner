@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C003\", \"applications\": [{\"invoice\": \"INV-116243\", \"amount\": 5189.13}], \"deductions\": [{\"invoice\": \"INV-116243\", \"amount\": 695.09, \"code\": \"PRICING\"}], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Kessler paid INV-116243 (open 5,884.22) short by 695.09, and its code DC-17 maps to PRICING, so the invoice ties exactly.\"}",
+ "input_tokens": 6105,
+ "output_tokens": 231,
+ "cost_usd": 0.02904,
+ "latency_s": 2.23
+}

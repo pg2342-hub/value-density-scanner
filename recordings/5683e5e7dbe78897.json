@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"lines\": [{\"sku\": \"BV-050-BR\", \"qty\": 12}, {\"sku\": \"GL-NIT-L\", \"qty\": 4}], \"needs_review\": false, \"reason\": \"Both items match catalog descriptions exactly and map to one SKU each.\"}",
+ "input_tokens": 799,
+ "output_tokens": 197,
+ "cost_usd": 0.00714,
+ "latency_s": 1.94
+}

@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"lines\": [{\"sku\": \"BR-6206-2RS\", \"unit_price\": 6.96}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"List 8.40 less the 10% quantity break (7.56) and the 8% tier A discount gives 6.96, above the 5.88 floor; no extra discount was requested.\"}",
+ "input_tokens": 798,
+ "output_tokens": 226,
+ "cost_usd": 0.00771,
+ "latency_s": 2.05
+}

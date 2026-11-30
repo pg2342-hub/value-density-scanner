@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C015\", \"applications\": [{\"invoice\": \"INV-118300\", \"amount\": 2430.60}, {\"invoice\": \"INV-118345\", \"amount\": 15626.69}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"The remittance cites POs PO10217 and 84191, which match Lowell Plastics invoices INV-118300 (2,430.60) and INV-118345 (15,626.69), and these total exactly 18,057.29.\"}",
+ "input_tokens": 6101,
+ "output_tokens": 231,
+ "cost_usd": 0.02902,
+ "latency_s": 2.17
+}

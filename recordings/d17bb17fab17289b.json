@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C009\", \"applications\": [], \"deductions\": [], \"on_account\": 13757.99, \"needs_review\": true, \"reason\": \"The remittance names INV-125241 for $13,757.99, but that invoice was already paid in full in the last 60 days and no open Tri-County invoice matches, so this may be a duplicate payment and is held on account for review.\"}",
+ "input_tokens": 6553,
+ "output_tokens": 287,
+ "cost_usd": 0.03195,
+ "latency_s": 2.79
+}

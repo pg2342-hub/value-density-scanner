@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C019\", \"applications\": [{\"invoice\": \"INV-110794\", \"amount\": 3488.55}, {\"invoice\": \"INV-110799\", \"amount\": 17058.33}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"The two POs in the remittance (PO54407 and P49679) match Quarry Road Aggregates' open invoices, which sum exactly to the 20,546.88 payment.\"}",
+ "input_tokens": 5959,
+ "output_tokens": 209,
+ "cost_usd": 0.02802,
+ "latency_s": 2.11
+}

@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C019\", \"applications\": [{\"invoice\": \"INV-134686\", \"amount\": 11838.34}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Remittance cites INV-143686, which does not exist; it is a digit transposition of open C019 invoice INV-134686, whose amount ties exactly at 11,838.34.\"}",
+ "input_tokens": 6205,
+ "output_tokens": 319,
+ "cost_usd": 0.0312,
+ "latency_s": 3.44
+}

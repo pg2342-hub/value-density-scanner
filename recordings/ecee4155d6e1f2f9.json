@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C003\", \"applications\": [{\"invoice\": \"INV-100441\", \"amount\": 4270.27}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"The remittance cites INV-100414, which does not exist, so it was matched to Kessler's open INV-100441 (transposed digits), whose open amount ties exactly at 4,270.27.\"}",
+ "input_tokens": 6261,
+ "output_tokens": 329,
+ "cost_usd": 0.03162,
+ "latency_s": 3.79
+}

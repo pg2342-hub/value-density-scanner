@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C020\", \"applications\": [{\"invoice\": \"INV-110992\", \"amount\": 10582.69}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Remittance PO 89576 matches open invoice INV-110992 for Ironbridge Railcar (C020), and the amount ties exactly at 10,582.69.\"}",
+ "input_tokens": 5950,
+ "output_tokens": 183,
+ "cost_usd": 0.02746,
+ "latency_s": 1.76
+}

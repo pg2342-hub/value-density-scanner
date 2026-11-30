@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"lines\": [{\"sku\": \"TP-PTFE-12\", \"unit_price\": 1.18}, {\"sku\": \"GL-NIT-M\", \"unit_price\": 9.83}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"Both lines get 5% off for quantity and 8% for tier A, with no extra discount requested, and both stay above the 70% floor.\"}",
+ "input_tokens": 811,
+ "output_tokens": 365,
+ "cost_usd": 0.01054,
+ "latency_s": 3.41
+}

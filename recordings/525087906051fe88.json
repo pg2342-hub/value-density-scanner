@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C012\", \"applications\": [{\"invoice\": \"INV-117860\", \"amount\": 2214.91}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Arbor Paper Mill made a partial payment on INV-117860 with no deduction reason, so 2,214.91 is applied and the remaining 2,214.90 stays open.\"}",
+ "input_tokens": 6109,
+ "output_tokens": 232,
+ "cost_usd": 0.02908,
+ "latency_s": 2.32
+}

@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C002\", \"applications\": [{\"invoice\": \"INV-123917\", \"amount\": 7267.41}], \"deductions\": [{\"invoice\": \"INV-123917\", \"amount\": 148.31, \"code\": \"DISCOUNT\"}], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"The remittance names INV-123917 and its 148.31 short-pay equals 2% of the 7,415.72 balance, but no payment date was provided, so the 10-day discount window could not be checked.\"}",
+ "input_tokens": 6572,
+ "output_tokens": 581,
+ "cost_usd": 0.03791,
+ "latency_s": 5.59
+}

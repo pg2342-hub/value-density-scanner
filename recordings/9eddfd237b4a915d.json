@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"lines\": [{\"sku\": \"GL-NIT-L\", \"unit_price\": 9.72}, {\"sku\": \"BR-6206-2RS\", \"unit_price\": 7.66}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"Quantity breaks and tier B 4% applied with no extra discount requested, and both lines are above the 70% floor.\"}",
+ "input_tokens": 811,
+ "output_tokens": 344,
+ "cost_usd": 0.01012,
+ "latency_s": 3.06
+}

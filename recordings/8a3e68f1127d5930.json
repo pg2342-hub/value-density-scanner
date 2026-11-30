@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"lines\": [{\"sku\": \"VB-B52\", \"unit_price\": 13.95}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"60 units gets 5% off the 15.30 list price, then the 4% tier B discount gives 13.95, above the 10.71 floor (70% of list); no extra discount was requested.\"}",
+ "input_tokens": 794,
+ "output_tokens": 270,
+ "cost_usd": 0.00858,
+ "latency_s": 2.9
+}

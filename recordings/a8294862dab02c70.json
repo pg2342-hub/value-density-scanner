@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"lines\": [{\"sku\": \"HC-SS-04\", \"qty\": 100}, {\"sku\": \"TP-PTFE-12\", \"qty\": 24}], \"needs_review\": false, \"reason\": \"Both items match exactly one catalog SKU with matching units.\"}",
+ "input_tokens": 805,
+ "output_tokens": 87,
+ "cost_usd": 0.00496,
+ "latency_s": 1.14
+}

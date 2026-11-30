@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C019\", \"applications\": [{\"invoice\": \"INV-126712\", \"amount\": 2721.98}], \"deductions\": [{\"invoice\": \"INV-126712\", \"amount\": 546.36, \"code\": \"DAMAGED\"}], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Payment of 2,721.98 plus the RTV deduction of 546.36 equals the 3,268.34 open on INV-126712, and C019's RTV code maps to DAMAGED.\"}",
+ "input_tokens": 6563,
+ "output_tokens": 264,
+ "cost_usd": 0.03153,
+ "latency_s": 2.31
+}

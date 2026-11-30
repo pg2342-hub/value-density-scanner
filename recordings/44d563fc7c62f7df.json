@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"decision\": \"deny\", \"restock_fee_pct\": null, \"needs_review\": false, \"reason\": \"This unopened, non-defective stock item was delivered 41 days ago, past the 30-day return window.\"}",
+ "input_tokens": 269,
+ "output_tokens": 157,
+ "cost_usd": 0.00422,
+ "latency_s": 1.66
+}

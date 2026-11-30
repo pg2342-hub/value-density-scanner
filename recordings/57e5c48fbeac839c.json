@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C001\", \"applications\": [{\"invoice\": \"INV-107973\", \"amount\": 10469.04}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"The remittance reference INV-017973 looks like a digit transposition of Ridgeline's open invoice INV-107973, which matches the 10,469.04 payment exactly.\"}",
+ "input_tokens": 5953,
+ "output_tokens": 298,
+ "cost_usd": 0.02977,
+ "latency_s": 3.1
+}

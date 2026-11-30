@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "```json\n{\"customer\": \"C004\", \"applications\": [{\"invoice\": \"INV-108519\", \"amount\": 6286.01}], \"deductions\": [{\"invoice\": \"INV-108519\", \"amount\": 128.29, \"code\": \"DISCOUNT\"}], \"on_account\": 0.00, \"needs_review\": true, \"reason\": \"Payment plus the 2% discount ties exactly to INV-108519, but the payment has no date and the invoice is from 2026-10-06 while other open invoices run to 2026-11-28, so the discount may have been taken after the 10-day window.\"}\n```",
+ "input_tokens": 5963,
+ "output_tokens": 539,
+ "cost_usd": 0.03463,
+ "latency_s": 5.74
+}

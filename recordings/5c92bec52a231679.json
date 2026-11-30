@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"decision\": \"approve\", \"reason_code\": null, \"needs_review\": false, \"reason\": \"The invoice price of 80.24 is about 0.99% above the PO price of 79.45, which is within the 2% tolerance; the invoiced quantity of 61 matches the 61 received, and no prior payment exists for this PO.\"}",
+ "input_tokens": 347,
+ "output_tokens": 176,
+ "cost_usd": 0.00491,
+ "latency_s": 1.77
+}

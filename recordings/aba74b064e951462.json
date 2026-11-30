@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "```json\n{\"customer\": \"C012\", \"applications\": [{\"invoice\": \"INV-101799\", \"amount\": 11591.84}, {\"invoice\": \"INV-101832\", \"amount\": 15628.64}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Parent Arbor Industries Holdings paid Arbor Paper Mill's two November invoices, which total exactly 27,220.48.\"}\n```",
+ "input_tokens": 6262,
+ "output_tokens": 260,
+ "cost_usd": 0.03025,
+ "latency_s": 2.18
+}

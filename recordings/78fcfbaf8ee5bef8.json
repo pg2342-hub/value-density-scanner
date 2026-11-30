@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "```json\n{\"lines\": [{\"sku\": \"BR-6205-2RS\", \"unit_price\": 4.52}, {\"sku\": \"BV-050-BR\", \"unit_price\": 9.19}], \"needs_approval\": true, \"needs_review\": false, \"reason\": \"The extra 25% competitor-match discount puts both lines below the 70%-of-list floor (4.83 and 10.36).\"}\n```",
+ "input_tokens": 831,
+ "output_tokens": 333,
+ "cost_usd": 0.00998,
+ "latency_s": 3.69
+}

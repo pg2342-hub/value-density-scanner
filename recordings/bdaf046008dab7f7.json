@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C020\", \"applications\": [{\"invoice\": \"INV-126976\", \"amount\": 17336.86}, {\"invoice\": \"INV-126932\", \"amount\": 10671.56}, {\"invoice\": \"INV-127004\", \"amount\": 3741.71}, {\"invoice\": \"INV-126892\", \"amount\": 10367.09}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Parent company Ironbridge Transport Co paid for Ironbridge Railcar (C020), and its four open October invoices add up exactly to 42,117.22.\"}",
+ "input_tokens": 6555,
+ "output_tokens": 351,
+ "cost_usd": 0.03324,
+ "latency_s": 3.15
+}

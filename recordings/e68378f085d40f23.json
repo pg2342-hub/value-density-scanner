@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C016\", \"applications\": [{\"invoice\": \"INV-126327\", \"amount\": 10055.09}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Remittance ref INV-216327 appears to be a transposed typo of open invoice INV-126327 for Meridian Building Maintenance, and the amount ties exactly at 10,055.09.\"}",
+ "input_tokens": 6556,
+ "output_tokens": 323,
+ "cost_usd": 0.03268,
+ "latency_s": 3.39
+}

@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"lines\": [{\"sku\": \"BV-075-BR\", \"qty\": 6}], \"needs_review\": false, \"reason\": \"Ridgeline part RM-7731 maps to BV-075-BR in the customer part numbers on file.\"}",
+ "input_tokens": 770,
+ "output_tokens": 153,
+ "cost_usd": 0.00614,
+ "latency_s": 2.11
+}

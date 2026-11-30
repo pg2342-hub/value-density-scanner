@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"decision\": \"approve\", \"restock_fee_pct\": 15, \"needs_review\": false, \"reason\": \"Unopened stock item returned within 30 days for overordering qualifies for return with a 15% restocking fee.\"}",
+ "input_tokens": 273,
+ "output_tokens": 134,
+ "cost_usd": 0.00377,
+ "latency_s": 1.77
+}

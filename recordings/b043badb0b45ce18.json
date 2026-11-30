@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": null, \"applications\": [], \"deductions\": [], \"on_account\": 1112.60, \"needs_review\": true, \"reason\": \"Payer MRC Services LLC is not a known customer or parent, and no invoice matches reference 8582 or an open amount of 1,112.60, so the payment goes on account for review.\"}",
+ "input_tokens": 6097,
+ "output_tokens": 279,
+ "cost_usd": 0.02997,
+ "latency_s": 2.78
+}

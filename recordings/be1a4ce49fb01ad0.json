@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "```json\n{\"decision\": \"deny\", \"restock_fee_pct\": null, \"needs_review\": true, \"reason\": \"The request gives no reason for the return or the packaging condition, so a person must review it.\"}\n```",
+ "input_tokens": 272,
+ "output_tokens": 234,
+ "cost_usd": 0.00577,
+ "latency_s": 2.79
+}

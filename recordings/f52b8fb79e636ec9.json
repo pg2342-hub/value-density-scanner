@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "```json\n{\"customer\": \"C014\", \"applications\": [{\"invoice\": \"INV-118139\", \"amount\": 16754.33}], \"deductions\": [{\"invoice\": \"INV-118139\", \"amount\": 341.93, \"code\": \"DISCOUNT\"}], \"on_account\": 0.00, \"needs_review\": true, \"reason\": \"Payment plus the 341.93 discount (2% of 17,096.26) ties to INV-118139, but the invoice is dated 2026-11-05 and other invoices are dated as late as 2026-11-28, so the payment likely falls outside the 10-day discount window and should be checked before the discount is accepted.\"}\n```",
+ "input_tokens": 6107,
+ "output_tokens": 516,
+ "cost_usd": 0.03475,
+ "latency_s": 5.05
+}

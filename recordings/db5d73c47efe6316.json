@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"lines\": [{\"sku\": \"BR-6206-2RS\", \"qty\": 20}, {\"sku\": \"VB-B52\", \"qty\": 4}], \"needs_review\": false, \"reason\": \"Arbor Paper Mill part APM-BRG-62 maps to BR-6206-2RS on file, and the B52 V-belt matches VB-B52 exactly.\"}",
+ "input_tokens": 784,
+ "output_tokens": 247,
+ "cost_usd": 0.00808,
+ "latency_s": 2.34
+}

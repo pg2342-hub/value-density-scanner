@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"decision\": \"deny\", \"restock_fee_pct\": null, \"needs_review\": false, \"reason\": \"Custom-cut special-order items are not returnable, and ordering the wrong length is not a defect.\"}",
+ "input_tokens": 278,
+ "output_tokens": 111,
+ "cost_usd": 0.00333,
+ "latency_s": 1.18
+}

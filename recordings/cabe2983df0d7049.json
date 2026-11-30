@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C013\", \"applications\": [{\"invoice\": \"INV-133621\", \"amount\": 14118.15}, {\"invoice\": \"INV-133572\", \"amount\": 7133.62}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Remittance POs PO25614 and PO62874 match Coastline Marine Repair invoices INV-133621 and INV-133572, which total exactly 21,251.77.\"}",
+ "input_tokens": 6210,
+ "output_tokens": 226,
+ "cost_usd": 0.02936,
+ "latency_s": 2.32
+}

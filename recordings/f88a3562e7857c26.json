@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C012\", \"applications\": [{\"invoice\": \"INV-117906\", \"amount\": 3648.93}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"INV-171906 does not exist and looks like a transposed INV-117906, Arbor Paper Mill's open invoice for exactly 3,648.93, so the payment pays it in full.\"}",
+ "input_tokens": 6099,
+ "output_tokens": 313,
+ "cost_usd": 0.03066,
+ "latency_s": 3.04
+}

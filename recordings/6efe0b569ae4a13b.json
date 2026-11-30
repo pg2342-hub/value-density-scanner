@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"decision\": \"approve\", \"reason_code\": null, \"needs_review\": false, \"reason\": \"Invoice price matches the PO exactly, the invoiced quantity of 114 equals the received quantity, and no prior payment exists for this PO.\"}",
+ "input_tokens": 347,
+ "output_tokens": 80,
+ "cost_usd": 0.00299,
+ "latency_s": 2.83
+}

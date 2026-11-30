@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C012\", \"applications\": [{\"invoice\": \"INV-117871\", \"amount\": 5891.70}], \"deductions\": [{\"invoice\": \"INV-117871\", \"amount\": 451.18, \"code\": \"FREIGHT\"}], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Payment of 5,891.70 plus the ALW4 deduction of 451.18 (mapped to FREIGHT for C012) exactly equals INV-117871's open balance of 6,342.88.\"}",
+ "input_tokens": 6107,
+ "output_tokens": 249,
+ "cost_usd": 0.02941,
+ "latency_s": 2.97
+}

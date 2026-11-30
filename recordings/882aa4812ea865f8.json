@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C005\", \"applications\": [], \"deductions\": [], \"on_account\": 3812.03, \"needs_review\": true, \"reason\": \"Remittance cites INV-108669 for $3,812.03, which was already paid in full and matches no open Ostrander invoice, so this may be a duplicate payment and is held on account for review.\"}",
+ "input_tokens": 5949,
+ "output_tokens": 198,
+ "cost_usd": 0.02776,
+ "latency_s": 2.01
+}

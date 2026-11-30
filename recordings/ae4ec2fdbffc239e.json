@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"decision\": \"approve\", \"restock_fee_pct\": 0, \"needs_review\": false, \"reason\": \"Reported defective at 120 days, within the 12-month defect window, and not a special-order item, so no fee applies.\"}",
+ "input_tokens": 276,
+ "output_tokens": 181,
+ "cost_usd": 0.00472,
+ "latency_s": 2.03
+}

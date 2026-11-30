@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"lines\": [{\"sku\": \"WD-E7018-18\", \"qty\": 3}, {\"sku\": \"SF-GLS-CLR\", \"qty\": 24}], \"needs_review\": false, \"reason\": \"Both requested items match exactly one catalog SKU with matching units.\"}",
+ "input_tokens": 802,
+ "output_tokens": 137,
+ "cost_usd": 0.00595,
+ "latency_s": 1.66
+}

@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"lines\": [{\"sku\": \"BV-075-BR\", \"unit_price\": 16.23}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"List 19.60 less 10% for 150 units and 8% tier A gives 16.23, above the 13.72 floor; no extra discount was requested.\"}",
+ "input_tokens": 796,
+ "output_tokens": 225,
+ "cost_usd": 0.00768,
+ "latency_s": 2.08
+}

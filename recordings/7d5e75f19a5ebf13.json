@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"lines\": [{\"sku\": \"FT-2020-M8\", \"qty\": 48}], \"needs_review\": false, \"reason\": \"The requested 20x20x2 MERV 8 pleated air filter matches exactly one catalog SKU, and the unit matches.\"}",
+ "input_tokens": 780,
+ "output_tokens": 87,
+ "cost_usd": 0.00486,
+ "latency_s": 0.94
+}

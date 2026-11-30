@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"decision\": \"hold\", \"reason_code\": \"DUPLICATE\", \"needs_review\": false, \"reason\": \"Price and quantity match the PO and receipt, but invoice V172570 for 7942.00 is already listed as paid against PO-70091.\"}",
+ "input_tokens": 384,
+ "output_tokens": 189,
+ "cost_usd": 0.00532,
+ "latency_s": 2.45
+}

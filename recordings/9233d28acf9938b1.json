@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C024\", \"applications\": [{\"invoice\": \"INV-135432\", \"amount\": 16947.13}], \"deductions\": [{\"invoice\": \"INV-135432\", \"amount\": 419.24, \"code\": \"SHORT_SHIP\"}], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Redstone Brewing paid INV-135432 less a 419.24 deduction under code SS1, which maps to SHORT_SHIP, and this exactly covers the 17,366.37 open balance.\"}",
+ "input_tokens": 6205,
+ "output_tokens": 259,
+ "cost_usd": 0.03,
+ "latency_s": 2.28
+}

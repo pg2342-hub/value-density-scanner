@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"decision\": \"hold\", \"reason_code\": \"PRICE_VAR\", \"needs_review\": false, \"reason\": \"Invoice unit price of 34.87 is about 6.0% above the PO price of 32.90, exceeding the 2% tolerance.\"}",
+ "input_tokens": 347,
+ "output_tokens": 173,
+ "cost_usd": 0.00485,
+ "latency_s": 2.05
+}

@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"decision\": \"hold\", \"reason_code\": \"NO_RECEIPT\", \"needs_review\": false, \"reason\": \"The price matches the PO, but no goods have been received (0 received against 197 invoiced).\"}",
+ "input_tokens": 347,
+ "output_tokens": 426,
+ "cost_usd": 0.00991,
+ "latency_s": 4.46
+}

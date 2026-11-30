@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"decision\": \"approve\", \"reason_code\": null, \"needs_review\": false, \"reason\": \"The unit price is about 0.99% above the PO price, within the 2% tolerance; the invoiced quantity matches the 190 received; and no prior payment exists for this PO.\"}",
+ "input_tokens": 347,
+ "output_tokens": 153,
+ "cost_usd": 0.00445,
+ "latency_s": 2.23
+}
