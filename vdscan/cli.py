@@ -28,7 +28,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.command in ("pilot", "all"):
         p = run.pilot(args.mode)
         (out / "pilot.json").write_text(json.dumps(p, indent=1))
-        print("Cash-application pilot, staff approve every posting:")
+        print("Quote-request pilot, staff approve every quote:")
         for w in p["weeks"]:
             m = w["monthly"]
             print(

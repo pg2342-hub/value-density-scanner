@@ -1,10 +1,10 @@
-"""Runs the scanner (five workflows, eight cases each) and the four-week cash-application pilot."""
+"""Runs the scanner (five workflows, eight cases each) and the four-week quote-request pilot."""
 
 from __future__ import annotations
 
 from typing import Any
 
-from . import cashapp, llm, synth
+from . import cashapp, llm, quotes, synth
 from .value import load_config, score
 from .workflows import WORKFLOWS
 
@@ -46,15 +46,15 @@ def _cases(res: list[dict[str, Any]]) -> list[dict[str, Any]]:
 
 def pilot(mode: str = "replay", client: Any = None, weeks: tuple[int, ...] = (1, 2, 3, 4)) -> dict[str, Any]:
     cfg = load_config()
-    wf = cfg["workflows"]["cash_application"]
+    wf = cfg["workflows"]["quotes"]
     gate = cfg["pilot_gate"]
-    out: dict[str, Any] = {"weeks": []}
+    out: dict[str, Any] = {"workflow": "quotes", "weeks": []}
     streak = 0
     for n in weeks:
-        week = synth.build_week(n)
-        labels = [p["label"] for p in week.payments]
-        res = cashapp.run_week(week, mode, client)
-        today = cashapp.run_week(week, rules_only=True)
+        week = quotes.build_week(n)
+        labels = [r["label"] for r in week.requests]
+        res = quotes.run_week(week, mode, client)
+        today = quotes.run_week(week, rules_only=True)
         s = score(res, labels, wf, cfg)
         approved_rate = s["approved_as_is"] / s["proposals"] if s["proposals"] else 0.0
         passed = s["wrong"] <= gate["max_wrong_reaching_review"] and approved_rate >= gate["min_approved_as_is"]
@@ -62,7 +62,7 @@ def pilot(mode: str = "replay", client: Any = None, weeks: tuple[int, ...] = (1,
         out["weeks"].append(
             {
                 "week": n,
-                "learned_codes": sorted(synth.learned_codes(n)),
+                "learned_part_numbers": sorted(f"{c}:{cpn}" for c, cpn in quotes.learned_xref(n)),
                 "today_rules_matched": sum(r["source"] == "rules" for r in today),
                 "cases": _cases(res),
                 "approved_as_is_rate": round(approved_rate, 3),

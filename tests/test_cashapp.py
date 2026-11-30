@@ -76,30 +76,26 @@ def test_grade():
     assert cashapp.grade(dict(lab), flagged) == "wrong"
 
 
-def test_pilot_with_perfect_agent_widens_after_two_weeks(monkeypatch, tmp_path):
-    monkeypatch.setattr(llm, "RECORDINGS", tmp_path)
-    answers = {p["id"]: label_answer(p) for n in (1, 2, 3, 4) for p in synth.build_week(n).payments}
-    out = run.pilot(mode="live", client=FakeClient(answers))
-    assert [w["decision"] for w in out["weeks"]] == ["HOLD", "WIDEN", "WIDEN", "WIDEN"]
-    assert all(w["wrong"] == 0 for w in out["weeks"])
-    assert out["weeks"][0]["monthly"]["value_density"] > 0
+def test_perfect_agent_week_is_all_correct():
+    w = synth.build_week(1)
+    answers = {p["id"]: label_answer(p) for p in w.payments}
+    res = cashapp.run_week(w, mode="live", client=FakeClient(answers))
+    assert {r["outcome"] for r in res} == {"correct"}
+    assert sum(r["source"] == "rules" for r in res) == 12
 
 
-def test_one_wrong_posting_resets_the_streak(monkeypatch, tmp_path):
-    monkeypatch.setattr(llm, "RECORDINGS", tmp_path)
-    answers = {p["id"]: label_answer(p) for n in (1, 2, 3, 4) for p in synth.build_week(n).payments}
-    w2 = synth.build_week(2)
-    typo = next(p for p in w2.payments if p["label"]["kind"] == "po_only")
+def test_wrong_posting_that_ties_is_graded_wrong():
+    w = synth.build_week(2)
+    answers = {p["id"]: label_answer(p) for p in w.payments}
+    typo = next(p for p in w.payments if p["label"]["kind"] == "po_only")
     wrong = label_answer(typo)
     taken = {a["invoice"] for a in wrong["applications"]}
-    other = next(i for i in w2.open_invoices if i["customer"] == wrong["customer"] and i["invoice"] not in taken)
+    other = next(i for i in w.open_invoices if i["customer"] == wrong["customer"] and i["invoice"] not in taken)
     wrong["applications"] = [{"invoice": other["invoice"], "amount": min(other["amount"], typo["amount"])}]
     wrong["on_account"] = round(typo["amount"] - wrong["applications"][0]["amount"], 2)
     answers[typo["id"]] = wrong
-    out = run.pilot(mode="live", client=FakeClient(answers))
-    w = out["weeks"][1]
-    assert w["wrong"] == 1 and w["decision"] == "HOLD"
-    assert out["weeks"][2]["decision"] == "HOLD" and out["weeks"][3]["decision"] == "WIDEN"
+    res = {r["id"]: r for r in cashapp.run_week(w, mode="live", client=FakeClient(answers))}
+    assert res[typo["id"]]["outcome"] == "wrong"
 
 
 def test_value_math_by_hand():

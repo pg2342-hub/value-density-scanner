@@ -1,5 +1,5 @@
 name: record
-# Manual: calls Claude for every scanner case and every pilot payment that has no recording
+# Manual: calls Claude for every scanner case and every pilot quote request that has no recording
 # yet, saves the replies to recordings/, writes results/ and rebuilds the demo page.
 # Needs the ANTHROPIC_API_KEY repository secret.
 on:

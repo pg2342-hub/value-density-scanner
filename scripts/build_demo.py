@@ -72,8 +72,8 @@ BODY = """<main>
 <h1>Value density scanner</h1>
 <p class="lead">Which back-office workflow should an AI pilot start with? This build runs a Claude agent on a small labeled sample of each of five
 workflows at a made-up industrial distributor, counts the staff time it still takes to check the agent's work, and ranks the workflows by
-value density: verified improvement per dollar of model cost, review time and risk. Then it runs a cash-application agent for four
-simulated weeks, with staff approving every posting, to show how a pilot tracks that number week by week.</p>
+value density: verified improvement per dollar of model cost, review time and risk. Then it runs the top-ranked workflow, quote requests,
+as a four-week pilot with staff approving every quote, to show how a pilot tracks that number week by week.</p>
 </div>
 
 <section class="board" id="board" aria-labelledby="verdict-h">
@@ -91,8 +91,11 @@ simulated weeks, with staff approving every posting, to show how a pilot tracks 
 <div class="layout">
 <div class="content">
 <h2 id="weeks">The pilot week by week</h2>
-<p class="point">Each week has 30 payments. Rules match the clean ones, as an ERP's auto-match does today. The agent proposes the rest, and every
-proposal waits for a person. When staff correct a customer's own deduction code, it goes into the code table the agent reads the next week.</p>
+<p class="point">Each week has 30 quote requests. Portal requests with catalog SKUs are priced by the price matrix, as the ERP does today. The
+agent prices the rest, mostly emails that name items by description or by the customer's own part number. Guardrails recompute every line from
+the price list, contract prices and stock before a person sees it, so the reviewer only checks that the right items were picked. When staff map a
+new customer part number, it goes into the cross-reference table the agent reads the next week. The pilot mix includes requests the scan sample
+left out (unmapped part numbers, vague descriptions, items not stocked), which a person still handles, so its value density sits below the scan's.</p>
 <div class="chart" id="chart"></div>
 
 <h2 id="math">How value density is counted</h2>
@@ -102,9 +105,9 @@ net&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;= saved - model cost - expect
 value density = net / loop cost</div>
 <p class="note" id="assume"></p>
 
-<h2 id="payments">Every payment</h2>
+<h2 id="requests">Every quote request</h2>
 <div class="seg" role="radiogroup" aria-label="Week" id="weekseg"></div>
-<div class="scroll"><table class="t" id="cases"><thead><tr><th>ID</th><th>Remittance type</th><th>Handled by</th><th>Result</th></tr></thead><tbody></tbody></table></div>
+<div class="scroll"><table class="t" id="cases"><thead><tr><th>ID</th><th>Request type</th><th>Handled by</th><th>Result</th></tr></thead><tbody></tbody></table></div>
 
 <h2 id="limits">Limits</h2>
 <p class="point">The scan scores eight cases per workflow, so it is a first read that says where to look, not a measurement. Review minutes and the
@@ -114,7 +117,7 @@ any company's own numbers.</p>
 
 <aside class="side" aria-label="About this build">
   <nav aria-label="On this page"><a href="#board">Result</a><a href="#weeks">The pilot week by week</a><a href="#math">How value density is counted</a>
-  <a href="#payments">Every payment</a><a href="#limits">Limits</a></nav>
+  <a href="#requests">Every quote request</a><a href="#limits">Limits</a></nav>
   <div><h3>Data</h3><p id="datanote"></p></div>
   <div><h3>Run it yourself</h3><p>Python 3.11 or later. Replays the recorded Claude replies, no key needed.</p>
   <pre>pip install -e ".[dev]"
@@ -143,14 +146,14 @@ function cellClass(c, needsReview){
   return "crit";
 }
 const OUT = {correct:"Approved as is", over_escalated:"Sent to staff, did not need to be", blocked:"Blocked by a guardrail, sent to staff",
-  blocked_wrong:"Wrong, blocked by a guardrail", wrong:"Wrong posting proposed", to_staff:"Done by staff"};
+  blocked_wrong:"Wrong, blocked by a guardrail", wrong:"Wrong answer proposed", to_staff:"Done by staff"};
 function outText(c){
-  if(c.source=="rules") return "Matched by rules";
+  if(c.source=="rules") return "Priced by rules";
   if(c.outcome=="correct" && c.flagged) return "Rightly sent to staff";
   return OUT[c.outcome]||c.outcome;
 }
 function legend(){
-  document.getElementById("legend").innerHTML = (view=="scan"?"":`<span><i class="rules"></i>Matched by rules (today)</span>`)+
+  document.getElementById("legend").innerHTML = (view=="scan"?"":`<span><i class="rules"></i>Priced by rules (today)</span>`)+
    `<span><i class="pass"></i>Approved as is, or rightly sent to staff</span><span><i class="over"></i>Sent to staff, did not need to be</span>`+
    `<span><i class="crit"></i>Wrong answer</span><span>Each square is one case. Select one to read it.</span>`;
 }
@@ -169,7 +172,7 @@ function cellHTML(c, i, group){
 function caseDetail(c){
   const p = c.proposal ? `<pre style="white-space:pre-wrap;font-size:12px;margin:8px 0 0">${esc(JSON.stringify(c.proposal,null,1))}</pre>` : "";
   const why = c.blocked && c.blocked.length ? `<p class="hint">Guardrail: ${esc(c.blocked.join("; "))}</p>` : "";
-  return `<h3>${esc(c.id)} <span class="tag">${esc(D.kinds[c.kind]||c.kind||"")}</span></h3><p class="hint"><b>${esc(outText(c))}</b>${c.reason?". "+esc(c.reason):""}</p>${why}${p}`;
+  return `<h3>${esc(c.id)} <span class="tag">${esc(D.kinds[c.kind]||c.kind||"")}</span></h3>${c.text?`<p class="hint">Request: ${esc(c.text)}</p>`:""}<p class="hint"><b>${esc(outText(c))}</b>${c.reason?". "+esc(c.reason):""}</p>${why}${p}`;
 }
 function render(){
   vseg.querySelectorAll("button").forEach(b=>b.setAttribute("aria-checked",String(b.dataset.v==view)));
@@ -200,15 +203,15 @@ function render(){
     else det.innerHTML=`<p class="hint">Select a workflow to see its numbers, or a square to read one case.</p>`;
   } else {
     const n=+view.slice(1), W=D.pilot.weeks.find(w=>w.week==n), m=W.monthly;
-    document.getElementById("cap").textContent=`Cash-application pilot, week ${n}: 30 payments. ${W.learned_codes.length} customer deduction codes learned from earlier corrections.`;
+    document.getElementById("cap").textContent=`Quote-request pilot, week ${n}: 30 requests. ${W.learned_part_numbers.length} customer part numbers mapped, from setup and earlier corrections.`;
     const widen=W.decision=="WIDEN";
     h.textContent=`Week ${n}`; g.className="gate "+(widen?"go":"hold"); g.textContent=widen?"WIDEN":"HOLD";
     const rule=D.gate;
     t.innerHTML=`<b>${W.approved_as_is} of ${W.proposals}</b> proposals approved as is, <b>${W.wrong}</b> wrong. `+
-      `Widening (auto-post clean matches) needs ${rule.weeks_in_a_row} weeks in a row with no wrong posting and at least ${Math.round(rule.min_approved_as_is*100)}% approved as is.`;
+      `Widening (send clean quotes without waiting for review) needs ${rule.weeks_in_a_row} weeks in a row with no wrong quote and at least ${Math.round(rule.min_approved_as_is*100)}% approved as is.`;
     kpis(m);
-    vis.innerHTML=`<div class="strip30" role="group" aria-label="Week ${n}: every payment">${W.cases.map((c,j)=>cellHTML(c,j,"w"+n)).join("")}</div>`;
-    det.innerHTML=`<p class="hint">Select a square to read the payment and what the agent proposed.</p>`;
+    vis.innerHTML=`<div class="strip30" role="group" aria-label="Week ${n}: every quote request">${W.cases.map((c,j)=>cellHTML(c,j,"w"+n)).join("")}</div>`;
+    det.innerHTML=`<p class="hint">Select a square to read the request and what the agent quoted.</p>`;
   }
   vis.querySelectorAll(".cell").forEach(a=>a.addEventListener("click",e=>{
     e.preventDefault(); e.stopPropagation();
@@ -247,17 +250,16 @@ render(); chart(); table();
 </script>"""
 
 KINDS = {
-    "clean_single": "Invoice number quoted",
-    "clean_multi": "Several invoices quoted",
-    "typo_ref": "Mistyped invoice number",
-    "po_only": "PO number only",
-    "short_std": "Short pay with a reason",
-    "discount": "Early-pay discount taken",
-    "custom_code": "Customer's own deduction code",
-    "alias_statement": "Parent company pays a statement",
-    "partial": "Partial payment",
-    "duplicate": "Pays an invoice already paid",
-    "unidentified": "Unknown payer",
+    "portal": "Portal request, catalog SKUs",
+    "email_sku": "Email with catalog SKUs",
+    "description": "Email describing the items",
+    "part_number": "Customer's own part number",
+    "contract": "Customer with contract prices",
+    "extra_ok": "Asks for 10% extra off",
+    "extra_floor": "Asks for 25% extra off",
+    "backorder": "More than stock on hand",
+    "ambiguous": "Item could be more than one SKU",
+    "not_stocked": "Item not in the catalog",
 }
 
 
@@ -268,7 +270,7 @@ def flag_cases(cases: list[dict], labels: list[dict]) -> None:
 
 def build(results: Path) -> str:
     sys.path.insert(0, str(ROOT))
-    from vdscan import synth  # noqa: PLC0415
+    from vdscan import quotes, synth  # noqa: PLC0415
     from vdscan.value import load_config  # noqa: PLC0415
     from vdscan.workflows import WORKFLOWS  # noqa: PLC0415
 
@@ -278,9 +280,10 @@ def build(results: Path) -> str:
     for name, (cases_fn, _, _) in WORKFLOWS.items():
         flag_cases(scan["workflows"][name]["cases"], [c["label"] for c in cases_fn()])
     for w in pilot["weeks"]:
-        flag_cases(w["cases"], [p["label"] for p in synth.build_week(w["week"]).payments])
-        for c, p in zip(w["cases"], synth.build_week(w["week"]).payments, strict=True):
-            c["remittance"] = p["remittance"]
+        reqs = quotes.build_week(w["week"]).requests
+        flag_cases(w["cases"], [r["label"] for r in reqs])
+        for c, r in zip(w["cases"], reqs, strict=True):
+            c["text"] = r["text"]
     cfg = load_config()
     a = cfg["assumptions"]
     data = {
@@ -292,7 +295,7 @@ def build(results: Path) -> str:
         "assume": f"Loaded wage ${cfg['labor']['loaded_hourly_usd']:.2f} an hour ({cfg['labor']['basis']}) "
         f"Review takes {a['review_min_per_item']:g} minute per proposal and catches {round(a['review_catch_rate'] * 100)}% of wrong ones "
         "(assumptions a pilot measures in week one). Volumes, minutes and error costs per workflow, with sources, are in data/company.json.",
-        "datanote": "All customers, invoices, payments and cases are synthetic and seeded. Wages come from BLS; volumes, minutes and error "
+        "datanote": "All customers, prices, quote requests and cases are synthetic and seeded. Wages come from BLS; volumes, minutes and error "
         "costs are assumptions checked against public benchmarks (sources in data/company.json). Every agent answer is a recorded "
         "Claude reply, replayed here.",
     }
@@ -301,7 +304,7 @@ def build(results: Path) -> str:
         '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n'
         "<title>Value density scanner</title>\n"
         '<meta name="description" content="Ranks back-office workflows by verified improvement per dollar of model, review and risk cost, '
-        'then runs a cash-application agent with staff approving every posting.">\n'
+        'then pilots a quote-request agent with staff approving every quote.">\n'
         f"<style>{css}{PAGE_CSS}</style></head><body>{BODY}"
         + SCRIPT.replace("/*DATA*/null", json.dumps(data, separators=(",", ":")).replace("</", "<\\/"))
         + "</body></html>"
