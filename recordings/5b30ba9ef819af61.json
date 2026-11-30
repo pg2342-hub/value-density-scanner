@@ -1,8 +1,0 @@
-{
- "model": "claude-opus-5-5",
- "text": "{\"customer\": \"C019\", \"applications\": [{\"invoice\": \"INV-110794\", \"amount\": 3488.55}, {\"invoice\": \"INV-110799\", \"amount\": 17058.33}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"The remittance cites POs PO54407 and P49679, which match Quarry Road Aggregates invoices INV-110794 (3,488.55) and INV-110799 (17,058.33), and together they total the 20,546.88 payment exactly.\"}",
- "input_tokens": 5970,
- "output_tokens": 225,
- "cost_usd": 0.02838,
- "latency_s": 2.38
-}

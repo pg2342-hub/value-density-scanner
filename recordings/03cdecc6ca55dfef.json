@@ -1,8 +1,0 @@
-{
- "model": "claude-opus-5-5",
- "text": "{\"customer\": \"C012\", \"applications\": [{\"invoice\": \"INV-133318\", \"amount\": 15718.50}, {\"invoice\": \"INV-133394\", \"amount\": 8581.87}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Parent Arbor Industries Holdings paid both open September invoices of Arbor Paper Mill (C012), INV-133318 and INV-133394, which total exactly 24,300.37.\"}",
- "input_tokens": 6213,
- "output_tokens": 266,
- "cost_usd": 0.03017,
- "latency_s": 2.2
-}

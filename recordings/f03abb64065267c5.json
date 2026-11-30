@@ -1,8 +1,0 @@
-{
- "model": "claude-opus-5-5",
- "text": "{\"customer\": \"C024\", \"applications\": [{\"invoice\": \"INV-135432\", \"amount\": 16947.13}], \"deductions\": [{\"invoice\": \"INV-135432\", \"amount\": 419.24, \"code\": \"SHORT_SHIP\"}], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Remittance names open invoice INV-135432 (17,366.37). The 16,947.13 payment plus the 419.24 SS1 deduction (mapped to SHORT_SHIP for C024) closes it exactly.\"}",
- "input_tokens": 6216,
- "output_tokens": 268,
- "cost_usd": 0.03022,
- "latency_s": 2.37
-}

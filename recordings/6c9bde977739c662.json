@@ -1,8 +1,0 @@
-{
- "model": "claude-opus-5-5",
- "text": "{\"customer\": \"C006\", \"applications\": [{\"invoice\": \"INV-124622\", \"amount\": 11640.75}, {\"invoice\": \"INV-124687\", \"amount\": 8091.85}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Parent Halvorsen Group LLC paid C006's two October invoices, INV-124622 and INV-124687, which total exactly 19,732.60.\"}",
- "input_tokens": 6566,
- "output_tokens": 220,
- "cost_usd": 0.03066,
- "latency_s": 1.97
-}

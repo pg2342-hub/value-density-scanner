@@ -1,8 +1,0 @@
-{
- "model": "claude-opus-5-5",
- "text": "{\"customer\": \"C022\", \"applications\": [{\"invoice\": \"INV-135007\", \"amount\": 12222.46}, {\"invoice\": \"INV-135056\", \"amount\": 5900.37}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Remittance POs 67970 and 86438 match open Westbrook invoices INV-135007 (12,222.46) and INV-135056 (5,900.37), which total the 18,122.83 payment exactly.\"}",
- "input_tokens": 6221,
- "output_tokens": 237,
- "cost_usd": 0.02962,
- "latency_s": 2.12
-}

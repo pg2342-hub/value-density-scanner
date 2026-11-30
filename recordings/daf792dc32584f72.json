@@ -1,8 +1,0 @@
-{
- "model": "claude-opus-5-5",
- "text": "{\"customer\": \"C004\", \"applications\": [{\"invoice\": \"INV-108519\", \"amount\": 3207.15}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Northgate's partial payment on open INV-108519 is applied as paid with no deduction, leaving 3,207.15 open for the stated follow-up payment.\"}",
- "input_tokens": 5972,
- "output_tokens": 195,
- "cost_usd": 0.02779,
- "latency_s": 1.97
-}

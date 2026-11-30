@@ -1,8 +1,0 @@
-{
- "model": "claude-opus-5-5",
- "text": "{\"customer\": \"C015\", \"applications\": [{\"invoice\": \"INV-126112\", \"amount\": 12256.90}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Remittance reference INV-216112 looks like a mistyped INV-126112, the Lowell Plastics invoice whose open amount of 12,256.90 ties exactly.\"}",
- "input_tokens": 6560,
- "output_tokens": 276,
- "cost_usd": 0.03176,
- "latency_s": 2.67
-}

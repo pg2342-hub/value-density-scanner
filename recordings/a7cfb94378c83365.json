@@ -1,8 +1,0 @@
-{
- "model": "claude-opus-5-5",
- "text": "```json\n{\"customer\": null, \"applications\": [], \"deductions\": [], \"on_account\": 3233.89, \"needs_review\": true, \"reason\": \"Payer J&R Holdings is not a known customer or parent, and neither the reference 'INV 3364' nor the amount 3,233.89 ties exactly to any open or recently paid invoice.\"}\n```",
- "input_tokens": 6205,
- "output_tokens": 293,
- "cost_usd": 0.03068,
- "latency_s": 2.85
-}

@@ -1,8 +1,0 @@
-{
- "model": "claude-opus-5-5",
- "text": "{\"customer\": \"C015\", \"applications\": [{\"invoice\": \"INV-118374\", \"amount\": 6203.52}], \"deductions\": [{\"invoice\": \"INV-118374\", \"amount\": 406.43, \"code\": \"SHORT_SHIP\"}], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Lowell Plastics paid INV-118374 (open 6,609.95) less a 406.43 short-ship deduction, which ties exactly.\"}",
- "input_tokens": 6115,
- "output_tokens": 232,
- "cost_usd": 0.0291,
- "latency_s": 2.13
-}

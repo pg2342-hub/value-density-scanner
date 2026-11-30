@@ -1,8 +1,0 @@
-{
- "model": "claude-opus-5-5",
- "text": "{\"customer\": \"C006\", \"applications\": [], \"deductions\": [], \"on_account\": 16545.56, \"needs_review\": true, \"reason\": \"Remittance cites INV-116893 for $16,545.56, which was already paid in full and no open C006 invoice matches this amount, so this may be a duplicate payment.\"}",
- "input_tokens": 6122,
- "output_tokens": 175,
- "cost_usd": 0.02799,
- "latency_s": 1.8
-}

@@ -1,8 +1,0 @@
-{
- "model": "claude-opus-5-5",
- "text": "{\"customer\": \"C012\", \"applications\": [{\"invoice\": \"INV-125640\", \"amount\": 8834.56}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Arbor Paper Mill's remittance marks this as a partial payment on INV-125640 with the balance to follow, so 8,834.56 is applied and 8,834.55 stays open.\"}",
- "input_tokens": 6574,
- "output_tokens": 225,
- "cost_usd": 0.0308,
- "latency_s": 2.02
-}

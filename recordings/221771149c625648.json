@@ -1,8 +1,0 @@
-{
- "model": "claude-opus-5-5",
- "text": "{\"customer\": \"C010\", \"applications\": [{\"invoice\": \"INV-133122\", \"amount\": 625.47}], \"deductions\": [{\"invoice\": \"INV-133122\", \"amount\": 12.76, \"code\": \"DISCOUNT\"}], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Remittance names INV-133122 (open 638.23); the 2% discount of 12.76 is valid because payment on 2026-12-22 falls within 10 days of the 2026-12-16 invoice date, and 625.47 + 12.76 ties exactly.\"}",
- "input_tokens": 6220,
- "output_tokens": 316,
- "cost_usd": 0.0312,
- "latency_s": 2.75
-}

@@ -1,8 +1,0 @@
-{
- "model": "claude-opus-5-5",
- "text": "{\"customer\": \"C003\", \"applications\": [{\"invoice\": \"INV-132082\", \"amount\": 253.13}], \"deductions\": [{\"invoice\": \"INV-132082\", \"amount\": 51.35, \"code\": \"SHORT_SHIP\"}], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Kessler paid INV-132082 short by 51.35 for a short shipment, and 253.13 + 51.35 equals the 304.48 open balance.\"}",
- "input_tokens": 6215,
- "output_tokens": 239,
- "cost_usd": 0.02964,
- "latency_s": 2.33
-}

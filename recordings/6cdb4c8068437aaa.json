@@ -1,8 +1,0 @@
-{
- "model": "claude-opus-5-5",
- "text": "{\"customer\": \"C019\", \"applications\": [{\"invoice\": \"INV-126804\", \"amount\": 9532.82}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Remittance cites PO P32924, which is invoice INV-126804 for Quarry Road Aggregates, and the payment matches the open amount of 9,532.82 exactly.\"}",
- "input_tokens": 6567,
- "output_tokens": 129,
- "cost_usd": 0.02885,
- "latency_s": 1.48
-}

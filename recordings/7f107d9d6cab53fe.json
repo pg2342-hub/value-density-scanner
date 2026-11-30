@@ -1,8 +1,0 @@
-{
- "model": "claude-opus-5-5",
- "text": "{\"customer\": null, \"applications\": [], \"deductions\": [], \"on_account\": 1388.47, \"needs_review\": true, \"reason\": \"The payer J&R Holdings is not a known customer or parent company, and neither the reference INV 7744 nor the amount 1,388.47 matches any open or paid invoice, so the payment goes on account.\"}",
- "input_tokens": 6560,
- "output_tokens": 257,
- "cost_usd": 0.03138,
- "latency_s": 3.18
-}
