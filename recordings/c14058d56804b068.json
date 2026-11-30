@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C022\", \"applications\": [{\"invoice\": \"INV-103387\", \"amount\": 3258.56}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"The remittance cites PO51550, which matches open invoice INV-103387 for Westbrook Pump and Valve (C022), and the amount ties exactly at 3,258.56.\"}",
+ "input_tokens": 6277,
+ "output_tokens": 129,
+ "cost_usd": 0.02769,
+ "latency_s": 1.41
+}

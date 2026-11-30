@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C003\", \"applications\": [{\"invoice\": \"INV-116266\", \"amount\": 1070.16}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Remittance ref INV-161266 looks like a transposed INV-116266, Kessler Fabrication's only open invoice for exactly 1,070.16.\"}",
+ "input_tokens": 6109,
+ "output_tokens": 245,
+ "cost_usd": 0.02934,
+ "latency_s": 2.27
+}

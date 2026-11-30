@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C003\", \"applications\": [{\"invoice\": \"INV-116258\", \"amount\": 14221.21}], \"deductions\": [{\"invoice\": \"INV-116258\", \"amount\": 932.38, \"code\": \"PRICING\"}], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Kessler paid INV-116258 short by 932.38 under its code DC-17, which is mapped to PRICING, and 14,221.21 plus 932.38 equals the 15,153.59 open balance.\"}",
+ "input_tokens": 6116,
+ "output_tokens": 252,
+ "cost_usd": 0.0295,
+ "latency_s": 3.7
+}

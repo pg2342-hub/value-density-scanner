@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C017\", \"applications\": [{\"invoice\": \"INV-110513\", \"amount\": 8309.75}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Remittance INV-101513 looks like a transposed INV-110513, Hartwell's open invoice for exactly 8,309.75.\"}",
+ "input_tokens": 5963,
+ "output_tokens": 254,
+ "cost_usd": 0.02893,
+ "latency_s": 2.38
+}

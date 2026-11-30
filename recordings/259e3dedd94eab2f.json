@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C013\", \"applications\": [{\"invoice\": \"INV-125800\", \"amount\": 3607.49}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"The remittance cites INV-152800, which does not exist; it appears to be a digit transposition of Coastline's open invoice INV-125800, whose amount of 3,607.49 ties exactly.\"}",
+ "input_tokens": 6563,
+ "output_tokens": 288,
+ "cost_usd": 0.03201,
+ "latency_s": 3.14
+}

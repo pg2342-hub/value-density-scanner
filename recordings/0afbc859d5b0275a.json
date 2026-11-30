@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C018\", \"applications\": [{\"invoice\": \"INV-110710\", \"amount\": 699.01}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"The remittance cites Fairview School District's PO79784, which matches open invoice INV-110710 exactly at 699.01.\"}",
+ "input_tokens": 5953,
+ "output_tokens": 110,
+ "cost_usd": 0.02601,
+ "latency_s": 1.19
+}

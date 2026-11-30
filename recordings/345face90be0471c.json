@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C016\", \"applications\": [{\"invoice\": \"INV-134190\", \"amount\": 2094.30}, {\"invoice\": \"INV-134126\", \"amount\": 6167.04}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"The remittance cites POs P96783 and 94168, which match Meridian invoices INV-134190 and INV-134126, and their open amounts add up to exactly 8,261.34.\"}",
+ "input_tokens": 6219,
+ "output_tokens": 232,
+ "cost_usd": 0.02952,
+ "latency_s": 2.26
+}

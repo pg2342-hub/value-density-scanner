@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C020\", \"applications\": [{\"invoice\": \"INV-134768\", \"amount\": 8660.05}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Ironbridge Railcar's remittance names INV-134768 as a partial payment with the balance to follow, so 8,660.05 is applied and 8,660.04 stays open with no deduction.\"}",
+ "input_tokens": 6221,
+ "output_tokens": 278,
+ "cost_usd": 0.03044,
+ "latency_s": 2.45
+}

@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C008\", \"applications\": [{\"invoice\": \"INV-125002\", \"amount\": 3244.04}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Remittance PO 85597 matches Pinecrest Hospital Engineering invoice INV-125002, and the 3,244.04 open amount ties exactly.\"}",
+ "input_tokens": 6573,
+ "output_tokens": 206,
+ "cost_usd": 0.03041,
+ "latency_s": 2.1
+}

@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C015\", \"applications\": [{\"invoice\": \"INV-126228\", \"amount\": 8958.63}], \"deductions\": [{\"invoice\": \"INV-126228\", \"amount\": 750.64, \"code\": \"DAMAGED\"}], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Payment of 8,958.63 plus the 750.64 deduction for 2 damaged cartons equals the 9,709.27 open on Lowell Plastics invoice INV-126228.\"}",
+ "input_tokens": 6574,
+ "output_tokens": 255,
+ "cost_usd": 0.0314,
+ "latency_s": 2.24
+}

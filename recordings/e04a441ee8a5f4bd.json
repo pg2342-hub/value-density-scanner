@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C008\", \"applications\": [{\"invoice\": \"INV-117235\", \"amount\": 3524.65}, {\"invoice\": \"INV-117200\", \"amount\": 6559.99}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"The remittance cites PO 96413 (INV-117235, 3,524.65) and PO80804 (INV-117200, 6,559.99), which together tie exactly to the 10,084.64 wire from Pinecrest Hospital Engineering.\"}",
+ "input_tokens": 6124,
+ "output_tokens": 237,
+ "cost_usd": 0.02924,
+ "latency_s": 2.35
+}

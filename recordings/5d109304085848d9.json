@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C014\", \"applications\": [{\"invoice\": \"INV-118162\", \"amount\": 11126.74}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Remittance INV-181162 looks like a transposed INV-118162, the open Granite State Bottling invoice whose amount of 11,126.74 matches exactly.\"}",
+ "input_tokens": 6106,
+ "output_tokens": 268,
+ "cost_usd": 0.02978,
+ "latency_s": 2.78
+}

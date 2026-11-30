@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C016\", \"applications\": [{\"invoice\": \"INV-126295\", \"amount\": 15931.30}], \"deductions\": [{\"invoice\": \"INV-126295\", \"amount\": 325.13, \"code\": \"DISCOUNT\"}], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Payment plus a valid 2% early-payment discount (taken 9 days after the 2026-12-06 invoice date) exactly clears INV-126295.\"}",
+ "input_tokens": 6578,
+ "output_tokens": 255,
+ "cost_usd": 0.03141,
+ "latency_s": 2.32
+}

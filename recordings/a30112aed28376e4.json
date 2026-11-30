@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C012\", \"applications\": [{\"invoice\": \"INV-109769\", \"amount\": 227.86}], \"deductions\": [{\"invoice\": \"INV-109769\", \"amount\": 80.14, \"code\": \"UNMAPPED\"}], \"on_account\": 0.00, \"needs_review\": true, \"reason\": \"The payment of 227.86 plus the 80.14 deduction ties to the 308.00 open on INV-109769, but customer code ALW4 is not mapped to a standard code yet.\"}",
+ "input_tokens": 5966,
+ "output_tokens": 235,
+ "cost_usd": 0.02856,
+ "latency_s": 2.02
+}

@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "```json\n{\"customer\": \"C002\", \"applications\": [{\"invoice\": \"INV-116029\", \"amount\": 5244.05}, {\"invoice\": \"INV-116081\", \"amount\": 16830.70}, {\"invoice\": \"INV-116114\", \"amount\": 3134.41}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Parent Brightwater Foods Inc paid for C002, and its three October invoices total exactly 25,209.16.\"}\n```",
+ "input_tokens": 6112,
+ "output_tokens": 282,
+ "cost_usd": 0.03009,
+ "latency_s": 2.68
+}

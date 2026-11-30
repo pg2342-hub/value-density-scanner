@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C020\", \"applications\": [{\"invoice\": \"INV-126932\", \"amount\": 10671.56}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Remittance ref INV-162932 does not exist and appears to be a digit transposition of Ironbridge Railcar's open invoice INV-126932, whose open amount of 10,671.56 ties exactly to the payment.\"}",
+ "input_tokens": 6565,
+ "output_tokens": 273,
+ "cost_usd": 0.03172,
+ "latency_s": 2.36
+}

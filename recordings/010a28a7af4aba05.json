@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C019\", \"applications\": [{\"invoice\": \"INV-119014\", \"amount\": 13559.41}], \"deductions\": [{\"invoice\": \"INV-119014\", \"amount\": 405.63, \"code\": \"UNMAPPED\"}], \"on_account\": 0.00, \"needs_review\": true, \"reason\": \"Payment plus the 405.63 deduction equals INV-119014's open 13,965.04, but customer code RTV (likely return-to-vendor, i.e. DAMAGED) is not mapped for C019, so it needs review.\"}",
+ "input_tokens": 6120,
+ "output_tokens": 301,
+ "cost_usd": 0.0305,
+ "latency_s": 3.31
+}

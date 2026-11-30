@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C007\", \"applications\": [{\"invoice\": \"INV-132658\", \"amount\": 9072.49}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"The remittance cites INV-312658, which does not exist; it appears to be a digit transposition of INV-132658, Delmar Water Authority's open invoice for exactly 9,072.49, so the full payment is applied there.\"}",
+ "input_tokens": 6212,
+ "output_tokens": 298,
+ "cost_usd": 0.03081,
+ "latency_s": 3.51
+}

@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C003\", \"applications\": [{\"invoice\": \"INV-108294\", \"amount\": 9735.28}], \"deductions\": [{\"invoice\": \"INV-108294\", \"amount\": 258.65, \"code\": \"UNMAPPED\"}], \"on_account\": 0.00, \"needs_review\": true, \"reason\": \"Payment of 9,735.28 plus the 258.65 deduction ties exactly to the 9,993.93 open on INV-108294, but Kessler's code DC-17 is not mapped to a standard code.\"}",
+ "input_tokens": 5969,
+ "output_tokens": 260,
+ "cost_usd": 0.02908,
+ "latency_s": 2.31
+}

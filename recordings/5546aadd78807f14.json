@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C007\", \"applications\": [{\"invoice\": \"INV-124799\", \"amount\": 12976.70}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Remittance PO P21804 matches open invoice INV-124799 for Delmar Water Authority, and the amount ties exactly at 12,976.70.\"}",
+ "input_tokens": 6563,
+ "output_tokens": 195,
+ "cost_usd": 0.03015,
+ "latency_s": 1.71
+}
