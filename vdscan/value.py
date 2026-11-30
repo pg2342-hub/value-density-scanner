@@ -1,13 +1,14 @@
 """Value density: verified improvement per dollar the loop costs.
 
 For each item the agent touches, compare staff minutes today with staff minutes after the
-agent (review, fixes, and the exceptions people still do by hand), then add the model cost
-and the expected cost of a wrong posting that slips past review:
+agent (the review of every proposal, redoing wrong ones, and the exceptions people still do
+by hand). The loop's cost is the review time, the model, and the expected cost of a wrong
+posting that slips past review:
 
-    gross        = minutes the work takes today x loaded wage
-    loop cost    = review and fix minutes x wage + model cost + expected escaped-error cost
-    net          = gross - loop cost            (the verified improvement)
-    value density = net / loop cost             (dollars of improvement per dollar spent)
+    saved         = (minutes today - minutes after) x loaded wage
+    loop cost     = review minutes x wage + model cost + expected escaped-error cost
+    net           = saved - model cost - expected escaped-error cost   (review is already inside "minutes after")
+    value density = net / loop cost      (dollars of verified improvement per dollar the loop costs)
 
 Items that rules already handle today count on neither side.
 """
@@ -47,11 +48,12 @@ def score(results: list[dict[str, Any]], labels: list[dict[str, Any]], wf: dict[
     n = len(results)
     touched = [(r, lab) for r, lab in zip(results, labels, strict=True) if r.get("source", "claude") != "rules"]
     counts: dict[str, int] = {}
-    staff_min = today_min = model = risk = 0.0
+    staff_min = today_min = review_min = model = risk = 0.0
     for r, lab in touched:
         o = r["outcome"]
         counts[o] = counts.get(o, 0) + 1
         today_min += manual
+        review_min += review
         if o == "correct" and lab.get("needs_review"):
             staff_min += manual + review  # flagged exception: a person still does it, after reading the flag
         else:
@@ -61,11 +63,12 @@ def score(results: list[dict[str, Any]], labels: list[dict[str, Any]], wf: dict[
             risk += (1 - catch) * wf["error_cost_usd"]
     scale = wf["monthly_volume"] / n if n else 0.0
     gross = today_min / 60 * wage * scale
-    verify = staff_min / 60 * wage * scale
+    saved = (today_min - staff_min) / 60 * wage * scale
+    verify = review_min / 60 * wage * scale
     model_m = model * scale
     risk_m = risk * scale
     loop_cost = verify + model_m + risk_m
-    net = gross - loop_cost
+    net = saved - model_m - risk_m
     proposals = [r for r, lab in touched if r["outcome"] in ("correct", "wrong") and not lab.get("needs_review")]
     return {
         "sample_items": n,
@@ -81,6 +84,7 @@ def score(results: list[dict[str, Any]], labels: list[dict[str, Any]], wf: dict[
             "hours_today": round(today_min / 60 * scale, 1),
             "hours_after": round(staff_min / 60 * scale, 1),
             "gross_usd": round(gross),
+            "saved_usd": round(saved),
             "verification_usd": round(verify),
             "model_usd": round(model_m),
             "risk_usd": round(risk_m),

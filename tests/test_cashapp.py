@@ -114,9 +114,11 @@ def test_value_math_by_hand():
     labels = [{}, {"needs_review": False}, {"needs_review": False}, {"needs_review": True}]
     s = value.score(res, labels, wf, cfg)
     m = s["monthly"]
-    # today 3 x 6 = 18 min = $18; after 1 + 7 + 7 = 15 min = $15; model $0.06; risk 0.5 x 100 = $50
-    assert (m["gross_usd"], m["verification_usd"], m["model_usd"], m["risk_usd"]) == (18, 15, 0, 50)
-    assert m["net_usd"] == round(18 - 15 - 0.06 - 50)
+    # today 3 x 6 = 18 min = $18; after 1 + 7 + 7 = 15 min, so $3 saved; review 3 x 1 min = $3;
+    # model $0.06; risk 0.5 x 100 = $50
+    assert (m["gross_usd"], m["saved_usd"], m["verification_usd"], m["model_usd"], m["risk_usd"]) == (18, 3, 3, 0, 50)
+    assert m["net_usd"] == round(3 - 0.06 - 50)
+    assert m["value_density"] == round((3 - 0.06 - 50) / (3 + 0.06 + 50), 1)
 
 
 def test_every_workflow_has_eight_cases():

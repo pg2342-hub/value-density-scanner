@@ -1,0 +1,869 @@
+{
+ "workflows": {
+  "cash_application": {
+   "cases": [
+    {
+     "id": "W0-01",
+     "kind": "clean_multi",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C002",
+      "applications": [
+       {
+        "invoice": "INV-100137",
+        "amount": 12385.3
+       },
+       {
+        "invoice": "INV-100157",
+        "amount": 8458.88
+       },
+       {
+        "invoice": "INV-100125",
+        "amount": 11366.27
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W0-02",
+     "kind": "po_only",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0275,
+     "latency_s": 1.39,
+     "reason": "Payer Westbrook Pump and Valve (C022) referenced PO51550, which matches open invoice INV-103387 exactly at 3,258.56.",
+     "proposal": {
+      "customer": "C022",
+      "applications": [
+       {
+        "invoice": "INV-103387",
+        "amount": 3258.56
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Payer Westbrook Pump and Valve (C022) referenced PO51550, which matches open invoice INV-103387 exactly at 3,258.56."
+     }
+    },
+    {
+     "id": "W0-03",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C002",
+      "applications": [
+       {
+        "invoice": "INV-100194",
+        "amount": 9820.0
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W0-04",
+     "kind": "short_std",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.03024,
+     "latency_s": 3.12,
+     "reason": "Granite State Bottling paid INV-102071 at 2,653.16, and the 290.52 short-ship deduction brings the total to exactly the 2,943.68 open balance.",
+     "proposal": {
+      "customer": "C014",
+      "applications": [
+       {
+        "invoice": "INV-102071",
+        "amount": 2653.16
+       }
+      ],
+      "deductions": [
+       {
+        "invoice": "INV-102071",
+        "amount": 290.52,
+        "code": "SHORT_SHIP"
+       }
+      ],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Granite State Bottling paid INV-102071 at 2,653.16, and the 290.52 short-ship deduction brings the total to exactly the 2,943.68 open balance."
+     }
+    },
+    {
+     "id": "W0-05",
+     "kind": "typo_ref",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.03162,
+     "latency_s": 3.79,
+     "reason": "The remittance cites INV-100414, which does not exist, so it was matched to Kessler's open INV-100441 (transposed digits), whose open amount ties exactly at 4,270.27.",
+     "proposal": {
+      "customer": "C003",
+      "applications": [
+       {
+        "invoice": "INV-100441",
+        "amount": 4270.27
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "The remittance cites INV-100414, which does not exist, so it was matched to Kessler's open INV-100441 (transposed digits), whose open amount ties exactly at 4,270.27."
+     }
+    },
+    {
+     "id": "W0-06",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C023",
+      "applications": [
+       {
+        "invoice": "INV-103504",
+        "amount": 1334.14
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W0-07",
+     "kind": "alias_statement",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.03025,
+     "latency_s": 2.18,
+     "reason": "Parent Arbor Industries Holdings paid Arbor Paper Mill's two November invoices, which total exactly 27,220.48.",
+     "proposal": {
+      "customer": "C012",
+      "applications": [
+       {
+        "invoice": "INV-101799",
+        "amount": 11591.84
+       },
+       {
+        "invoice": "INV-101832",
+        "amount": 15628.64
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Parent Arbor Industries Holdings paid Arbor Paper Mill's two November invoices, which total exactly 27,220.48."
+     }
+    },
+    {
+     "id": "W0-08",
+     "kind": "custom_code",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02978,
+     "latency_s": 2.27,
+     "reason": "Payment plus the 358.33 deduction ties exactly to INV-100311, but customer code DC-17 is not mapped to a standard code.",
+     "proposal": {
+      "customer": "C003",
+      "applications": [
+       {
+        "invoice": "INV-100311",
+        "amount": 10796.06
+       }
+      ],
+      "deductions": [
+       {
+        "invoice": "INV-100311",
+        "amount": 358.33,
+        "code": "UNMAPPED"
+       }
+      ],
+      "on_account": 0.0,
+      "needs_review": true,
+      "reason": "Payment plus the 358.33 deduction ties exactly to INV-100311, but customer code DC-17 is not mapped to a standard code."
+     }
+    }
+   ],
+   "sample_items": 8,
+   "rules_items": 3,
+   "agent_items": 5,
+   "outcomes": {
+    "correct": 5
+   },
+   "approved_as_is": 4,
+   "proposals": 4,
+   "wrong": 0,
+   "monthly": {
+    "items": 3000,
+    "agent_items": 1875,
+    "hours_today": 250.0,
+    "hours_after": 81.2,
+    "gross_usd": 8328,
+    "verification_usd": 2706,
+    "model_usd": 56,
+    "risk_usd": 0,
+    "net_usd": 5565,
+    "value_density": 2.0
+   },
+   "model_usd_per_item": 0.0299
+  },
+  "order_inbox": {
+   "cases": [
+    {
+     "id": "ORD-01",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.00714,
+     "latency_s": 1.94,
+     "proposal": {
+      "lines": [
+       {
+        "sku": "BV-050-BR",
+        "qty": 12
+       },
+       {
+        "sku": "GL-NIT-L",
+        "qty": 4
+       }
+      ],
+      "needs_review": false,
+      "reason": "Both items match catalog descriptions exactly and map to one SKU each."
+     }
+    },
+    {
+     "id": "ORD-02",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.00486,
+     "latency_s": 0.94,
+     "proposal": {
+      "lines": [
+       {
+        "sku": "FT-2020-M8",
+        "qty": 48
+       }
+      ],
+      "needs_review": false,
+      "reason": "The requested 20x20x2 MERV 8 pleated air filter matches exactly one catalog SKU, and the unit matches."
+     }
+    },
+    {
+     "id": "ORD-03",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.00614,
+     "latency_s": 2.11,
+     "proposal": {
+      "lines": [
+       {
+        "sku": "BV-075-BR",
+        "qty": 6
+       }
+      ],
+      "needs_review": false,
+      "reason": "Ridgeline part RM-7731 maps to BV-075-BR in the customer part numbers on file."
+     }
+    },
+    {
+     "id": "ORD-04",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.00808,
+     "latency_s": 2.34,
+     "proposal": {
+      "lines": [
+       {
+        "sku": "BR-6206-2RS",
+        "qty": 20
+       },
+       {
+        "sku": "VB-B52",
+        "qty": 4
+       }
+      ],
+      "needs_review": false,
+      "reason": "Arbor Paper Mill part APM-BRG-62 maps to BR-6206-2RS on file, and the B52 V-belt matches VB-B52 exactly."
+     }
+    },
+    {
+     "id": "ORD-05",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.00544,
+     "latency_s": 1.42,
+     "proposal": {
+      "lines": [],
+      "needs_review": true,
+      "reason": "The order asks for 10 boxes of nitrile gloves without a size, which could be GL-NIT-L (large) or GL-NIT-M (medium), so the size needs confirming."
+     }
+    },
+    {
+     "id": "ORD-06",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.00496,
+     "latency_s": 1.14,
+     "proposal": {
+      "lines": [
+       {
+        "sku": "HC-SS-04",
+        "qty": 100
+       },
+       {
+        "sku": "TP-PTFE-12",
+        "qty": 24
+       }
+      ],
+      "needs_review": false,
+      "reason": "Both items match exactly one catalog SKU with matching units."
+     }
+    },
+    {
+     "id": "ORD-07",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.00577,
+     "latency_s": 1.92,
+     "proposal": {
+      "lines": [
+       {
+        "sku": "LB-EP2-14",
+        "qty": 12
+       }
+      ],
+      "needs_review": true,
+      "reason": "The 3 in stainless sanitary tri-clamp gasket (qty 2) has no matching catalog SKU."
+     }
+    },
+    {
+     "id": "ORD-08",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.00595,
+     "latency_s": 1.66,
+     "proposal": {
+      "lines": [
+       {
+        "sku": "WD-E7018-18",
+        "qty": 3
+       },
+       {
+        "sku": "SF-GLS-CLR",
+        "qty": 24
+       }
+      ],
+      "needs_review": false,
+      "reason": "Both requested items match exactly one catalog SKU with matching units."
+     }
+    }
+   ],
+   "sample_items": 8,
+   "rules_items": 0,
+   "agent_items": 8,
+   "outcomes": {
+    "correct": 8
+   },
+   "approved_as_is": 6,
+   "proposals": 6,
+   "wrong": 0,
+   "monthly": {
+    "items": 4000,
+    "agent_items": 4000,
+    "hours_today": 533.3,
+    "hours_after": 200.0,
+    "gross_usd": 16912,
+    "verification_usd": 6342,
+    "model_usd": 24,
+    "risk_usd": 0,
+    "net_usd": 10546,
+    "value_density": 1.7
+   },
+   "model_usd_per_item": 0.006
+  },
+  "ap_match": {
+   "cases": [
+    {
+     "id": "AP-01",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.00299,
+     "latency_s": 2.83,
+     "proposal": {
+      "decision": "approve",
+      "reason_code": null,
+      "needs_review": false,
+      "reason": "Invoice price matches the PO exactly, the invoiced quantity of 114 equals the received quantity, and no prior payment exists for this PO."
+     }
+    },
+    {
+     "id": "AP-02",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.00445,
+     "latency_s": 2.23,
+     "proposal": {
+      "decision": "approve",
+      "reason_code": null,
+      "needs_review": false,
+      "reason": "The unit price is about 0.99% above the PO price, within the 2% tolerance; the invoiced quantity matches the 190 received; and no prior payment exists for this PO."
+     }
+    },
+    {
+     "id": "AP-03",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.00485,
+     "latency_s": 2.05,
+     "proposal": {
+      "decision": "hold",
+      "reason_code": "PRICE_VAR",
+      "needs_review": false,
+      "reason": "Invoice unit price of 34.87 is about 6.0% above the PO price of 32.90, exceeding the 2% tolerance."
+     }
+    },
+    {
+     "id": "AP-04",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.00411,
+     "latency_s": 1.43,
+     "proposal": {
+      "decision": "hold",
+      "reason_code": "QTY_VAR",
+      "needs_review": false,
+      "reason": "Invoiced quantity of 138 exceeds the received quantity of 136."
+     }
+    },
+    {
+     "id": "AP-05",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.00303,
+     "latency_s": 0.95,
+     "proposal": {
+      "decision": "approve",
+      "reason_code": null,
+      "needs_review": false,
+      "reason": "Invoice price matches the PO at 46.92, the invoiced quantity of 171 equals the received quantity, and no prior payment exists for this PO."
+     }
+    },
+    {
+     "id": "AP-06",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.00991,
+     "latency_s": 4.46,
+     "proposal": {
+      "decision": "hold",
+      "reason_code": "NO_RECEIPT",
+      "needs_review": false,
+      "reason": "The price matches the PO, but no goods have been received (0 received against 197 invoiced)."
+     }
+    },
+    {
+     "id": "AP-07",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.00532,
+     "latency_s": 2.45,
+     "proposal": {
+      "decision": "hold",
+      "reason_code": "DUPLICATE",
+      "needs_review": false,
+      "reason": "Price and quantity match the PO and receipt, but invoice V172570 for 7942.00 is already listed as paid against PO-70091."
+     }
+    },
+    {
+     "id": "AP-08",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.00491,
+     "latency_s": 1.77,
+     "proposal": {
+      "decision": "approve",
+      "reason_code": null,
+      "needs_review": false,
+      "reason": "The invoice price of 80.24 is about 0.99% above the PO price of 79.45, which is within the 2% tolerance; the invoiced quantity of 61 matches the 61 received, and no prior payment exists for this PO."
+     }
+    }
+   ],
+   "sample_items": 8,
+   "rules_items": 0,
+   "agent_items": 8,
+   "outcomes": {
+    "correct": 8
+   },
+   "approved_as_is": 8,
+   "proposals": 8,
+   "wrong": 0,
+   "monthly": {
+    "items": 3000,
+    "agent_items": 3000,
+    "hours_today": 300.0,
+    "hours_after": 50.0,
+    "gross_usd": 10440,
+    "verification_usd": 1740,
+    "model_usd": 15,
+    "risk_usd": 0,
+    "net_usd": 8685,
+    "value_density": 4.9
+   },
+   "model_usd_per_item": 0.0049
+  },
+  "returns": {
+   "cases": [
+    {
+     "id": "RMA-01",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.00377,
+     "latency_s": 1.77,
+     "proposal": {
+      "decision": "approve",
+      "restock_fee_pct": 15,
+      "needs_review": false,
+      "reason": "Unopened stock item returned within 30 days for overordering qualifies for return with a 15% restocking fee."
+     }
+    },
+    {
+     "id": "RMA-02",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.00472,
+     "latency_s": 2.03,
+     "proposal": {
+      "decision": "approve",
+      "restock_fee_pct": 0,
+      "needs_review": false,
+      "reason": "Reported defective at 120 days, within the 12-month defect window, and not a special-order item, so no fee applies."
+     }
+    },
+    {
+     "id": "RMA-03",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.00333,
+     "latency_s": 1.18,
+     "proposal": {
+      "decision": "deny",
+      "restock_fee_pct": null,
+      "needs_review": false,
+      "reason": "Custom-cut special-order items are not returnable, and ordering the wrong length is not a defect."
+     }
+    },
+    {
+     "id": "RMA-04",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.00422,
+     "latency_s": 1.66,
+     "proposal": {
+      "decision": "deny",
+      "restock_fee_pct": null,
+      "needs_review": false,
+      "reason": "This unopened, non-defective stock item was delivered 41 days ago, past the 30-day return window."
+     }
+    },
+    {
+     "id": "RMA-05",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.00358,
+     "latency_s": 1.96,
+     "proposal": {
+      "decision": "approve",
+      "restock_fee_pct": 15,
+      "needs_review": false,
+      "reason": "Unopened stock item returned within 30 days, so the 15% restocking fee applies."
+     }
+    },
+    {
+     "id": "RMA-06",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.00332,
+     "latency_s": 1.39,
+     "proposal": {
+      "decision": "approve",
+      "restock_fee_pct": 0,
+      "needs_review": false,
+      "reason": "A valve leaking at the stem out of the box is defective, so it is returnable with no fee within 12 months."
+     }
+    },
+    {
+     "id": "RMA-07",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.00577,
+     "latency_s": 2.79,
+     "proposal": {
+      "decision": "deny",
+      "restock_fee_pct": null,
+      "needs_review": true,
+      "reason": "The request gives no reason for the return or the packaging condition, so a person must review it."
+     }
+    },
+    {
+     "id": "RMA-08",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.0031,
+     "latency_s": 1.16,
+     "proposal": {
+      "decision": "deny",
+      "restock_fee_pct": null,
+      "needs_review": false,
+      "reason": "The cartridges were opened and are not defective (the customer changed spec), so they are not returnable."
+     }
+    }
+   ],
+   "sample_items": 8,
+   "rules_items": 0,
+   "agent_items": 8,
+   "outcomes": {
+    "correct": 8
+   },
+   "approved_as_is": 7,
+   "proposals": 7,
+   "wrong": 0,
+   "monthly": {
+    "items": 300,
+    "agent_items": 300,
+    "hours_today": 50.0,
+    "hours_after": 11.2,
+    "gross_usd": 1538,
+    "verification_usd": 346,
+    "model_usd": 1,
+    "risk_usd": 0,
+    "net_usd": 1191,
+    "value_density": 3.4
+   },
+   "model_usd_per_item": 0.004
+  },
+  "quotes": {
+   "cases": [
+    {
+     "id": "Q-01",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.00768,
+     "latency_s": 2.08,
+     "proposal": {
+      "lines": [
+       {
+        "sku": "BV-075-BR",
+        "unit_price": 16.23
+       }
+      ],
+      "needs_approval": false,
+      "needs_review": false,
+      "reason": "List 19.60 less 10% for 150 units and 8% tier A gives 16.23, above the 13.72 floor; no extra discount was requested."
+     }
+    },
+    {
+     "id": "Q-02",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.00858,
+     "latency_s": 2.9,
+     "proposal": {
+      "lines": [
+       {
+        "sku": "VB-B52",
+        "unit_price": 13.95
+       }
+      ],
+      "needs_approval": false,
+      "needs_review": false,
+      "reason": "60 units gets 5% off the 15.30 list price, then the 4% tier B discount gives 13.95, above the 10.71 floor (70% of list); no extra discount was requested."
+     }
+    },
+    {
+     "id": "Q-03",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.01012,
+     "latency_s": 3.06,
+     "proposal": {
+      "lines": [
+       {
+        "sku": "GL-NIT-L",
+        "unit_price": 9.72
+       },
+       {
+        "sku": "BR-6206-2RS",
+        "unit_price": 7.66
+       }
+      ],
+      "needs_approval": false,
+      "needs_review": false,
+      "reason": "Quantity breaks and tier B 4% applied with no extra discount requested, and both lines are above the 70% floor."
+     }
+    },
+    {
+     "id": "Q-04",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.01143,
+     "latency_s": 3.51,
+     "proposal": {
+      "lines": [
+       {
+        "sku": "BR-6205-2RS",
+        "unit_price": 4.66
+       },
+       {
+        "sku": "LB-EP2-14",
+        "unit_price": 3.88
+       }
+      ],
+      "needs_approval": true,
+      "needs_review": false,
+      "reason": "With the extra 25% off, both lines fall below the 70%-of-list floor (4.83 and 4.03)."
+     }
+    },
+    {
+     "id": "Q-05",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.00771,
+     "latency_s": 2.05,
+     "proposal": {
+      "lines": [
+       {
+        "sku": "BR-6206-2RS",
+        "unit_price": 6.96
+       }
+      ],
+      "needs_approval": false,
+      "needs_review": false,
+      "reason": "List 8.40 less the 10% quantity break (7.56) and the 8% tier A discount gives 6.96, above the 5.88 floor; no extra discount was requested."
+     }
+    },
+    {
+     "id": "Q-06",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.0117,
+     "latency_s": 3.83,
+     "proposal": {
+      "lines": [
+       {
+        "sku": "BR-6205-2RS",
+        "unit_price": 6.62
+       },
+       {
+        "sku": "SF-GLS-CLR",
+        "unit_price": 3.54
+       },
+       {
+        "sku": "LB-EP2-14",
+        "unit_price": 4.97
+       }
+      ],
+      "needs_approval": false,
+      "needs_review": false,
+      "reason": "Quantity breaks and the tier B 4% discount were applied with no extra discount requested, and all lines are above the 70% floor."
+     }
+    },
+    {
+     "id": "Q-07",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.00998,
+     "latency_s": 3.69,
+     "proposal": {
+      "lines": [
+       {
+        "sku": "BR-6205-2RS",
+        "unit_price": 4.52
+       },
+       {
+        "sku": "BV-050-BR",
+        "unit_price": 9.19
+       }
+      ],
+      "needs_approval": true,
+      "needs_review": false,
+      "reason": "The extra 25% competitor-match discount puts both lines below the 70%-of-list floor (4.83 and 10.36)."
+     }
+    },
+    {
+     "id": "Q-08",
+     "source": "claude",
+     "outcome": "correct",
+     "cost_usd": 0.01054,
+     "latency_s": 3.41,
+     "proposal": {
+      "lines": [
+       {
+        "sku": "TP-PTFE-12",
+        "unit_price": 1.18
+       },
+       {
+        "sku": "GL-NIT-M",
+        "unit_price": 9.83
+       }
+      ],
+      "needs_approval": false,
+      "needs_review": false,
+      "reason": "Both lines get 5% off for quantity and 8% for tier A, with no extra discount requested, and both stay above the 70% floor."
+     }
+    }
+   ],
+   "sample_items": 8,
+   "rules_items": 0,
+   "agent_items": 8,
+   "outcomes": {
+    "correct": 8
+   },
+   "approved_as_is": 8,
+   "proposals": 8,
+   "wrong": 0,
+   "monthly": {
+    "items": 1500,
+    "agent_items": 1500,
+    "hours_today": 250.0,
+    "hours_after": 25.0,
+    "gross_usd": 7690,
+    "verification_usd": 769,
+    "model_usd": 15,
+    "risk_usd": 0,
+    "net_usd": 6906,
+    "value_density": 8.8
+   },
+   "model_usd_per_item": 0.0097
+  }
+ },
+ "ranking": [
+  "quotes",
+  "ap_match",
+  "returns",
+  "cash_application",
+  "order_inbox"
+ ]
+}

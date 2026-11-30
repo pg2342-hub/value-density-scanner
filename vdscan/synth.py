@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import random
 from dataclasses import dataclass, field
+from datetime import date, timedelta
 from typing import Any
 
 STANDARD_CODES = {
@@ -146,6 +147,7 @@ def build_week(week: int, mix: list[tuple[str, int]] | None = None) -> Week:
     for inv in open_:
         by_cust.setdefault(inv["customer"], []).append(inv)
     codes = list(CODE_SCHEDULE[week])
+    pay_date = date(2026, 11, 30) + timedelta(days=7 * max(0, week - 1) + 1)
     kinds = [k for k, n in (mix or WEEK_MIX) for _ in range(n)]
     rng.shuffle(kinds)
 
@@ -164,7 +166,9 @@ def build_week(week: int, mix: list[tuple[str, int]] | None = None) -> Week:
         elif kind == "alias_statement":
             cust = rng.choice([c for c, _, p in CUSTOMERS if p and all(i["invoice"] not in used for i in by_cust[c])])
         else:
-            cust = rng.choice([c for c, _, _ in CUSTOMERS if sum(i["invoice"] not in used for i in by_cust[c]) >= 3])
+            # discounts re-date their invoice, so keep them off customers whose parent pays by statement month
+            pool = [c for c, _, p in CUSTOMERS if not (kind == "discount" and p)]
+            cust = rng.choice([c for c in pool if sum(i["invoice"] not in used for i in by_cust[c]) >= 3])
         payer = NAMES[cust]
 
         if kind in ("clean_single", "clean_multi"):
@@ -186,6 +190,8 @@ def build_week(week: int, mix: list[tuple[str, int]] | None = None) -> Week:
         elif kind in ("short_std", "discount", "custom_code"):
             (inv,) = pick(cust)
             if kind == "discount":
+                # an earned discount: the invoice is inside the 10-day window
+                inv["date"] = (pay_date - timedelta(days=rng.randint(3, 9))).isoformat()
                 ded = round(inv["amount"] * 0.02, 2)
                 note = f"2% discount taken per terms ({ded:,.2f})"
                 code = "DISCOUNT"
@@ -244,7 +250,9 @@ def build_week(week: int, mix: list[tuple[str, int]] | None = None) -> Week:
         else:
             raise ValueError(kind)
         label["customer"] = cust
-        w.payments.append({"id": pid, "channel": channel, "payer": payer, "amount": amt, "remittance": text, "label": label})
+        w.payments.append(
+            {"id": pid, "date": pay_date.isoformat(), "channel": channel, "payer": payer, "amount": amt, "remittance": text, "label": label}
+        )
     return w
 
 

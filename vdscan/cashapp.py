@@ -86,7 +86,7 @@ def rules_match(payment: dict[str, Any], week: Week) -> dict[str, Any] | None:
 
 
 def prompt_for(payment: dict[str, Any], week: Week) -> str:
-    pay = {k: payment[k] for k in ("id", "channel", "payer", "amount", "remittance")}
+    pay = {k: payment[k] for k in ("id", "date", "channel", "payer", "amount", "remittance")}
     customers = "\n".join(f"{c} | {n} | {p or '-'}" for c, n, p in CUSTOMERS)
     open_lines = "\n".join(f"{i['invoice']} | {i['customer']} | {i['po']} | {i['date']} | {i['amount']:.2f}" for i in week.open_invoices)
     paid_lines = "\n".join(f"{i['invoice']} | {i['customer']} | {i['amount']:.2f}" for i in week.paid_invoices)

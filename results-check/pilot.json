@@ -1,0 +1,3164 @@
+{
+ "weeks": [
+  {
+   "week": 1,
+   "learned_codes": [],
+   "today_rules_matched": 12,
+   "cases": [
+    {
+     "id": "W1-01",
+     "kind": "clean_multi",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C010",
+      "applications": [
+       {
+        "invoice": "INV-109433",
+        "amount": 17841.47
+       },
+       {
+        "invoice": "INV-109348",
+        "amount": 3051.06
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W1-02",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C020",
+      "applications": [
+       {
+        "invoice": "INV-110975",
+        "amount": 8094.58
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W1-03",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C009",
+      "applications": [
+       {
+        "invoice": "INV-109238",
+        "amount": 1582.67
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W1-04",
+     "kind": "clean_multi",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C022",
+      "applications": [
+       {
+        "invoice": "INV-111217",
+        "amount": 16861.19
+       },
+       {
+        "invoice": "INV-111285",
+        "amount": 4570.26
+       },
+       {
+        "invoice": "INV-111256",
+        "amount": 13526.13
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W1-05",
+     "kind": "custom_code",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02861,
+     "latency_s": 2.25,
+     "reason": "Kessler paid 1,433.24 against INV-108357 (open 1,765.36), and the 332.12 short-pay matches its deduction code DC-17, which is not mapped to a standard code yet.",
+     "proposal": {
+      "customer": "C003",
+      "applications": [
+       {
+        "invoice": "INV-108357",
+        "amount": 1433.24
+       }
+      ],
+      "deductions": [
+       {
+        "invoice": "INV-108357",
+        "amount": 332.12,
+        "code": "UNMAPPED"
+       }
+      ],
+      "on_account": 0.0,
+      "needs_review": true,
+      "reason": "Kessler paid 1,433.24 against INV-108357 (open 1,765.36), and the 332.12 short-pay matches its deduction code DC-17, which is not mapped to a standard code yet."
+     }
+    },
+    {
+     "id": "W1-06",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C018",
+      "applications": [
+       {
+        "invoice": "INV-110671",
+        "amount": 6503.84
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W1-07",
+     "kind": "duplicate",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02776,
+     "latency_s": 2.01,
+     "reason": "Remittance cites INV-108669 for $3,812.03, which was already paid in full and matches no open Ostrander invoice, so this may be a duplicate payment and is held on account for review.",
+     "proposal": {
+      "customer": "C005",
+      "applications": [],
+      "deductions": [],
+      "on_account": 3812.03,
+      "needs_review": true,
+      "reason": "Remittance cites INV-108669 for $3,812.03, which was already paid in full and matches no open Ostrander invoice, so this may be a duplicate payment and is held on account for review."
+     }
+    },
+    {
+     "id": "W1-08",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C007",
+      "applications": [
+       {
+        "invoice": "INV-108902",
+        "amount": 1716.36
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W1-09",
+     "kind": "short_std",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02851,
+     "latency_s": 1.99,
+     "reason": "Payment of 8,371.31 plus the stated 154.72 damaged-goods deduction ties exactly to Northgate's open INV-108511 balance of 8,526.03.",
+     "proposal": {
+      "customer": "C004",
+      "applications": [
+       {
+        "invoice": "INV-108511",
+        "amount": 8371.31
+       }
+      ],
+      "deductions": [
+       {
+        "invoice": "INV-108511",
+        "amount": 154.72,
+        "code": "DAMAGED"
+       }
+      ],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Payment of 8,371.31 plus the stated 154.72 damaged-goods deduction ties exactly to Northgate's open INV-108511 balance of 8,526.03."
+     }
+    },
+    {
+     "id": "W1-10",
+     "kind": "unidentified",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02995,
+     "latency_s": 2.87,
+     "reason": "Payer J&R Holdings is not a known customer or parent, no open or paid invoice is for 1,853.10, 'INV 2411' matches no invoice exactly, and the word 'credit' is unclear, so the amount goes on account for review.",
+     "proposal": {
+      "customer": null,
+      "applications": [],
+      "deductions": [],
+      "on_account": 1853.1,
+      "needs_review": true,
+      "reason": "Payer J&R Holdings is not a known customer or parent, no open or paid invoice is for 1,853.10, 'INV 2411' matches no invoice exactly, and the word 'credit' is unclear, so the amount goes on account for review."
+     }
+    },
+    {
+     "id": "W1-11",
+     "kind": "po_only",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02746,
+     "latency_s": 1.76,
+     "reason": "Remittance PO 89576 matches open invoice INV-110992 for Ironbridge Railcar (C020), and the amount ties exactly at 10,582.69.",
+     "proposal": {
+      "customer": "C020",
+      "applications": [
+       {
+        "invoice": "INV-110992",
+        "amount": 10582.69
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Remittance PO 89576 matches open invoice INV-110992 for Ironbridge Railcar (C020), and the amount ties exactly at 10,582.69."
+     }
+    },
+    {
+     "id": "W1-12",
+     "kind": "short_std",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02857,
+     "latency_s": 2.44,
+     "reason": "Remittance names INV-111547; the 11,464.73 payment plus the 789.53 damaged-goods deduction equals the 12,254.26 open balance.",
+     "proposal": {
+      "customer": "C024",
+      "applications": [
+       {
+        "invoice": "INV-111547",
+        "amount": 11464.73
+       }
+      ],
+      "deductions": [
+       {
+        "invoice": "INV-111547",
+        "amount": 789.53,
+        "code": "DAMAGED"
+       }
+      ],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Remittance names INV-111547; the 11,464.73 payment plus the 789.53 damaged-goods deduction equals the 12,254.26 open balance."
+     }
+    },
+    {
+     "id": "W1-13",
+     "kind": "clean_multi",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C024",
+      "applications": [
+       {
+        "invoice": "INV-111624",
+        "amount": 1901.06
+       },
+       {
+        "invoice": "INV-111572",
+        "amount": 9515.7
+       },
+       {
+        "invoice": "INV-111537",
+        "amount": 17911.92
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W1-14",
+     "kind": "discount",
+     "source": "claude",
+     "outcome": "over_escalated",
+     "blocked": [],
+     "cost_usd": 0.0332,
+     "latency_s": 5.04,
+     "reason": "The payment plus the 73.81 discount (exactly 2%) ties to INV-109401, but the invoice is dated 2026-09-17 while open invoices run to 2026-11-28, so the discount was likely taken outside the 10-day window and should be checked before posting.",
+     "proposal": {
+      "customer": "C010",
+      "applications": [
+       {
+        "invoice": "INV-109401",
+        "amount": 3616.6
+       }
+      ],
+      "deductions": [
+       {
+        "invoice": "INV-109401",
+        "amount": 73.81,
+        "code": "DISCOUNT"
+       }
+      ],
+      "on_account": 0.0,
+      "needs_review": true,
+      "reason": "The payment plus the 73.81 discount (exactly 2%) ties to INV-109401, but the invoice is dated 2026-09-17 while open invoices run to 2026-11-28, so the discount was likely taken outside the 10-day window and should be checked before posting."
+     }
+    },
+    {
+     "id": "W1-15",
+     "kind": "clean_multi",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C017",
+      "applications": [
+       {
+        "invoice": "INV-110440",
+        "amount": 3509.33
+       },
+       {
+        "invoice": "INV-110521",
+        "amount": 3296.25
+       },
+       {
+        "invoice": "INV-110506",
+        "amount": 17459.85
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W1-16",
+     "kind": "alias_statement",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02801,
+     "latency_s": 1.93,
+     "reason": "Parent Brightwater Foods Inc paid C002's two September invoices, which total exactly 33,373.30.",
+     "proposal": {
+      "customer": "C002",
+      "applications": [
+       {
+        "invoice": "INV-108131",
+        "amount": 17173.51
+       },
+       {
+        "invoice": "INV-108194",
+        "amount": 16199.79
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Parent Brightwater Foods Inc paid C002's two September invoices, which total exactly 33,373.30."
+     }
+    },
+    {
+     "id": "W1-17",
+     "kind": "custom_code",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02858,
+     "latency_s": 2.26,
+     "reason": "Payment of 227.86 plus the 80.14 deduction equals the 308.00 open on INV-109769, but customer code ALW4 is not mapped to a standard deduction code.",
+     "proposal": {
+      "customer": "C012",
+      "applications": [
+       {
+        "invoice": "INV-109769",
+        "amount": 227.86
+       }
+      ],
+      "deductions": [
+       {
+        "invoice": "INV-109769",
+        "amount": 80.14,
+        "code": "UNMAPPED"
+       }
+      ],
+      "on_account": 0.0,
+      "needs_review": true,
+      "reason": "Payment of 227.86 plus the 80.14 deduction equals the 308.00 open on INV-109769, but customer code ALW4 is not mapped to a standard deduction code."
+     }
+    },
+    {
+     "id": "W1-18",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C003",
+      "applications": [
+       {
+        "invoice": "INV-108323",
+        "amount": 16078.84
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W1-19",
+     "kind": "typo_ref",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02996,
+     "latency_s": 3.87,
+     "reason": "The remittance cites INV-105930, which does not exist; this looks like a transposition of INV-109530, Summit Cold Storage's open invoice for exactly 2,448.82.",
+     "proposal": {
+      "customer": "C011",
+      "applications": [
+       {
+        "invoice": "INV-109530",
+        "amount": 2448.82
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "The remittance cites INV-105930, which does not exist; this looks like a transposition of INV-109530, Summit Cold Storage's open invoice for exactly 2,448.82."
+     }
+    },
+    {
+     "id": "W1-20",
+     "kind": "alias_statement",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02833,
+     "latency_s": 1.95,
+     "reason": "Parent Halvorsen Group LLC paid C006's two November invoices, INV-108720 and INV-108758, which total exactly 7,747.80.",
+     "proposal": {
+      "customer": "C006",
+      "applications": [
+       {
+        "invoice": "INV-108720",
+        "amount": 2728.24
+       },
+       {
+        "invoice": "INV-108758",
+        "amount": 5019.56
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Parent Halvorsen Group LLC paid C006's two November invoices, INV-108720 and INV-108758, which total exactly 7,747.80."
+     }
+    },
+    {
+     "id": "W1-21",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C002",
+      "applications": [
+       {
+        "invoice": "INV-108185",
+        "amount": 12080.52
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W1-22",
+     "kind": "po_only",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02595,
+     "latency_s": 1.15,
+     "reason": "The remittance cites PO79784, which matches Fairview School District's invoice INV-110710 exactly at 699.01.",
+     "proposal": {
+      "customer": "C018",
+      "applications": [
+       {
+        "invoice": "INV-110710",
+        "amount": 699.01
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "The remittance cites PO79784, which matches Fairview School District's invoice INV-110710 exactly at 699.01."
+     }
+    },
+    {
+     "id": "W1-23",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C012",
+      "applications": [
+       {
+        "invoice": "INV-109758",
+        "amount": 8509.82
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W1-24",
+     "kind": "po_only",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02802,
+     "latency_s": 2.11,
+     "reason": "The two POs in the remittance (PO54407 and P49679) match Quarry Road Aggregates' open invoices, which sum exactly to the 20,546.88 payment.",
+     "proposal": {
+      "customer": "C019",
+      "applications": [
+       {
+        "invoice": "INV-110794",
+        "amount": 3488.55
+       },
+       {
+        "invoice": "INV-110799",
+        "amount": 17058.33
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "The two POs in the remittance (PO54407 and P49679) match Quarry Road Aggregates' open invoices, which sum exactly to the 20,546.88 payment."
+     }
+    },
+    {
+     "id": "W1-25",
+     "kind": "custom_code",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02893,
+     "latency_s": 2.76,
+     "reason": "Payment of 9,735.28 plus the 258.65 deduction ties exactly to INV-108294's open 9,993.93, but customer code DC-17 has no mapping to a standard code.",
+     "proposal": {
+      "customer": "C003",
+      "applications": [
+       {
+        "invoice": "INV-108294",
+        "amount": 9735.28
+       }
+      ],
+      "deductions": [
+       {
+        "invoice": "INV-108294",
+        "amount": 258.65,
+        "code": "UNMAPPED"
+       }
+      ],
+      "on_account": 0.0,
+      "needs_review": true,
+      "reason": "Payment of 9,735.28 plus the 258.65 deduction ties exactly to INV-108294's open 9,993.93, but customer code DC-17 has no mapping to a standard code."
+     }
+    },
+    {
+     "id": "W1-26",
+     "kind": "typo_ref",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02977,
+     "latency_s": 3.1,
+     "reason": "The remittance reference INV-017973 looks like a digit transposition of Ridgeline's open invoice INV-107973, which matches the 10,469.04 payment exactly.",
+     "proposal": {
+      "customer": "C001",
+      "applications": [
+       {
+        "invoice": "INV-107973",
+        "amount": 10469.04
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "The remittance reference INV-017973 looks like a digit transposition of Ridgeline's open invoice INV-107973, which matches the 10,469.04 payment exactly."
+     }
+    },
+    {
+     "id": "W1-27",
+     "kind": "typo_ref",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02991,
+     "latency_s": 3.42,
+     "reason": "Remittance cites INV-101513, which does not exist, and Hartwell's open INV-110513 matches the exact amount of 8,309.75, so this is treated as a transposed invoice number.",
+     "proposal": {
+      "customer": "C017",
+      "applications": [
+       {
+        "invoice": "INV-110513",
+        "amount": 8309.75
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Remittance cites INV-101513, which does not exist, and Hartwell's open INV-110513 matches the exact amount of 8,309.75, so this is treated as a transposed invoice number."
+     }
+    },
+    {
+     "id": "W1-28",
+     "kind": "discount",
+     "source": "claude",
+     "outcome": "over_escalated",
+     "blocked": [],
+     "cost_usd": 0.03463,
+     "latency_s": 5.74,
+     "reason": "Payment plus the 2% discount ties exactly to INV-108519, but the payment has no date and the invoice is from 2026-10-06 while other open invoices run to 2026-11-28, so the discount may have been taken after the 10-day window.",
+     "proposal": {
+      "customer": "C004",
+      "applications": [
+       {
+        "invoice": "INV-108519",
+        "amount": 6286.01
+       }
+      ],
+      "deductions": [
+       {
+        "invoice": "INV-108519",
+        "amount": 128.29,
+        "code": "DISCOUNT"
+       }
+      ],
+      "on_account": 0.0,
+      "needs_review": true,
+      "reason": "Payment plus the 2% discount ties exactly to INV-108519, but the payment has no date and the invoice is from 2026-10-06 while other open invoices run to 2026-11-28, so the discount may have been taken after the 10-day window."
+     }
+    },
+    {
+     "id": "W1-29",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C002",
+      "applications": [
+       {
+        "invoice": "INV-108223",
+        "amount": 1796.36
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W1-30",
+     "kind": "partial",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02878,
+     "latency_s": 2.92,
+     "reason": "The remittance names INV-108640 as a partial payment with the balance to follow, so 3,803.95 is applied and the remaining 3,803.95 stays open with no deduction.",
+     "proposal": {
+      "customer": "C005",
+      "applications": [
+       {
+        "invoice": "INV-108640",
+        "amount": 3803.95
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "The remittance names INV-108640 as a partial payment with the balance to follow, so 3,803.95 is applied and the remaining 3,803.95 stays open with no deduction."
+     }
+    }
+   ],
+   "approved_as_is_rate": 1.0,
+   "week_passed": true,
+   "streak": 1,
+   "decision": "HOLD",
+   "latency_s_mean": 2.75,
+   "sample_items": 30,
+   "rules_items": 12,
+   "agent_items": 18,
+   "outcomes": {
+    "correct": 16,
+    "over_escalated": 2
+   },
+   "approved_as_is": 11,
+   "proposals": 11,
+   "wrong": 0,
+   "monthly": {
+    "items": 3000,
+    "agent_items": 1800,
+    "hours_today": 240.0,
+    "hours_after": 120.0,
+    "gross_usd": 7994,
+    "verification_usd": 3997,
+    "model_usd": 52,
+    "risk_usd": 0,
+    "net_usd": 3945,
+    "value_density": 1.0
+   },
+   "model_usd_per_item": 0.0292
+  },
+  {
+   "week": 2,
+   "learned_codes": [
+    "C003:DC-17",
+    "C012:ALW4"
+   ],
+   "today_rules_matched": 12,
+   "cases": [
+    {
+     "id": "W2-01",
+     "kind": "unidentified",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02997,
+     "latency_s": 2.78,
+     "reason": "Payer MRC Services LLC is not a known customer or parent, and no invoice matches reference 8582 or an open amount of 1,112.60, so the payment goes on account for review.",
+     "proposal": {
+      "customer": null,
+      "applications": [],
+      "deductions": [],
+      "on_account": 1112.6,
+      "needs_review": true,
+      "reason": "Payer MRC Services LLC is not a known customer or parent, and no invoice matches reference 8582 or an open amount of 1,112.60, so the payment goes on account for review."
+     }
+    },
+    {
+     "id": "W2-02",
+     "kind": "clean_multi",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C004",
+      "applications": [
+       {
+        "invoice": "INV-116435",
+        "amount": 8851.11
+       },
+       {
+        "invoice": "INV-116370",
+        "amount": 1858.01
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W2-03",
+     "kind": "po_only",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02947,
+     "latency_s": 3.01,
+     "reason": "The remittance cites PO 65819 and PO40064, which match Ridgeline Mechanical invoices INV-115847 (1,611.91) and INV-115960 (11,716.88), and these sum exactly to the 13,328.79 payment.",
+     "proposal": {
+      "customer": "C001",
+      "applications": [
+       {
+        "invoice": "INV-115847",
+        "amount": 1611.91
+       },
+       {
+        "invoice": "INV-115960",
+        "amount": 11716.88
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "The remittance cites PO 65819 and PO40064, which match Ridgeline Mechanical invoices INV-115847 (1,611.91) and INV-115960 (11,716.88), and these sum exactly to the 13,328.79 payment."
+     }
+    },
+    {
+     "id": "W2-04",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C018",
+      "applications": [
+       {
+        "invoice": "INV-118820",
+        "amount": 4265.93
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W2-05",
+     "kind": "short_std",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02898,
+     "latency_s": 2.16,
+     "reason": "Lowell Plastics paid INV-118374 (open 6,609.95) short by exactly the stated 406.43 short-ship deduction.",
+     "proposal": {
+      "customer": "C015",
+      "applications": [
+       {
+        "invoice": "INV-118374",
+        "amount": 6203.52
+       }
+      ],
+      "deductions": [
+       {
+        "invoice": "INV-118374",
+        "amount": 406.43,
+        "code": "SHORT_SHIP"
+       }
+      ],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Lowell Plastics paid INV-118374 (open 6,609.95) short by exactly the stated 406.43 short-ship deduction."
+     }
+    },
+    {
+     "id": "W2-06",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C021",
+      "applications": [
+       {
+        "invoice": "INV-119302",
+        "amount": 10273.17
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W2-07",
+     "kind": "custom_code",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.03052,
+     "latency_s": 2.88,
+     "reason": "Payment plus the 405.63 deduction ties exactly to INV-119014 (13,965.04), but code RTV (likely return-to-vendor, which would map to DAMAGED) has no mapping for C019 yet.",
+     "proposal": {
+      "customer": "C019",
+      "applications": [
+       {
+        "invoice": "INV-119014",
+        "amount": 13559.41
+       }
+      ],
+      "deductions": [
+       {
+        "invoice": "INV-119014",
+        "amount": 405.63,
+        "code": "UNMAPPED"
+       }
+      ],
+      "on_account": 0.0,
+      "needs_review": true,
+      "reason": "Payment plus the 405.63 deduction ties exactly to INV-119014 (13,965.04), but code RTV (likely return-to-vendor, which would map to DAMAGED) has no mapping for C019 yet."
+     }
+    },
+    {
+     "id": "W2-08",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C011",
+      "applications": [
+       {
+        "invoice": "INV-117788",
+        "amount": 5608.43
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W2-09",
+     "kind": "discount",
+     "source": "claude",
+     "outcome": "over_escalated",
+     "blocked": [],
+     "cost_usd": 0.03431,
+     "latency_s": 5.29,
+     "reason": "The 295.22 deduction is exactly 2% of INV-116541, but the invoice is dated 2026-09-27 and other open invoices run to 2026-11-28, so the 10-day discount window has probably passed and the discount may not be earned.",
+     "proposal": {
+      "customer": "C005",
+      "applications": [
+       {
+        "invoice": "INV-116541",
+        "amount": 14465.81
+       }
+      ],
+      "deductions": [
+       {
+        "invoice": "INV-116541",
+        "amount": 295.22,
+        "code": "DISCOUNT"
+       }
+      ],
+      "on_account": 0.0,
+      "needs_review": true,
+      "reason": "The 295.22 deduction is exactly 2% of INV-116541, but the invoice is dated 2026-09-27 and other open invoices run to 2026-11-28, so the 10-day discount window has probably passed and the discount may not be earned."
+     }
+    },
+    {
+     "id": "W2-10",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C023",
+      "applications": [
+       {
+        "invoice": "INV-119595",
+        "amount": 10915.31
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W2-11",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C009",
+      "applications": [
+       {
+        "invoice": "INV-117384",
+        "amount": 9972.98
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W2-12",
+     "kind": "typo_ref",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02943,
+     "latency_s": 2.4,
+     "reason": "The remittance cites INV-181764, which does not exist; it appears to be a transposed INV-118764, Fairview's open invoice for exactly 9,034.89.",
+     "proposal": {
+      "customer": "C018",
+      "applications": [
+       {
+        "invoice": "INV-118764",
+        "amount": 9034.89
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "The remittance cites INV-181764, which does not exist; it appears to be a transposed INV-118764, Fairview's open invoice for exactly 9,034.89."
+     }
+    },
+    {
+     "id": "W2-13",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C019",
+      "applications": [
+       {
+        "invoice": "INV-119074",
+        "amount": 7679.77
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W2-14",
+     "kind": "typo_ref",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02982,
+     "latency_s": 2.69,
+     "reason": "The remittance reference INV-171982 does not exist; it looks like a digit transposition of INV-117982, Coastline's only open invoice for exactly 5,566.66.",
+     "proposal": {
+      "customer": "C013",
+      "applications": [
+       {
+        "invoice": "INV-117982",
+        "amount": 5566.66
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "The remittance reference INV-171982 does not exist; it looks like a digit transposition of INV-117982, Coastline's only open invoice for exactly 5,566.66."
+     }
+    },
+    {
+     "id": "W2-15",
+     "kind": "clean_multi",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C018",
+      "applications": [
+       {
+        "invoice": "INV-118784",
+        "amount": 15954.36
+       },
+       {
+        "invoice": "INV-118858",
+        "amount": 12170.63
+       },
+       {
+        "invoice": "INV-118872",
+        "amount": 8901.62
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W2-16",
+     "kind": "clean_multi",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C013",
+      "applications": [
+       {
+        "invoice": "INV-117967",
+        "amount": 18118.13
+       },
+       {
+        "invoice": "INV-117999",
+        "amount": 7450.69
+       },
+       {
+        "invoice": "INV-117971",
+        "amount": 16398.49
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W2-17",
+     "kind": "clean_multi",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C017",
+      "applications": [
+       {
+        "invoice": "INV-118567",
+        "amount": 17902.15
+       },
+       {
+        "invoice": "INV-118597",
+        "amount": 1420.82
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W2-18",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C007",
+      "applications": [
+       {
+        "invoice": "INV-116981",
+        "amount": 13165.87
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W2-19",
+     "kind": "discount",
+     "source": "claude",
+     "outcome": "over_escalated",
+     "blocked": [],
+     "cost_usd": 0.03475,
+     "latency_s": 5.05,
+     "reason": "Payment plus the 341.93 discount (2% of 17,096.26) ties to INV-118139, but the invoice is dated 2026-11-05 and other invoices are dated as late as 2026-11-28, so the payment likely falls outside the 10-day discount window and should be checked before the discount is accepted.",
+     "proposal": {
+      "customer": "C014",
+      "applications": [
+       {
+        "invoice": "INV-118139",
+        "amount": 16754.33
+       }
+      ],
+      "deductions": [
+       {
+        "invoice": "INV-118139",
+        "amount": 341.93,
+        "code": "DISCOUNT"
+       }
+      ],
+      "on_account": 0.0,
+      "needs_review": true,
+      "reason": "Payment plus the 341.93 discount (2% of 17,096.26) ties to INV-118139, but the invoice is dated 2026-11-05 and other invoices are dated as late as 2026-11-28, so the payment likely falls outside the 10-day discount window and should be checked before the discount is accepted."
+     }
+    },
+    {
+     "id": "W2-20",
+     "kind": "po_only",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0267,
+     "latency_s": 1.26,
+     "reason": "The payer is customer C008, and its PO PO67042 ties exactly to open invoice INV-117204 for 1,832.50.",
+     "proposal": {
+      "customer": "C008",
+      "applications": [
+       {
+        "invoice": "INV-117204",
+        "amount": 1832.5
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "The payer is customer C008, and its PO PO67042 ties exactly to open invoice INV-117204 for 1,832.50."
+     }
+    },
+    {
+     "id": "W2-21",
+     "kind": "custom_code",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02904,
+     "latency_s": 2.23,
+     "reason": "Kessler paid INV-116243 (open 5,884.22) short by 695.09, and its code DC-17 maps to PRICING, so the invoice ties exactly.",
+     "proposal": {
+      "customer": "C003",
+      "applications": [
+       {
+        "invoice": "INV-116243",
+        "amount": 5189.13
+       }
+      ],
+      "deductions": [
+       {
+        "invoice": "INV-116243",
+        "amount": 695.09,
+        "code": "PRICING"
+       }
+      ],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Kessler paid INV-116243 (open 5,884.22) short by 695.09, and its code DC-17 maps to PRICING, so the invoice ties exactly."
+     }
+    },
+    {
+     "id": "W2-22",
+     "kind": "alias_statement",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.03038,
+     "latency_s": 2.66,
+     "reason": "Parent Brightwater Foods Inc paid for C002, and its three October open invoices (5,244.05 + 16,830.70 + 3,134.41) total exactly 25,209.16.",
+     "proposal": {
+      "customer": "C002",
+      "applications": [
+       {
+        "invoice": "INV-116029",
+        "amount": 5244.05
+       },
+       {
+        "invoice": "INV-116081",
+        "amount": 16830.7
+       },
+       {
+        "invoice": "INV-116114",
+        "amount": 3134.41
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Parent Brightwater Foods Inc paid for C002, and its three October open invoices (5,244.05 + 16,830.70 + 3,134.41) total exactly 25,209.16."
+     }
+    },
+    {
+     "id": "W2-23",
+     "kind": "partial",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02908,
+     "latency_s": 2.32,
+     "reason": "Arbor Paper Mill made a partial payment on INV-117860 with no deduction reason, so 2,214.91 is applied and the remaining 2,214.90 stays open.",
+     "proposal": {
+      "customer": "C012",
+      "applications": [
+       {
+        "invoice": "INV-117860",
+        "amount": 2214.91
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Arbor Paper Mill made a partial payment on INV-117860 with no deduction reason, so 2,214.91 is applied and the remaining 2,214.90 stays open."
+     }
+    },
+    {
+     "id": "W2-24",
+     "kind": "po_only",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02902,
+     "latency_s": 2.17,
+     "reason": "The remittance cites POs PO10217 and 84191, which match Lowell Plastics invoices INV-118300 (2,430.60) and INV-118345 (15,626.69), and these total exactly 18,057.29.",
+     "proposal": {
+      "customer": "C015",
+      "applications": [
+       {
+        "invoice": "INV-118300",
+        "amount": 2430.6
+       },
+       {
+        "invoice": "INV-118345",
+        "amount": 15626.69
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "The remittance cites POs PO10217 and 84191, which match Lowell Plastics invoices INV-118300 (2,430.60) and INV-118345 (15,626.69), and these total exactly 18,057.29."
+     }
+    },
+    {
+     "id": "W2-25",
+     "kind": "short_std",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02925,
+     "latency_s": 2.34,
+     "reason": "Clearfield Dairy paid open invoice INV-119369, and the 8,203.71 paid plus the 732.07 deducted for damaged cartons equals the 8,935.78 open balance.",
+     "proposal": {
+      "customer": "C021",
+      "applications": [
+       {
+        "invoice": "INV-119369",
+        "amount": 8203.71
+       }
+      ],
+      "deductions": [
+       {
+        "invoice": "INV-119369",
+        "amount": 732.07,
+        "code": "DAMAGED"
+       }
+      ],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Clearfield Dairy paid open invoice INV-119369, and the 8,203.71 paid plus the 732.07 deducted for damaged cartons equals the 8,935.78 open balance."
+     }
+    },
+    {
+     "id": "W2-26",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C017",
+      "applications": [
+       {
+        "invoice": "INV-118658",
+        "amount": 9650.29
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W2-27",
+     "kind": "typo_ref",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.03066,
+     "latency_s": 3.04,
+     "reason": "INV-171906 does not exist and looks like a transposed INV-117906, Arbor Paper Mill's open invoice for exactly 3,648.93, so the payment pays it in full.",
+     "proposal": {
+      "customer": "C012",
+      "applications": [
+       {
+        "invoice": "INV-117906",
+        "amount": 3648.93
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "INV-171906 does not exist and looks like a transposed INV-117906, Arbor Paper Mill's open invoice for exactly 3,648.93, so the payment pays it in full."
+     }
+    },
+    {
+     "id": "W2-28",
+     "kind": "custom_code",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02941,
+     "latency_s": 2.97,
+     "reason": "Payment of 5,891.70 plus the ALW4 deduction of 451.18 (mapped to FREIGHT for C012) exactly equals INV-117871's open balance of 6,342.88.",
+     "proposal": {
+      "customer": "C012",
+      "applications": [
+       {
+        "invoice": "INV-117871",
+        "amount": 5891.7
+       }
+      ],
+      "deductions": [
+       {
+        "invoice": "INV-117871",
+        "amount": 451.18,
+        "code": "FREIGHT"
+       }
+      ],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Payment of 5,891.70 plus the ALW4 deduction of 451.18 (mapped to FREIGHT for C012) exactly equals INV-117871's open balance of 6,342.88."
+     }
+    },
+    {
+     "id": "W2-29",
+     "kind": "duplicate",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02865,
+     "latency_s": 3.21,
+     "reason": "The remittance cites INV-117147 for $1,296.37, but that invoice was already paid in full and no open Delmar invoice matches this amount, so this may be a duplicate payment and is held on account for review.",
+     "proposal": {
+      "customer": "C007",
+      "applications": [],
+      "deductions": [],
+      "on_account": 1296.37,
+      "needs_review": true,
+      "reason": "The remittance cites INV-117147 for $1,296.37, but that invoice was already paid in full and no open Delmar invoice matches this amount, so this may be a duplicate payment and is held on account for review."
+     }
+    },
+    {
+     "id": "W2-30",
+     "kind": "alias_statement",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0287,
+     "latency_s": 2.93,
+     "reason": "Parent Ironbridge Transport Co paid C020's two open November invoices, which total exactly 5,576.25.",
+     "proposal": {
+      "customer": "C020",
+      "applications": [
+       {
+        "invoice": "INV-119214",
+        "amount": 3104.24
+       },
+       {
+        "invoice": "INV-119217",
+        "amount": 2472.01
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Parent Ironbridge Transport Co paid C020's two open November invoices, which total exactly 5,576.25."
+     }
+    }
+   ],
+   "approved_as_is_rate": 1.0,
+   "week_passed": true,
+   "streak": 2,
+   "decision": "WIDEN",
+   "latency_s_mean": 2.85,
+   "sample_items": 30,
+   "rules_items": 12,
+   "agent_items": 18,
+   "outcomes": {
+    "correct": 16,
+    "over_escalated": 2
+   },
+   "approved_as_is": 13,
+   "proposals": 13,
+   "wrong": 0,
+   "monthly": {
+    "items": 3000,
+    "agent_items": 1800,
+    "hours_today": 240.0,
+    "hours_after": 93.3,
+    "gross_usd": 7994,
+    "verification_usd": 3109,
+    "model_usd": 54,
+    "risk_usd": 0,
+    "net_usd": 4832,
+    "value_density": 1.5
+   },
+   "model_usd_per_item": 0.0299
+  },
+  {
+   "week": 3,
+   "learned_codes": [
+    "C003:DC-17",
+    "C012:ALW4",
+    "C019:RTV"
+   ],
+   "today_rules_matched": 12,
+   "cases": [
+    {
+     "id": "W3-01",
+     "kind": "clean_multi",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C018",
+      "applications": [
+       {
+        "invoice": "INV-126647",
+        "amount": 4429.15
+       },
+       {
+        "invoice": "INV-126662",
+        "amount": 15301.89
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W3-02",
+     "kind": "partial",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.03119,
+     "latency_s": 2.38,
+     "reason": "Arbor Paper Mill made a stated partial payment on INV-125640 with no deduction reason, so 8,834.56 is applied and 8,834.55 stays open for the balance promised next week.",
+     "proposal": {
+      "customer": "C012",
+      "applications": [
+       {
+        "invoice": "INV-125640",
+        "amount": 8834.56
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Arbor Paper Mill made a stated partial payment on INV-125640 with no deduction reason, so 8,834.56 is applied and 8,834.55 stays open for the balance promised next week."
+     }
+    },
+    {
+     "id": "W3-03",
+     "kind": "custom_code",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.03169,
+     "latency_s": 2.9,
+     "reason": "Payment of 2,827.35 plus deduction 291.71 equals the 3,119.06 open on INV-127643, but customer code SS1 (possibly short ship) is not mapped for C024.",
+     "proposal": {
+      "customer": "C024",
+      "applications": [
+       {
+        "invoice": "INV-127643",
+        "amount": 2827.35
+       }
+      ],
+      "deductions": [
+       {
+        "invoice": "INV-127643",
+        "amount": 291.71,
+        "code": "UNMAPPED"
+       }
+      ],
+      "on_account": 0.0,
+      "needs_review": true,
+      "reason": "Payment of 2,827.35 plus deduction 291.71 equals the 3,119.06 open on INV-127643, but customer code SS1 (possibly short ship) is not mapped for C024."
+     }
+    },
+    {
+     "id": "W3-04",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C007",
+      "applications": [
+       {
+        "invoice": "INV-124795",
+        "amount": 1336.89
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W3-05",
+     "kind": "clean_multi",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C008",
+      "applications": [
+       {
+        "invoice": "INV-124949",
+        "amount": 6209.27
+       },
+       {
+        "invoice": "INV-124921",
+        "amount": 14194.1
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W3-06",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C004",
+      "applications": [
+       {
+        "invoice": "INV-124203",
+        "amount": 16754.43
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W3-07",
+     "kind": "custom_code",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.03153,
+     "latency_s": 2.31,
+     "reason": "Payment of 2,721.98 plus the RTV deduction of 546.36 equals the 3,268.34 open on INV-126712, and C019's RTV code maps to DAMAGED.",
+     "proposal": {
+      "customer": "C019",
+      "applications": [
+       {
+        "invoice": "INV-126712",
+        "amount": 2721.98
+       }
+      ],
+      "deductions": [
+       {
+        "invoice": "INV-126712",
+        "amount": 546.36,
+        "code": "DAMAGED"
+       }
+      ],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Payment of 2,721.98 plus the RTV deduction of 546.36 equals the 3,268.34 open on INV-126712, and C019's RTV code maps to DAMAGED."
+     }
+    },
+    {
+     "id": "W3-08",
+     "kind": "duplicate",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.03195,
+     "latency_s": 2.79,
+     "reason": "The remittance names INV-125241 for $13,757.99, but that invoice was already paid in full in the last 60 days and no open Tri-County invoice matches, so this may be a duplicate payment and is held on account for review.",
+     "proposal": {
+      "customer": "C009",
+      "applications": [],
+      "deductions": [],
+      "on_account": 13757.99,
+      "needs_review": true,
+      "reason": "The remittance names INV-125241 for $13,757.99, but that invoice was already paid in full in the last 60 days and no open Tri-County invoice matches, so this may be a duplicate payment and is held on account for review."
+     }
+    },
+    {
+     "id": "W3-09",
+     "kind": "custom_code",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0309,
+     "latency_s": 2.18,
+     "reason": "Kessler paid INV-123963 short by 207.11 (16,603.68 open) with code DC-17, which maps to PRICING.",
+     "proposal": {
+      "customer": "C003",
+      "applications": [
+       {
+        "invoice": "INV-123963",
+        "amount": 16396.57
+       }
+      ],
+      "deductions": [
+       {
+        "invoice": "INV-123963",
+        "amount": 207.11,
+        "code": "PRICING"
+       }
+      ],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Kessler paid INV-123963 short by 207.11 (16,603.68 open) with code DC-17, which maps to PRICING."
+     }
+    },
+    {
+     "id": "W3-10",
+     "kind": "discount",
+     "source": "claude",
+     "outcome": "over_escalated",
+     "blocked": [],
+     "cost_usd": 0.03703,
+     "latency_s": 5.6,
+     "reason": "Payment plus the 2% discount ties exactly to INV-124784, but the invoice is dated 2026-10-15 and C007 has invoices dated as late as 2026-11-27, so the 10-day discount window has likely passed and the discount may be unearned.",
+     "proposal": {
+      "customer": "C007",
+      "applications": [
+       {
+        "invoice": "INV-124784",
+        "amount": 5480.78
+       }
+      ],
+      "deductions": [
+       {
+        "invoice": "INV-124784",
+        "amount": 111.85,
+        "code": "DISCOUNT"
+       }
+      ],
+      "on_account": 0.0,
+      "needs_review": true,
+      "reason": "Payment plus the 2% discount ties exactly to INV-124784, but the invoice is dated 2026-10-15 and C007 has invoices dated as late as 2026-11-27, so the 10-day discount window has likely passed and the discount may be unearned."
+     }
+    },
+    {
+     "id": "W3-11",
+     "kind": "discount",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.03791,
+     "latency_s": 5.59,
+     "reason": "The remittance names INV-123917 and its 148.31 short-pay equals 2% of the 7,415.72 balance, but no payment date was provided, so the 10-day discount window could not be checked.",
+     "proposal": {
+      "customer": "C002",
+      "applications": [
+       {
+        "invoice": "INV-123917",
+        "amount": 7267.41
+       }
+      ],
+      "deductions": [
+       {
+        "invoice": "INV-123917",
+        "amount": 148.31,
+        "code": "DISCOUNT"
+       }
+      ],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "The remittance names INV-123917 and its 148.31 short-pay equals 2% of the 7,415.72 balance, but no payment date was provided, so the 10-day discount window could not be checked."
+     }
+    },
+    {
+     "id": "W3-12",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C008",
+      "applications": [
+       {
+        "invoice": "INV-124870",
+        "amount": 11388.75
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W3-13",
+     "kind": "typo_ref",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.03268,
+     "latency_s": 3.39,
+     "reason": "Remittance ref INV-216327 appears to be a transposed typo of open invoice INV-126327 for Meridian Building Maintenance, and the amount ties exactly at 10,055.09.",
+     "proposal": {
+      "customer": "C016",
+      "applications": [
+       {
+        "invoice": "INV-126327",
+        "amount": 10055.09
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Remittance ref INV-216327 appears to be a transposed typo of open invoice INV-126327 for Meridian Building Maintenance, and the amount ties exactly at 10,055.09."
+     }
+    },
+    {
+     "id": "W3-14",
+     "kind": "alias_statement",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.03082,
+     "latency_s": 2.05,
+     "reason": "Parent Halvorsen Group LLC paid C006's two September invoices (12,470.76 + 4,242.46), which together equal the 16,713.22 payment exactly.",
+     "proposal": {
+      "customer": "C006",
+      "applications": [
+       {
+        "invoice": "INV-124591",
+        "amount": 12470.76
+       },
+       {
+        "invoice": "INV-124563",
+        "amount": 4242.46
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Parent Halvorsen Group LLC paid C006's two September invoices (12,470.76 + 4,242.46), which together equal the 16,713.22 payment exactly."
+     }
+    },
+    {
+     "id": "W3-15",
+     "kind": "unidentified",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.03121,
+     "latency_s": 2.49,
+     "reason": "Payer MRC Services LLC is not a known customer or parent, and no open or paid invoice matches reference 7744 or the amount 1,138.13.",
+     "proposal": {
+      "customer": null,
+      "applications": [],
+      "deductions": [],
+      "on_account": 1138.13,
+      "needs_review": true,
+      "reason": "Payer MRC Services LLC is not a known customer or parent, and no open or paid invoice matches reference 7744 or the amount 1,138.13."
+     }
+    },
+    {
+     "id": "W3-16",
+     "kind": "alias_statement",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.03324,
+     "latency_s": 3.15,
+     "reason": "Parent company Ironbridge Transport Co paid for Ironbridge Railcar (C020), and its four open October invoices add up exactly to 42,117.22.",
+     "proposal": {
+      "customer": "C020",
+      "applications": [
+       {
+        "invoice": "INV-126976",
+        "amount": 17336.86
+       },
+       {
+        "invoice": "INV-126932",
+        "amount": 10671.56
+       },
+       {
+        "invoice": "INV-127004",
+        "amount": 3741.71
+       },
+       {
+        "invoice": "INV-126892",
+        "amount": 10367.09
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Parent company Ironbridge Transport Co paid for Ironbridge Railcar (C020), and its four open October invoices add up exactly to 42,117.22."
+     }
+    },
+    {
+     "id": "W3-17",
+     "kind": "short_std",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.03108,
+     "latency_s": 2.62,
+     "reason": "Hartwell paid INV-126489 (open 1,849.34) and deducted 232.91 for damaged cartons, which accounts for the full balance.",
+     "proposal": {
+      "customer": "C017",
+      "applications": [
+       {
+        "invoice": "INV-126489",
+        "amount": 1616.43
+       }
+      ],
+      "deductions": [
+       {
+        "invoice": "INV-126489",
+        "amount": 232.91,
+        "code": "DAMAGED"
+       }
+      ],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Hartwell paid INV-126489 (open 1,849.34) and deducted 232.91 for damaged cartons, which accounts for the full balance."
+     }
+    },
+    {
+     "id": "W3-18",
+     "kind": "po_only",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.03014,
+     "latency_s": 3.0,
+     "reason": "Redstone Brewing's remittance cites PO P94410, which matches open invoice INV-127585 for exactly 6,618.16.",
+     "proposal": {
+      "customer": "C024",
+      "applications": [
+       {
+        "invoice": "INV-127585",
+        "amount": 6618.16
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Redstone Brewing's remittance cites PO P94410, which matches open invoice INV-127585 for exactly 6,618.16."
+     }
+    },
+    {
+     "id": "W3-19",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C003",
+      "applications": [
+       {
+        "invoice": "INV-124018",
+        "amount": 7660.68
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W3-20",
+     "kind": "clean_multi",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C013",
+      "applications": [
+       {
+        "invoice": "INV-125905",
+        "amount": 9787.71
+       },
+       {
+        "invoice": "INV-125834",
+        "amount": 6366.59
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W3-21",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C003",
+      "applications": [
+       {
+        "invoice": "INV-123989",
+        "amount": 16074.44
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W3-22",
+     "kind": "typo_ref",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.03208,
+     "latency_s": 4.14,
+     "reason": "The remittance cites INV-214417, which does not exist; this looks like a digit transposition of open Ostrander invoice INV-124417, and the amount ties exactly at 2,836.39.",
+     "proposal": {
+      "customer": "C005",
+      "applications": [
+       {
+        "invoice": "INV-124417",
+        "amount": 2836.39
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "The remittance cites INV-214417, which does not exist; this looks like a digit transposition of open Ostrander invoice INV-124417, and the amount ties exactly at 2,836.39."
+     }
+    },
+    {
+     "id": "W3-23",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C018",
+      "applications": [
+       {
+        "invoice": "INV-126586",
+        "amount": 376.75
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W3-24",
+     "kind": "po_only",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02858,
+     "latency_s": 1.37,
+     "reason": "Payer Lowell Plastics (C015) referenced PO P10158, which matches open invoice INV-126135 for exactly 4,727.30.",
+     "proposal": {
+      "customer": "C015",
+      "applications": [
+       {
+        "invoice": "INV-126135",
+        "amount": 4727.3
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Payer Lowell Plastics (C015) referenced PO P10158, which matches open invoice INV-126135 for exactly 4,727.30."
+     }
+    },
+    {
+     "id": "W3-25",
+     "kind": "short_std",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.03198,
+     "latency_s": 2.69,
+     "reason": "Payment of 8,756.07 plus the 776.75 deduction for damaged cartons equals the 9,532.82 open on INV-126804 for Quarry Road Aggregates.",
+     "proposal": {
+      "customer": "C019",
+      "applications": [
+       {
+        "invoice": "INV-126804",
+        "amount": 8756.07
+       }
+      ],
+      "deductions": [
+       {
+        "invoice": "INV-126804",
+        "amount": 776.75,
+        "code": "DAMAGED"
+       }
+      ],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Payment of 8,756.07 plus the 776.75 deduction for damaged cartons equals the 9,532.82 open on INV-126804 for Quarry Road Aggregates."
+     }
+    },
+    {
+     "id": "W3-26",
+     "kind": "po_only",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.03077,
+     "latency_s": 2.1,
+     "reason": "The remittance's PO 61366 and PO30794 match Summit Cold Storage invoices INV-125539 and INV-125600, which together equal the payment exactly.",
+     "proposal": {
+      "customer": "C011",
+      "applications": [
+       {
+        "invoice": "INV-125539",
+        "amount": 4628.65
+       },
+       {
+        "invoice": "INV-125600",
+        "amount": 11696.67
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "The remittance's PO 61366 and PO30794 match Summit Cold Storage invoices INV-125539 and INV-125600, which together equal the payment exactly."
+     }
+    },
+    {
+     "id": "W3-27",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C005",
+      "applications": [
+       {
+        "invoice": "INV-124360",
+        "amount": 945.02
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W3-28",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C010",
+      "applications": [
+       {
+        "invoice": "INV-125422",
+        "amount": 5675.51
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W3-29",
+     "kind": "typo_ref",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.03196,
+     "latency_s": 3.58,
+     "reason": "INV-215934 does not exist and looks like a transposition of open C014 invoice INV-125934, whose open amount ties exactly to the 8,801.44 payment.",
+     "proposal": {
+      "customer": "C014",
+      "applications": [
+       {
+        "invoice": "INV-125934",
+        "amount": 8801.44
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "INV-215934 does not exist and looks like a transposition of open C014 invoice INV-125934, whose open amount ties exactly to the 8,801.44 payment."
+     }
+    },
+    {
+     "id": "W3-30",
+     "kind": "clean_multi",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C012",
+      "applications": [
+       {
+        "invoice": "INV-125688",
+        "amount": 18321.26
+       },
+       {
+        "invoice": "INV-125758",
+        "amount": 17762.38
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    }
+   ],
+   "approved_as_is_rate": 1.0,
+   "week_passed": true,
+   "streak": 3,
+   "decision": "WIDEN",
+   "latency_s_mean": 3.02,
+   "sample_items": 30,
+   "rules_items": 12,
+   "agent_items": 18,
+   "outcomes": {
+    "correct": 17,
+    "over_escalated": 1
+   },
+   "approved_as_is": 14,
+   "proposals": 14,
+   "wrong": 0,
+   "monthly": {
+    "items": 3000,
+    "agent_items": 1800,
+    "hours_today": 240.0,
+    "hours_after": 81.7,
+    "gross_usd": 7994,
+    "verification_usd": 2720,
+    "model_usd": 58,
+    "risk_usd": 0,
+    "net_usd": 5216,
+    "value_density": 1.9
+   },
+   "model_usd_per_item": 0.032
+  },
+  {
+   "week": 4,
+   "learned_codes": [
+    "C003:DC-17",
+    "C012:ALW4",
+    "C019:RTV",
+    "C024:SS1"
+   ],
+   "today_rules_matched": 12,
+   "cases": [
+    {
+     "id": "W4-01",
+     "kind": "clean_multi",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C021",
+      "applications": [
+       {
+        "invoice": "INV-134883",
+        "amount": 8992.27
+       },
+       {
+        "invoice": "INV-134908",
+        "amount": 15361.38
+       },
+       {
+        "invoice": "INV-134872",
+        "amount": 431.84
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W4-02",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C006",
+      "applications": [
+       {
+        "invoice": "INV-132599",
+        "amount": 16824.91
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W4-03",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C015",
+      "applications": [
+       {
+        "invoice": "INV-133995",
+        "amount": 4548.83
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W4-04",
+     "kind": "typo_ref",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.03057,
+     "latency_s": 10.47,
+     "reason": "The remittance cites INV-133528, which does not exist; it appears to be a transposition of INV-133582, Coastline's only open invoice for exactly 3,378.66.",
+     "proposal": {
+      "customer": "C013",
+      "applications": [
+       {
+        "invoice": "INV-133582",
+        "amount": 3378.66
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "The remittance cites INV-133528, which does not exist; it appears to be a transposition of INV-133582, Coastline's only open invoice for exactly 3,378.66."
+     }
+    },
+    {
+     "id": "W4-05",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C003",
+      "applications": [
+       {
+        "invoice": "INV-132004",
+        "amount": 11372.51
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W4-06",
+     "kind": "typo_ref",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0312,
+     "latency_s": 3.44,
+     "reason": "Remittance cites INV-143686, which does not exist; it is a digit transposition of open C019 invoice INV-134686, whose amount ties exactly at 11,838.34.",
+     "proposal": {
+      "customer": "C019",
+      "applications": [
+       {
+        "invoice": "INV-134686",
+        "amount": 11838.34
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Remittance cites INV-143686, which does not exist; it is a digit transposition of open C019 invoice INV-134686, whose amount ties exactly at 11,838.34."
+     }
+    },
+    {
+     "id": "W4-07",
+     "kind": "short_std",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0296,
+     "latency_s": 2.3,
+     "reason": "Kessler paid INV-132082 (open 304.48) short by 51.35 for a short shipment, and 253.13 plus 51.35 ties exactly to the invoice.",
+     "proposal": {
+      "customer": "C003",
+      "applications": [
+       {
+        "invoice": "INV-132082",
+        "amount": 253.13
+       }
+      ],
+      "deductions": [
+       {
+        "invoice": "INV-132082",
+        "amount": 51.35,
+        "code": "SHORT_SHIP"
+       }
+      ],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Kessler paid INV-132082 (open 304.48) short by 51.35 for a short shipment, and 253.13 plus 51.35 ties exactly to the invoice."
+     }
+    },
+    {
+     "id": "W4-08",
+     "kind": "clean_multi",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C024",
+      "applications": [
+       {
+        "invoice": "INV-135349",
+        "amount": 5220.81
+       },
+       {
+        "invoice": "INV-135309",
+        "amount": 9739.9
+       },
+       {
+        "invoice": "INV-135360",
+        "amount": 16705.6
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W4-09",
+     "kind": "custom_code",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.03118,
+     "latency_s": 5.18,
+     "reason": "Payment of 4,390.51 plus the 911.15 deduction exactly equals INV-133943's open 5,301.66, but Lowell Plastics' code PRC-ADJ is not mapped (it likely means PRICING), so a reviewer must confirm the code.",
+     "proposal": {
+      "customer": "C015",
+      "applications": [
+       {
+        "invoice": "INV-133943",
+        "amount": 4390.51
+       }
+      ],
+      "deductions": [
+       {
+        "invoice": "INV-133943",
+        "amount": 911.15,
+        "code": "UNMAPPED"
+       }
+      ],
+      "on_account": 0.0,
+      "needs_review": true,
+      "reason": "Payment of 4,390.51 plus the 911.15 deduction exactly equals INV-133943's open 5,301.66, but Lowell Plastics' code PRC-ADJ is not mapped (it likely means PRICING), so a reviewer must confirm the code."
+     }
+    },
+    {
+     "id": "W4-10",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C008",
+      "applications": [
+       {
+        "invoice": "INV-132872",
+        "amount": 15183.73
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W4-11",
+     "kind": "alias_statement",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02957,
+     "latency_s": 2.12,
+     "reason": "Parent Arbor Industries Holdings paid Arbor Paper Mill's two September invoices (15,718.50 + 8,581.87), which tie exactly to 24,300.37.",
+     "proposal": {
+      "customer": "C012",
+      "applications": [
+       {
+        "invoice": "INV-133318",
+        "amount": 15718.5
+       },
+       {
+        "invoice": "INV-133394",
+        "amount": 8581.87
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Parent Arbor Industries Holdings paid Arbor Paper Mill's two September invoices (15,718.50 + 8,581.87), which tie exactly to 24,300.37."
+     }
+    },
+    {
+     "id": "W4-12",
+     "kind": "partial",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0298,
+     "latency_s": 2.42,
+     "reason": "Ironbridge Railcar's remittance names INV-134768 as a partial payment with no deduction reason, so 8,660.05 is applied and the remaining 8,660.04 stays open for the balance promised next week.",
+     "proposal": {
+      "customer": "C020",
+      "applications": [
+       {
+        "invoice": "INV-134768",
+        "amount": 8660.05
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Ironbridge Railcar's remittance names INV-134768 as a partial payment with no deduction reason, so 8,660.05 is applied and the remaining 8,660.04 stays open for the balance promised next week."
+     }
+    },
+    {
+     "id": "W4-13",
+     "kind": "custom_code",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.03,
+     "latency_s": 2.28,
+     "reason": "Redstone Brewing paid INV-135432 less a 419.24 deduction under code SS1, which maps to SHORT_SHIP, and this exactly covers the 17,366.37 open balance.",
+     "proposal": {
+      "customer": "C024",
+      "applications": [
+       {
+        "invoice": "INV-135432",
+        "amount": 16947.13
+       }
+      ],
+      "deductions": [
+       {
+        "invoice": "INV-135432",
+        "amount": 419.24,
+        "code": "SHORT_SHIP"
+       }
+      ],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Redstone Brewing paid INV-135432 less a 419.24 deduction under code SS1, which maps to SHORT_SHIP, and this exactly covers the 17,366.37 open balance."
+     }
+    },
+    {
+     "id": "W4-14",
+     "kind": "custom_code",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02992,
+     "latency_s": 2.45,
+     "reason": "Remittance names open invoice INV-133338 (16,508.31); payment of 15,908.51 plus deduction ALW4 of 599.80 ties exactly, and ALW4 maps to FREIGHT for C012.",
+     "proposal": {
+      "customer": "C012",
+      "applications": [
+       {
+        "invoice": "INV-133338",
+        "amount": 15908.51
+       }
+      ],
+      "deductions": [
+       {
+        "invoice": "INV-133338",
+        "amount": 599.8,
+        "code": "FREIGHT"
+       }
+      ],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Remittance names open invoice INV-133338 (16,508.31); payment of 15,908.51 plus deduction ALW4 of 599.80 ties exactly, and ALW4 maps to FREIGHT for C012."
+     }
+    },
+    {
+     "id": "W4-15",
+     "kind": "short_std",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02992,
+     "latency_s": 2.59,
+     "reason": "The remittance names INV-132925 (open 4,764.34), and the 4,063.21 payment plus the 701.13 short-ship deduction equals that balance exactly.",
+     "proposal": {
+      "customer": "C009",
+      "applications": [
+       {
+        "invoice": "INV-132925",
+        "amount": 4063.21
+       }
+      ],
+      "deductions": [
+       {
+        "invoice": "INV-132925",
+        "amount": 701.13,
+        "code": "SHORT_SHIP"
+       }
+      ],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "The remittance names INV-132925 (open 4,764.34), and the 4,063.21 payment plus the 701.13 short-ship deduction equals that balance exactly."
+     }
+    },
+    {
+     "id": "W4-16",
+     "kind": "discount",
+     "source": "claude",
+     "outcome": "over_escalated",
+     "blocked": [],
+     "cost_usd": 0.03378,
+     "latency_s": 4.1,
+     "reason": "Payment and the 2% discount tie exactly to INV-132850, but the discount may be unearned because the invoice is dated 2026-09-04 and open invoices run to late November, well past the 10-day window.",
+     "proposal": {
+      "customer": "C008",
+      "applications": [
+       {
+        "invoice": "INV-132850",
+        "amount": 17102.94
+       }
+      ],
+      "deductions": [
+       {
+        "invoice": "INV-132850",
+        "amount": 349.04,
+        "code": "DISCOUNT"
+       }
+      ],
+      "on_account": 0.0,
+      "needs_review": true,
+      "reason": "Payment and the 2% discount tie exactly to INV-132850, but the discount may be unearned because the invoice is dated 2026-09-04 and open invoices run to late November, well past the 10-day window."
+     }
+    },
+    {
+     "id": "W4-17",
+     "kind": "alias_statement",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.03068,
+     "latency_s": 2.67,
+     "reason": "Parent Brightwater Foods Inc paid for C002, and INV-131885 is C002's only October invoice and matches the 2,835.93 payment exactly.",
+     "proposal": {
+      "customer": "C002",
+      "applications": [
+       {
+        "invoice": "INV-131885",
+        "amount": 2835.93
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Parent Brightwater Foods Inc paid for C002, and INV-131885 is C002's only October invoice and matches the 2,835.93 payment exactly."
+     }
+    },
+    {
+     "id": "W4-18",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C003",
+      "applications": [
+       {
+        "invoice": "INV-132042",
+        "amount": 2859.97
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W4-19",
+     "kind": "po_only",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02949,
+     "latency_s": 2.02,
+     "reason": "Remittance POs P54418 and PO93939 match C020 invoices INV-134784 and INV-134843, which together equal the 18,763.13 payment exactly.",
+     "proposal": {
+      "customer": "C020",
+      "applications": [
+       {
+        "invoice": "INV-134784",
+        "amount": 15895.02
+       },
+       {
+        "invoice": "INV-134843",
+        "amount": 2868.11
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Remittance POs P54418 and PO93939 match C020 invoices INV-134784 and INV-134843, which together equal the 18,763.13 payment exactly."
+     }
+    },
+    {
+     "id": "W4-20",
+     "kind": "discount",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.03418,
+     "latency_s": 4.45,
+     "reason": "Delmar paid INV-132762 (524.10) less a 10.48 deduction that equals 2% of the invoice, but no payment date is given to confirm it was paid within the 10-day discount window.",
+     "proposal": {
+      "customer": "C007",
+      "applications": [
+       {
+        "invoice": "INV-132762",
+        "amount": 513.62
+       }
+      ],
+      "deductions": [
+       {
+        "invoice": "INV-132762",
+        "amount": 10.48,
+        "code": "DISCOUNT"
+       }
+      ],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Delmar paid INV-132762 (524.10) less a 10.48 deduction that equals 2% of the invoice, but no payment date is given to confirm it was paid within the 10-day discount window."
+     }
+    },
+    {
+     "id": "W4-21",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C012",
+      "applications": [
+       {
+        "invoice": "INV-133372",
+        "amount": 9376.64
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W4-22",
+     "kind": "po_only",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02936,
+     "latency_s": 2.32,
+     "reason": "Remittance POs PO25614 and PO62874 match Coastline Marine Repair invoices INV-133621 and INV-133572, which total exactly 21,251.77.",
+     "proposal": {
+      "customer": "C013",
+      "applications": [
+       {
+        "invoice": "INV-133621",
+        "amount": 14118.15
+       },
+       {
+        "invoice": "INV-133572",
+        "amount": 7133.62
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "Remittance POs PO25614 and PO62874 match Coastline Marine Repair invoices INV-133621 and INV-133572, which total exactly 21,251.77."
+     }
+    },
+    {
+     "id": "W4-23",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C005",
+      "applications": [
+       {
+        "invoice": "INV-132374",
+        "amount": 9730.67
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W4-24",
+     "kind": "po_only",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0293,
+     "latency_s": 2.11,
+     "reason": "The remittance cites POs 41544 and 58521, which match open C016 invoices INV-134225 (5,990.76) and INV-134155 (16,712.10), and these total exactly 22,702.86.",
+     "proposal": {
+      "customer": "C016",
+      "applications": [
+       {
+        "invoice": "INV-134225",
+        "amount": 5990.76
+       },
+       {
+        "invoice": "INV-134155",
+        "amount": 16712.1
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "The remittance cites POs 41544 and 58521, which match open C016 invoices INV-134225 (5,990.76) and INV-134155 (16,712.10), and these total exactly 22,702.86."
+     }
+    },
+    {
+     "id": "W4-25",
+     "kind": "clean_multi",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C022",
+      "applications": [
+       {
+        "invoice": "INV-135011",
+        "amount": 2228.52
+       },
+       {
+        "invoice": "INV-135056",
+        "amount": 5900.37
+       },
+       {
+        "invoice": "INV-135007",
+        "amount": 12222.46
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W4-26",
+     "kind": "clean_single",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C014",
+      "applications": [
+       {
+        "invoice": "INV-133756",
+        "amount": 12159.9
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    },
+    {
+     "id": "W4-27",
+     "kind": "duplicate",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.02867,
+     "latency_s": 1.88,
+     "reason": "Remittance cites INV-133178 for $7,578.18, but that invoice was already paid in full, so this may be a duplicate payment and is held on account for review.",
+     "proposal": {
+      "customer": "C010",
+      "applications": [],
+      "deductions": [],
+      "on_account": 7578.18,
+      "needs_review": true,
+      "reason": "Remittance cites INV-133178 for $7,578.18, but that invoice was already paid in full, so this may be a duplicate payment and is held on account for review."
+     }
+    },
+    {
+     "id": "W4-28",
+     "kind": "typo_ref",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.03052,
+     "latency_s": 3.21,
+     "reason": "The remittance reference INV-312505 looks like a transposed INV-132505, which is Halvorsen Mechanical Plant 3's open invoice for exactly 7,578.17.",
+     "proposal": {
+      "customer": "C006",
+      "applications": [
+       {
+        "invoice": "INV-132505",
+        "amount": 7578.17
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "The remittance reference INV-312505 looks like a transposed INV-132505, which is Halvorsen Mechanical Plant 3's open invoice for exactly 7,578.17."
+     }
+    },
+    {
+     "id": "W4-29",
+     "kind": "unidentified",
+     "source": "claude",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.03132,
+     "latency_s": 3.9,
+     "reason": "Payer J&R Holdings is not a known customer or parent, no invoice INV-3364 or near match is open or paid, and no invoice ties to 3,233.89, so the full amount goes on account for review.",
+     "proposal": {
+      "customer": null,
+      "applications": [],
+      "deductions": [],
+      "on_account": 3233.89,
+      "needs_review": true,
+      "reason": "Payer J&R Holdings is not a known customer or parent, no invoice INV-3364 or near match is open or paid, and no invoice ties to 3,233.89, so the full amount goes on account for review."
+     }
+    },
+    {
+     "id": "W4-30",
+     "kind": "clean_multi",
+     "source": "rules",
+     "outcome": "correct",
+     "blocked": [],
+     "cost_usd": 0.0,
+     "latency_s": 0.0,
+     "proposal": {
+      "customer": "C023",
+      "applications": [
+       {
+        "invoice": "INV-135129",
+        "amount": 18226.15
+       },
+       {
+        "invoice": "INV-135225",
+        "amount": 6112.33
+       },
+       {
+        "invoice": "INV-135198",
+        "amount": 8449.98
+       }
+      ],
+      "deductions": [],
+      "on_account": 0.0,
+      "needs_review": false,
+      "reason": "invoice numbers quoted and amounts tie"
+     }
+    }
+   ],
+   "approved_as_is_rate": 1.0,
+   "week_passed": true,
+   "streak": 4,
+   "decision": "WIDEN",
+   "latency_s_mean": 3.33,
+   "sample_items": 30,
+   "rules_items": 12,
+   "agent_items": 18,
+   "outcomes": {
+    "correct": 17,
+    "over_escalated": 1
+   },
+   "approved_as_is": 14,
+   "proposals": 14,
+   "wrong": 0,
+   "monthly": {
+    "items": 3000,
+    "agent_items": 1800,
+    "hours_today": 240.0,
+    "hours_after": 81.7,
+    "gross_usd": 7994,
+    "verification_usd": 2720,
+    "model_usd": 55,
+    "risk_usd": 0,
+    "net_usd": 5219,
+    "value_density": 1.9
+   },
+   "model_usd_per_item": 0.0305
+  }
+ ]
+}
