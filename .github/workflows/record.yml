@@ -1,0 +1,42 @@
+name: record
+# Manual: calls Claude for every scanner case and every pilot payment that has no recording
+# yet, saves the replies to recordings/, writes results/ and rebuilds the demo page.
+# Needs the ANTHROPIC_API_KEY repository secret.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[claude,dev]"
+      - name: Record Claude runs
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python -m vdscan.cli all --mode record --out results
+      - name: Rebuild demo page
+        run: python scripts/build_demo.py
+      - name: Commit
+        run: |
+          git config user.name "Pranav Gudise"
+          git config user.email "273664482+pg2342-hub@users.noreply.github.com"
+          git add recordings results docs
+          git diff --cached --quiet || git commit -m "Record Claude runs and rebuild the demo page"
+          git push
+      - name: Run CI on the recorded commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run ci.yml --ref main
+      - name: Keep the recordings made before a failure
+        if: failure()
+        run: |
+          git config user.name "Pranav Gudise"
+          git config user.email "273664482+pg2342-hub@users.noreply.github.com"
+          git add recordings
+          git diff --cached --quiet || (git commit -m "Keep recordings from a partial run" && git push)

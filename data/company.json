@@ -1,0 +1,46 @@
+{
+ "company": "A made-up PE-backed industrial MRO distributor with about $250M in annual sales. The 24 sample customers stand in for its accounts.",
+ "labor": {
+  "loaded_hourly_usd": 33.31,
+  "basis": "BLS median for billing and posting clerks, $23.32 an hour (May 2025), divided by 0.70, the wage share of private-industry compensation (BLS ECEC, June 2026)."
+ },
+ "assumptions": {
+  "review_min_per_item": 1.0,
+  "review_catch_rate": 0.9,
+  "basis": "Assumptions a pilot measures in week one: checking a proposal takes about a minute, and a reviewer catches 9 of 10 wrong ones."
+ },
+ "pilot_gate": {"max_wrong_reaching_review": 0, "min_approved_as_is": 0.85, "weeks_in_a_row": 2},
+ "workflows": {
+  "cash_application": {
+   "label": "Cash application", "monthly_volume": 3000, "manual_min": 8, "error_cost_usd": 97, "loaded_hourly_usd": 33.31,
+   "basis": "Volume: $250M a year over 12 months at about $7,000 a payment (Federal Reserve 2024 average B2B ACH payment $8,084, check $5,577). Minutes: assumption, below the $7.82 a remittance HighRadius claims for manual work (about 14 minutes at this wage). Error cost: $97 to clear a deduction (CRF benchmark cited by Quadient), used as the cost to unwind a misapplied payment."
+  },
+  "order_inbox": {
+   "label": "Emailed order entry", "monthly_volume": 4000, "manual_min": 8, "error_cost_usd": 150, "loaded_hourly_usd": 31.71,
+   "basis": "Wage: BLS order clerks $22.20 / 0.70. Volume: assumption. Minutes: assumption, below the 12 minutes Conexiom gives as an example and in line with APQC's $8.48 median cost to manage a sales order. Error cost: assumption for a wrong shipment."
+  },
+  "ap_match": {
+   "label": "AP invoice match", "monthly_volume": 3000, "manual_min": 6, "error_cost_usd": 97, "loaded_hourly_usd": 34.80,
+   "basis": "Wage: BLS bookkeeping, accounting and auditing clerks $24.36 / 0.70. Volume: assumption (about $190M of purchases at $5,000 an invoice). Minutes: assumption against APQC's $6.00 median total cost per AP invoice and Ardent Partners' $9.40 average. Error cost: same $97 proxy."
+  },
+  "returns": {
+   "label": "Return requests", "monthly_volume": 300, "manual_min": 10, "error_cost_usd": 60, "loaded_hourly_usd": 30.76,
+   "basis": "Wage: BLS customer service representatives $21.53 / 0.70. Volume, minutes and error cost: assumptions."
+  },
+  "quotes": {
+   "label": "Quote requests", "monthly_volume": 1500, "manual_min": 10, "error_cost_usd": 200, "loaded_hourly_usd": 30.76,
+   "basis": "Wage: BLS customer service representatives $21.53 / 0.70. Volume, minutes and error cost (a quote below the margin floor): assumptions."
+  }
+ },
+ "sources": [
+  {"what": "BLS OEWS May 2025 median wages, via O*NET", "url": "https://www.onetonline.org/link/localwages/43-3021.00"},
+  {"what": "BLS Employer Costs for Employee Compensation, June 2026", "url": "https://www.bls.gov/news.release/ecec.nr0.htm"},
+  {"what": "Federal Reserve B2B payments research brief, Sept 2026", "url": "https://www.clevelandfed.org/publications/payments-research-brief/prb-20260921-b2b-payments"},
+  {"what": "Hackett Group cash application Digital World Class matrix, 2025", "url": "https://www.esker.com/sites/default/files/2025-12/digital-world-class-matrix-2025-cash-application-software-esker-licensed.pdf"},
+  {"what": "HighRadius cash application page (vendor claim)", "url": "https://www.highradius.com/product/cash-application-automation/"},
+  {"what": "Quadient on deductions, citing CRF", "url": "https://www.quadient.com/en/blog/power-deductions"},
+  {"what": "APQC cost per AP invoice", "url": "https://www.apqc.org/what-we-do/benchmarking/open-standards-benchmarking/measures/total-cost-perform-process-process"},
+  {"what": "APQC cost to manage a sales order", "url": "https://www.apqc.org/resources/benchmarking/open-standards-benchmarking/measures/total-cost-perform-process-manage-11"},
+  {"what": "Conexiom on manual order entry (vendor example)", "url": "https://conexiom.com/blog/the-real-cost-of-manual-order-entry-in-b2b-operations"}
+ ]
+}
