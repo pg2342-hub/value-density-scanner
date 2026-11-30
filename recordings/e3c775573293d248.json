@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C005\", \"lines\": [{\"sku\": \"VB-A48\", \"qty\": 24, \"unit_price\": 11.62, \"backorder\": false}, {\"sku\": \"SF-GLS-CLR\", \"qty\": 100, \"unit_price\": 3.54, \"backorder\": false}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"Both SKUs match the catalog and are in stock; VB-A48 gets only the tier B 4% discount, SF-GLS-CLR gets the 10% quantity break plus tier B 4%, and both stay above the 70% floor.\"}",
+ "input_tokens": 1326,
+ "output_tokens": 358,
+ "cost_usd": 0.01246,
+ "latency_s": 2.94
+}

@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C003\", \"lines\": [{\"sku\": \"GL-NIT-L\", \"qty\": 36, \"unit_price\": 11.25, \"backorder\": false}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"List price applies because 36 boxes is below the quantity break, tier C has no discount, there is no contract price, and stock of 320 covers the order.\"}",
+ "input_tokens": 1302,
+ "output_tokens": 173,
+ "cost_usd": 0.00867,
+ "latency_s": 1.78
+}

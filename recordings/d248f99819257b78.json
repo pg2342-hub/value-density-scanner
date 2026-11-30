@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C012\", \"lines\": [{\"sku\": \"GL-NIT-L\", \"qty\": 100, \"unit_price\": 7.29, \"backorder\": false}, {\"sku\": \"BV-075-BR\", \"qty\": 100, \"unit_price\": 12.70, \"backorder\": false}], \"needs_approval\": true, \"needs_review\": false, \"reason\": \"The requested extra 25% exceeds the 10% no-approval limit and puts both lines below the 70%-of-list floor (7.88 for GL-NIT-L, 13.72 for BV-075-BR).\"}",
+ "input_tokens": 1343,
+ "output_tokens": 445,
+ "cost_usd": 0.01427,
+ "latency_s": 3.94
+}

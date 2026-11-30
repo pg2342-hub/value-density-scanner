@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C014\", \"lines\": [], \"needs_approval\": false, \"needs_review\": true, \"reason\": \"The catalog has no 3/8 in x 48 in hydraulic hose assembly (only #4 hose clamps), so this needs manual sourcing or a staff-assigned SKU.\"}",
+ "input_tokens": 1318,
+ "output_tokens": 138,
+ "cost_usd": 0.00803,
+ "latency_s": 1.47
+}

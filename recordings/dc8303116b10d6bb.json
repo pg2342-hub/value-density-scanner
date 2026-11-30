@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C011\", \"lines\": [{\"sku\": \"WD-E7018-18\", \"qty\": 10, \"unit_price\": 36.48, \"backorder\": false}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"Matched 1/8 in 7018 10 lb rod to WD-E7018-18 with no quantity break and the 4% tier B discount off 38.00 list, and 10 boxes is within the 30 on hand.\"}",
+ "input_tokens": 1309,
+ "output_tokens": 217,
+ "cost_usd": 0.00958,
+ "latency_s": 2.22
+}

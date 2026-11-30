@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C014\", \"lines\": [{\"sku\": \"LB-EP2-14\", \"qty\": 50, \"unit_price\": 5.46, \"backorder\": false}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"List price 5.75 less the 5% quantity break for 50 to 99 units (tier C adds no discount) gives 5.46, with 150 in stock.\"}",
+ "input_tokens": 1301,
+ "output_tokens": 200,
+ "cost_usd": 0.0092,
+ "latency_s": 1.98
+}

@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C022\", \"lines\": [], \"needs_approval\": false, \"needs_review\": true, \"reason\": \"The catalog has no 36 in yellow anti-slip floor tape; the only tape listed is PTFE thread seal tape, which does not match, so staff need to source or identify the item.\"}",
+ "input_tokens": 1304,
+ "output_tokens": 147,
+ "cost_usd": 0.00816,
+ "latency_s": 1.65
+}

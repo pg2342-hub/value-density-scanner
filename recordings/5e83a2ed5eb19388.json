@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C014\", \"lines\": [], \"needs_approval\": false, \"needs_review\": true, \"reason\": \"Customer part number GSB-BELT-52 is not mapped to a catalog SKU; it may be the B52 V-belt (VB-B52, $15.30 list, 40 on hand), but staff must confirm the mapping before quoting.\"}",
+ "input_tokens": 1298,
+ "output_tokens": 165,
+ "cost_usd": 0.00849,
+ "latency_s": 1.62
+}

@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C022\", \"lines\": [], \"needs_approval\": false, \"needs_review\": true, \"reason\": \"Customer part number WPV-0412 is not mapped to any catalog SKU and the request gives no description, so the item cannot be identified without confirming the part with the customer.\"}",
+ "input_tokens": 1299,
+ "output_tokens": 137,
+ "cost_usd": 0.00794,
+ "latency_s": 1.44
+}

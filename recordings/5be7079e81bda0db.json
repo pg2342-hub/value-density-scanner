@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C023\", \"lines\": [{\"sku\": \"WD-E7018-18\", \"qty\": 10, \"unit_price\": 36.48, \"backorder\": false}, {\"sku\": \"LB-EP2-14\", \"qty\": 12, \"unit_price\": 5.52, \"backorder\": false}, {\"sku\": \"GL-NIT-L\", \"qty\": 10, \"unit_price\": 10.80, \"backorder\": false}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"All SKUs matched and in stock; tier B 4% discount applied to list with no quantity breaks, contract prices, or extra discounts.\"}",
+ "input_tokens": 1343,
+ "output_tokens": 350,
+ "cost_usd": 0.01237,
+ "latency_s": 3.19
+}

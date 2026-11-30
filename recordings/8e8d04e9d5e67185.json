@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C001\", \"lines\": [{\"sku\": \"TP-PTFE-12\", \"qty\": 24, \"unit_price\": 1.24, \"backorder\": false}, {\"sku\": \"LB-EP2-14\", \"qty\": 50, \"unit_price\": 5.03, \"backorder\": false}, {\"sku\": \"VB-A48\", \"qty\": 24, \"unit_price\": 11.13, \"backorder\": false}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"All SKUs matched and in stock; tier A 8% applied to all lines, plus a 5% quantity break on the 50 grease cartridges, and all prices are above the floor.\"}",
+ "input_tokens": 1338,
+ "output_tokens": 406,
+ "cost_usd": 0.01347,
+ "latency_s": 3.56
+}

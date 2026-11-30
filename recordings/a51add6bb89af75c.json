@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C012\", \"lines\": [{\"sku\": \"BR-6206-2RS\", \"qty\": 200, \"unit_price\": 7.26, \"backorder\": true}, {\"sku\": \"FT-2025-M13\", \"qty\": 100, \"unit_price\": 12.01, \"backorder\": false}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"Both lines get the 10% quantity break and 4% tier B discount and stay above floor; the bearing is backordered because 200 are requested and 70 are on hand.\"}",
+ "input_tokens": 1329,
+ "output_tokens": 353,
+ "cost_usd": 0.01238,
+ "latency_s": 3.23
+}

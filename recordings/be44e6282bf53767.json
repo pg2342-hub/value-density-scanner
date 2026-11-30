@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C001\", \"lines\": [{\"sku\": \"VB-A48\", \"qty\": 60, \"unit_price\": 10.58, \"backorder\": true}, {\"sku\": \"TP-PTFE-12\", \"qty\": 24, \"unit_price\": 1.24, \"backorder\": false}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"VB-A48 got the 5% quantity break plus the 8% tier A discount and is backordered because only 45 are on hand; TP-PTFE-12 got only the tier A discount, and both lines are above the price floor.\"}",
+ "input_tokens": 1323,
+ "output_tokens": 353,
+ "cost_usd": 0.01235,
+ "latency_s": 3.04
+}

@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C016\", \"lines\": [{\"sku\": \"FT-2020-M8\", \"qty\": 24, \"unit_price\": 5.80, \"backorder\": false}, {\"sku\": \"LB-EP2-14\", \"qty\": 36, \"unit_price\": 5.29, \"backorder\": false}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"FT-2020-M8 uses the 5.80 contract price, but LB-EP2-14 has no contract so it is list 5.75 less the 8% tier A discount (no quantity break), all lines are above floor and in stock.\"}",
+ "input_tokens": 1342,
+ "output_tokens": 344,
+ "cost_usd": 0.01225,
+ "latency_s": 3.47
+}

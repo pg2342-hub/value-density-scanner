@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C010\", \"lines\": [{\"sku\": \"HC-SS-04\", \"qty\": 50, \"unit_price\": 0.90, \"backorder\": false}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"The request matches HC-SS-04 at $0.95 list, less the 5% break for 50 to 99 units, with no tier C discount; at $0.90 it is above the floor and in stock.\"}",
+ "input_tokens": 1295,
+ "output_tokens": 250,
+ "cost_usd": 0.01018,
+ "latency_s": 2.42
+}

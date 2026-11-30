@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C005\", \"lines\": [{\"sku\": \"GL-NIT-L\", \"qty\": 24, \"unit_price\": 9.72, \"backorder\": false}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"Calculated from list 11.25 with no quantity break, then the 4% tier B discount (10.80), then the requested 10% extra discount (9.72), which is within the 10% allowed without approval and above the 7.88 floor.\"}",
+ "input_tokens": 1315,
+ "output_tokens": 279,
+ "cost_usd": 0.01084,
+ "latency_s": 2.83
+}

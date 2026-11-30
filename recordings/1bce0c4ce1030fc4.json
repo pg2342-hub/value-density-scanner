@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C005\", \"lines\": [{\"sku\": \"CB-ZIP-11\", \"qty\": 100, \"unit_price\": 5.36, \"backorder\": false}, {\"sku\": \"WD-E7018-18\", \"qty\": 10, \"unit_price\": 36.48, \"backorder\": false}, {\"sku\": \"GL-NIT-L\", \"qty\": 50, \"unit_price\": 10.26, \"backorder\": false}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"All SKUs matched and in stock; priced with quantity breaks and the 4% tier B discount, all above the floor.\"}",
+ "input_tokens": 1341,
+ "output_tokens": 385,
+ "cost_usd": 0.01306,
+ "latency_s": 3.89
+}

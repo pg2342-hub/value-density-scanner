@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C023\", \"lines\": [{\"sku\": \"BR-6206-2RS\", \"qty\": 36, \"unit_price\": 8.06, \"backorder\": false}, {\"sku\": \"CB-ZIP-11\", \"qty\": 50, \"unit_price\": 5.65, \"backorder\": false}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"Both items matched clearly, so the bearings get only the tier B 4% discount and the cable ties get the 5% quantity break plus tier B 4%, all in stock and above the price floor.\"}",
+ "input_tokens": 1327,
+ "output_tokens": 388,
+ "cost_usd": 0.01307,
+ "latency_s": 3.73
+}

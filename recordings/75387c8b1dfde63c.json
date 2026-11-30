@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C018\", \"lines\": [{\"sku\": \"FT-2020-M8\", \"qty\": 50, \"unit_price\": 6.79, \"backorder\": false}, {\"sku\": \"SF-GLS-CLR\", \"qty\": 12, \"unit_price\": 3.94, \"backorder\": false}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"Both items match the catalog clearly, are in stock, and are priced with the 50-unit 5% break where it applies plus the tier B 4% discount.\"}",
+ "input_tokens": 1314,
+ "output_tokens": 325,
+ "cost_usd": 0.01176,
+ "latency_s": 2.82
+}

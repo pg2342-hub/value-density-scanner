@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C022\", \"lines\": [{\"sku\": \"BV-050-BR\", \"qty\": 20, \"unit_price\": 14.21, \"backorder\": false}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"Mapped part WPV-0412 to BV-050-BR at list 14.80 less the 4% tier B discount (no quantity break at 20), in stock, above floor; the next-week delivery request is not confirmed by this quote.\"}",
+ "input_tokens": 1310,
+ "output_tokens": 271,
+ "cost_usd": 0.01066,
+ "latency_s": 2.52
+}

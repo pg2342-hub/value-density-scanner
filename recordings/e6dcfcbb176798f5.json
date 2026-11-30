@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C023\", \"lines\": [], \"needs_approval\": false, \"needs_review\": true, \"reason\": \"Customer part JH-F2025 is not mapped to a catalog SKU; it may correspond to FT-2025-M13 (20x25x2 MERV 13 filter), but staff should confirm before quoting.\"}",
+ "input_tokens": 1299,
+ "output_tokens": 172,
+ "cost_usd": 0.00864,
+ "latency_s": 1.67
+}

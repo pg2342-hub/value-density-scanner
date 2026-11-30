@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C011\", \"lines\": [], \"needs_approval\": false, \"needs_review\": true, \"reason\": \"Customer part number SCS-GRS-14 is not mapped to a catalog SKU; it may be LB-EP2-14 (EP2 grease, 14 oz cartridge, 5.75 list, 150 on hand), but staff must confirm the mapping before pricing.\"}",
+ "input_tokens": 1299,
+ "output_tokens": 191,
+ "cost_usd": 0.00902,
+ "latency_s": 1.77
+}

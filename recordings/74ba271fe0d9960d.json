@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C022\", \"lines\": [], \"needs_approval\": false, \"needs_review\": true, \"reason\": \"'Sealed bearings' could be either BR-6205-2RS or BR-6206-2RS, so the customer needs to confirm the bearing size before pricing.\"}",
+ "input_tokens": 1313,
+ "output_tokens": 142,
+ "cost_usd": 0.00809,
+ "latency_s": 1.45
+}

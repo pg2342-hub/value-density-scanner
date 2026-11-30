@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C004\", \"lines\": [{\"sku\": \"VB-B52\", \"qty\": 60, \"unit_price\": 13.95, \"backorder\": true}, {\"sku\": \"LB-EP2-14\", \"qty\": 50, \"unit_price\": 5.24, \"backorder\": false}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"Both lines get the 5% 50-99 quantity break plus the 4% tier B discount, and VB-B52 is backordered because 60 are requested and 40 are on hand.\"}",
+ "input_tokens": 1311,
+ "output_tokens": 335,
+ "cost_usd": 0.01194,
+ "latency_s": 3.08
+}

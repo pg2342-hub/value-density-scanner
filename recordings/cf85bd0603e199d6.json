@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C004\", \"lines\": [], \"needs_approval\": false, \"needs_review\": true, \"reason\": \"Customer part number NG-GLV-L is not mapped to a SKU; it may be GL-NIT-L (nitrile gloves, large, box of 100), so staff should confirm the mapping before pricing.\"}",
+ "input_tokens": 1299,
+ "output_tokens": 158,
+ "cost_usd": 0.00836,
+ "latency_s": 1.52
+}

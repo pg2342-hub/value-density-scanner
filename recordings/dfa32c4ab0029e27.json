@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C008\", \"lines\": [{\"sku\": \"GL-NIT-L\", \"qty\": 60, \"unit_price\": 9.10, \"backorder\": false}, {\"sku\": \"VB-A48\", \"qty\": 10, \"unit_price\": 11.13, \"backorder\": false}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"GL-NIT-L uses the 9.10 contract price, but VB-A48 has no contract price, so it is priced at list less the tier A 8% discount.\"}",
+ "input_tokens": 1340,
+ "output_tokens": 348,
+ "cost_usd": 0.01232,
+ "latency_s": 3.14
+}

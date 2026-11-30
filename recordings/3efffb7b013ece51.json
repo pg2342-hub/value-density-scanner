@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C004\", \"lines\": [{\"sku\": \"CB-ZIP-11\", \"qty\": 100, \"unit_price\": 5.36, \"backorder\": false}, {\"sku\": \"TP-PTFE-12\", \"qty\": 24, \"unit_price\": 1.30, \"backorder\": false}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"Both SKUs priced with quantity break and tier B discount, all lines above floor and in stock.\"}",
+ "input_tokens": 1318,
+ "output_tokens": 279,
+ "cost_usd": 0.01085,
+ "latency_s": 2.61
+}

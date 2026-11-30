@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C016\", \"lines\": [{\"sku\": \"FT-2020-M8\", \"qty\": 120, \"unit_price\": 5.80, \"backorder\": false}, {\"sku\": \"CB-ZIP-11\", \"qty\": 50, \"unit_price\": 5.42, \"backorder\": false}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"FT-2020-M8 uses the 5.80 contract price, but CB-ZIP-11 has no contract price, so it is quoted at standard pricing (6.20 list, 5% quantity break, 8% tier A = 5.42), all above floor and in stock.\"}",
+ "input_tokens": 1343,
+ "output_tokens": 438,
+ "cost_usd": 0.01413,
+ "latency_s": 3.76
+}

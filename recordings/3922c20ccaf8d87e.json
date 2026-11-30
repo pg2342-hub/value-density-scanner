@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C023\", \"lines\": [{\"sku\": \"FT-2025-M13\", \"qty\": 10, \"unit_price\": 13.34, \"backorder\": false}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"Mapped part JH-F2025 to FT-2025-M13 and applied the tier B 4% discount to list 13.90 (no quantity break, in stock, above floor).\"}",
+ "input_tokens": 1311,
+ "output_tokens": 238,
+ "cost_usd": 0.01,
+ "latency_s": 2.1
+}

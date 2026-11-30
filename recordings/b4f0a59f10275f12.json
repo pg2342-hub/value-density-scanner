@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C022\", \"lines\": [{\"sku\": \"BR-6205-2RS\", \"qty\": 200, \"unit_price\": 5.96, \"backorder\": true}, {\"sku\": \"TP-PTFE-12\", \"qty\": 36, \"unit_price\": 1.30, \"backorder\": false}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"Both SKUs matched with tier B pricing and no extra discount; BR-6205-2RS gets the 10% quantity break but is backordered (90 on hand vs 200 requested).\"}",
+ "input_tokens": 1328,
+ "output_tokens": 347,
+ "cost_usd": 0.01225,
+ "latency_s": 4.66
+}

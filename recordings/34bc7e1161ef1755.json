@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C012\", \"lines\": [{\"sku\": \"FT-2020-M8\", \"qty\": 10, \"unit_price\": 7.15, \"backorder\": false}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"List price $7.45 with no quantity break at 10 units, less the 4% tier B discount, rounds to $7.15; this is above the floor and stock covers the order.\"}",
+ "input_tokens": 1317,
+ "output_tokens": 212,
+ "cost_usd": 0.00951,
+ "latency_s": 2.07
+}

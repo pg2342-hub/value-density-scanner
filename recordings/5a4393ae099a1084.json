@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C004\", \"lines\": [{\"sku\": \"VB-A48\", \"qty\": 60, \"unit_price\": 11.04, \"backorder\": true}, {\"sku\": \"BR-6205-2RS\", \"qty\": 60, \"unit_price\": 6.29, \"backorder\": false}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"Both SKUs priced at list less the 5% quantity break and 4% tier B discount; VB-A48 is on backorder since only 45 are on hand.\"}",
+ "input_tokens": 1311,
+ "output_tokens": 332,
+ "cost_usd": 0.01188,
+ "latency_s": 2.95
+}

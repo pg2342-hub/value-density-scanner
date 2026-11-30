@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C011\", \"lines\": [{\"sku\": \"LB-EP2-14\", \"qty\": 12, \"unit_price\": 5.52, \"backorder\": false}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"Mapped part SCS-GRS-14 to LB-EP2-14, priced at the 5.75 list price less the 4% tier B discount, with no quantity break, contract price, or extra discount, and 150 in stock.\"}",
+ "input_tokens": 1314,
+ "output_tokens": 251,
+ "cost_usd": 0.01028,
+ "latency_s": 2.35
+}

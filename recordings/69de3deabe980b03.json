@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C008\", \"lines\": [{\"sku\": \"GL-NIT-M\", \"qty\": 60, \"unit_price\": 9.10, \"backorder\": false}, {\"sku\": \"FT-2020-M8\", \"qty\": 100, \"unit_price\": 6.17, \"backorder\": false}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"GL-NIT-M uses the 9.10 contract price; FT-2020-M8 has no contract price, so it gets list 7.45 less 10% quantity break and 8% tier A, which is 6.17.\"}",
+ "input_tokens": 1343,
+ "output_tokens": 377,
+ "cost_usd": 0.01291,
+ "latency_s": 3.36
+}

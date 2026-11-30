@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C003\", \"lines\": [], \"needs_approval\": false, \"needs_review\": true, \"reason\": \"Nitrile gloves could be GL-NIT-L (large) or GL-NIT-M (medium), and there is no order history or mapped part to show which size is 'same as usual'.\"}",
+ "input_tokens": 1301,
+ "output_tokens": 141,
+ "cost_usd": 0.00802,
+ "latency_s": 1.64
+}

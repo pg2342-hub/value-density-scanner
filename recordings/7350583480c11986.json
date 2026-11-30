@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C012\", \"lines\": [{\"sku\": \"GL-NIT-M\", \"qty\": 60, \"unit_price\": 9.23, \"backorder\": false}, {\"sku\": \"WD-E7018-18\", \"qty\": 24, \"unit_price\": 32.83, \"backorder\": false}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"Both lines are priced with quantity break, tier B 4%, and the requested extra 10%, which needs no approval; both stay above the 70% floor and are in stock.\"}",
+ "input_tokens": 1344,
+ "output_tokens": 425,
+ "cost_usd": 0.01388,
+ "latency_s": 3.6
+}

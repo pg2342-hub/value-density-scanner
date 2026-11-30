@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C005\", \"lines\": [], \"needs_approval\": false, \"needs_review\": true, \"reason\": \"Customer part number OP-6205 is not mapped to a SKU; it may be BR-6205-2RS (6205-2RS bearing, list 6.90, 90 on hand), but staff should confirm before quoting.\"}",
+ "input_tokens": 1295,
+ "output_tokens": 175,
+ "cost_usd": 0.00868,
+ "latency_s": 1.86
+}

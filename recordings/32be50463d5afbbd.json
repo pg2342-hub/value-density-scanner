@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C023\", \"lines\": [{\"sku\": \"BR-6206-2RS\", \"qty\": 24, \"unit_price\": 8.06, \"backorder\": false}], \"needs_approval\": false, \"needs_review\": false, \"reason\": \"24 units is below the quantity-break threshold, so tier B 4% off list 8.40 gives 8.06, which is above the floor, and stock of 70 covers the order.\"}",
+ "input_tokens": 1318,
+ "output_tokens": 195,
+ "cost_usd": 0.00917,
+ "latency_s": 2.04
+}

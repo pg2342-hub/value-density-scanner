@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C022\", \"lines\": [], \"needs_approval\": false, \"needs_review\": true, \"reason\": \"The catalog has no 2 inch stainless steel 150 lb flanged gate valve; the only valves are 1/2 and 3/4 inch threaded brass ball valves.\"}",
+ "input_tokens": 1319,
+ "output_tokens": 135,
+ "cost_usd": 0.00798,
+ "latency_s": 1.98
+}

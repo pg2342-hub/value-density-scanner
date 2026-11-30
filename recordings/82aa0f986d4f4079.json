@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C022\", \"lines\": [{\"sku\": \"HC-SS-04\", \"qty\": 100, \"unit_price\": 0.62, \"backorder\": false}], \"needs_approval\": true, \"needs_review\": false, \"reason\": \"The requested extra 25% exceeds the 10% no-approval limit and brings the price ($0.95 less 10% qty break, 4% tier B, 25% extra = $0.62) below the $0.665 floor, so it needs approval.\"}",
+ "input_tokens": 1328,
+ "output_tokens": 296,
+ "cost_usd": 0.01123,
+ "latency_s": 2.87
+}

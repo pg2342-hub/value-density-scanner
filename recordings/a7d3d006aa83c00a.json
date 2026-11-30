@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C004\", \"lines\": [], \"needs_approval\": false, \"needs_review\": true, \"reason\": \"The request says only 'V-belts', which could be VB-A48 or VB-B52, and the quantity is given as 'probably 4', so the belt size and quantity need confirming.\"}",
+ "input_tokens": 1300,
+ "output_tokens": 145,
+ "cost_usd": 0.0081,
+ "latency_s": 1.55
+}

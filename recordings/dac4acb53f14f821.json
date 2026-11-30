@@ -1,0 +1,8 @@
+{
+ "model": "claude-opus-5-5",
+ "text": "{\"customer\": \"C017\", \"lines\": [], \"needs_approval\": false, \"needs_review\": true, \"reason\": \"Customer part number HSS-ROD-18 is not mapped to a catalog SKU; it may correspond to WD-E7018-18 (E7018 welding rod 1/8 in), but staff must confirm before quoting.\"}",
+ "input_tokens": 1300,
+ "output_tokens": 183,
+ "cost_usd": 0.00886,
+ "latency_s": 1.61
+}
