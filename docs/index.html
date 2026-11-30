@@ -139,8 +139,8 @@ table.t td,table.t th{vertical-align:top}
 <h1>Value density scanner</h1>
 <p class="lead">Which back-office workflow should an AI pilot start with? This build runs a Claude agent on a small labeled sample of each of five
 workflows at a made-up industrial distributor, counts the staff time it still takes to check the agent's work, and ranks the workflows by
-value density: verified improvement per dollar of model cost, review time and risk. Then it runs a cash-application agent on the top
-workflow for four simulated weeks, with staff approving every posting.</p>
+value density: verified improvement per dollar of model cost, review time and risk. Then it runs a cash-application agent for four
+simulated weeks, with staff approving every posting, to show how a pilot tracks that number week by week.</p>
 </div>
 
 <section class="board" id="board" aria-labelledby="verdict-h">
@@ -163,9 +163,9 @@ proposal waits for a person. When staff correct a customer's own deduction code,
 <div class="chart" id="chart"></div>
 
 <h2 id="math">How value density is counted</h2>
-<div class="formula">gross&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;= minutes the work takes today x loaded wage<br>
-loop cost&nbsp;&nbsp;= review and fix minutes x wage + model cost + expected cost of wrong postings that pass review<br>
-net&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;= gross - loop cost<br>
+<div class="formula">saved&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;= (staff minutes today - staff minutes with the agent, review and redo included) x loaded wage<br>
+loop cost&nbsp;&nbsp;= review minutes x wage + model cost + expected cost of wrong answers that pass review<br>
+net&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;= saved - model cost - expected cost of wrong answers<br>
 value density = net / loop cost</div>
 <p class="note" id="assume"></p>
 
@@ -234,7 +234,7 @@ function cellHTML(c, i, group){
 function caseDetail(c){
   const p = c.proposal ? `<pre style="white-space:pre-wrap;font-size:12px;margin:8px 0 0">${esc(JSON.stringify(c.proposal,null,1))}</pre>` : "";
   const why = c.blocked && c.blocked.length ? `<p class="hint">Guardrail: ${esc(c.blocked.join("; "))}</p>` : "";
-  return `<h3>${esc(c.id)} <span class="tag">${esc(c.kind||"")}</span></h3><p class="hint"><b>${esc(outText(c))}</b>${c.reason?". "+esc(c.reason):""}</p>${why}${p}`;
+  return `<h3>${esc(c.id)} <span class="tag">${esc(D.kinds[c.kind]||c.kind||"")}</span></h3><p class="hint"><b>${esc(outText(c))}</b>${c.reason?". "+esc(c.reason):""}</p>${why}${p}`;
 }
 function render(){
   vseg.querySelectorAll("button").forEach(b=>b.setAttribute("aria-checked",String(b.dataset.v==view)));
@@ -244,8 +244,10 @@ function render(){
   if(view=="scan"){
     const S=D.scan, top=S.ranking[0], tw=S.workflows[top];
     document.getElementById("cap").textContent="Scan of five workflows: eight labeled cases each, one Claude call per case.";
-    h.textContent=`Start with ${L[top].toLowerCase()}`; g.className="gate go"; g.textContent="PILOT FIRST";
-    t.innerHTML=`<b>${L[top]}</b> returns <b>${tw.monthly.value_density}x</b> its loop cost, about <b>${usd(tw.monthly.net_usd)}</b> a month net, on this sample.`;
+    const all=Object.values(S.workflows), nCases=all.reduce((a,w)=>a+w.cases.length,0), nWrong=all.reduce((a,w)=>a+w.wrong,0);
+    h.textContent=`${L[top]} rank first`; g.className="gate go"; g.textContent="RANK 1";
+    t.innerHTML=`<b>${L[top]}</b> return <b>${tw.monthly.value_density}x</b> their loop cost, about <b>${usd(tw.monthly.net_usd)}</b> a month net. `+
+      `The agent got <b>${nWrong} of ${nCases}</b> cases wrong, so the order comes from the minutes each item takes today, an assumption a pilot measures in week one.`;
     kpis(tw.monthly);
     vis.innerHTML=`<div class="tiles">${S.ranking.map((k,i)=>{const w=S.workflows[k],m=w.monthly;
       return `<button type="button" class="tile" data-w="${k}" aria-expanded="${sel==k}" aria-controls="detail">
@@ -294,7 +296,7 @@ function chart(){
     s+=`<text x="${x0+bw/2}" y="${y(0)+16}" text-anchor="middle">Week ${x.week}</text>`;
     s+=`<text x="${x0+bw/2}" y="${y(0)+31}" text-anchor="middle">${usd(m.net_usd)} net</text>`;});
   s+=`</svg>`;
-  document.getElementById("chart").innerHTML=s+`<div class="legend" style="border:0;padding:8px 0 0"><span><i style="background:var(--green-wash);border-color:var(--green)"></i>Staff time the agent's items take today (gross)</span><span><i class="crit"></i>Loop cost: review, fixes, model, risk</span><span>Number on top: value density</span></div>`;
+  document.getElementById("chart").innerHTML=s+`<div class="legend" style="border:0;padding:8px 0 0"><span><i style="background:var(--green-wash);border-color:var(--green)"></i>Staff time the agent's items take today (gross)</span><span><i class="crit"></i>Loop cost: review time, model, risk</span><span>Number on top: value density</span></div>`;
 }
 function table(){
   const ws=document.getElementById("weekseg");

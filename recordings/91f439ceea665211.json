@@ -1,8 +1,0 @@
-{
- "model": "claude-opus-5-5",
- "text": "{\"customer\": \"C011\", \"applications\": [{\"invoice\": \"INV-125539\", \"amount\": 4628.65}, {\"invoice\": \"INV-125600\", \"amount\": 11696.67}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"The remittance's PO 61366 and PO30794 match Summit Cold Storage invoices INV-125539 and INV-125600, which together equal the payment exactly.\"}",
- "input_tokens": 6558,
- "output_tokens": 227,
- "cost_usd": 0.03077,
- "latency_s": 2.1
-}

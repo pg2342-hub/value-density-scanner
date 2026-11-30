@@ -1,8 +1,0 @@
-{
- "model": "claude-opus-5-5",
- "text": "{\"customer\": \"C014\", \"applications\": [{\"invoice\": \"INV-125934\", \"amount\": 8801.44}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"INV-215934 does not exist and looks like a transposition of open C014 invoice INV-125934, whose open amount ties exactly to the 8,801.44 payment.\"}",
- "input_tokens": 6549,
- "output_tokens": 288,
- "cost_usd": 0.03196,
- "latency_s": 3.58
-}

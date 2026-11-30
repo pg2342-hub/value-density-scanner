@@ -1,8 +1,0 @@
-{
- "model": "claude-opus-5-5",
- "text": "{\"customer\": \"C015\", \"applications\": [{\"invoice\": \"INV-126135\", \"amount\": 4727.30}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Payer Lowell Plastics (C015) referenced PO P10158, which matches open invoice INV-126135 for exactly 4,727.30.\"}",
- "input_tokens": 6550,
- "output_tokens": 119,
- "cost_usd": 0.02858,
- "latency_s": 1.37
-}

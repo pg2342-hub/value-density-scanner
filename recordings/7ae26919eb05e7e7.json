@@ -1,8 +1,0 @@
-{
- "model": "claude-opus-5-5",
- "text": "{\"customer\": \"C021\", \"applications\": [{\"invoice\": \"INV-119369\", \"amount\": 8203.71}], \"deductions\": [{\"invoice\": \"INV-119369\", \"amount\": 732.07, \"code\": \"DAMAGED\"}], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Clearfield Dairy paid open invoice INV-119369, and the 8,203.71 paid plus the 732.07 deducted for damaged cartons equals the 8,935.78 open balance.\"}",
- "input_tokens": 6112,
- "output_tokens": 240,
- "cost_usd": 0.02925,
- "latency_s": 2.34
-}

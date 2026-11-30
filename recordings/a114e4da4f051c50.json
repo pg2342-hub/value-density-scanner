@@ -1,8 +1,0 @@
-{
- "model": "claude-opus-5-5",
- "text": "{\"customer\": \"C005\", \"applications\": [{\"invoice\": \"INV-124417\", \"amount\": 2836.39}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"The remittance cites INV-214417, which does not exist; this looks like a digit transposition of open Ostrander invoice INV-124417, and the amount ties exactly at 2,836.39.\"}",
- "input_tokens": 6551,
- "output_tokens": 294,
- "cost_usd": 0.03208,
- "latency_s": 4.14
-}

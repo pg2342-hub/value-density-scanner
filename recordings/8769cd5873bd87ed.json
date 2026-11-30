@@ -1,8 +1,0 @@
-{
- "model": "claude-opus-5-5",
- "text": "{\"customer\": \"C003\", \"applications\": [{\"invoice\": \"INV-108357\", \"amount\": 1433.24}], \"deductions\": [{\"invoice\": \"INV-108357\", \"amount\": 332.12, \"code\": \"UNMAPPED\"}], \"on_account\": 0.00, \"needs_review\": true, \"reason\": \"Kessler paid 1,433.24 against INV-108357 (open 1,765.36), and the 332.12 short-pay matches its deduction code DC-17, which is not mapped to a standard code yet.\"}",
- "input_tokens": 5957,
- "output_tokens": 239,
- "cost_usd": 0.02861,
- "latency_s": 2.25
-}

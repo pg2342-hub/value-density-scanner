@@ -1,8 +1,0 @@
-{
- "model": "claude-opus-5-5",
- "text": "{\"customer\": \"C014\", \"applications\": [{\"invoice\": \"INV-102071\", \"amount\": 2653.16}], \"deductions\": [{\"invoice\": \"INV-102071\", \"amount\": 290.52, \"code\": \"SHORT_SHIP\"}], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Granite State Bottling paid INV-102071 at 2,653.16, and the 290.52 short-ship deduction brings the total to exactly the 2,943.68 open balance.\"}",
- "input_tokens": 6265,
- "output_tokens": 259,
- "cost_usd": 0.03024,
- "latency_s": 3.12
-}

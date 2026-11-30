@@ -1,8 +1,0 @@
-{
- "model": "claude-opus-5-5",
- "text": "{\"customer\": \"C024\", \"applications\": [{\"invoice\": \"INV-127643\", \"amount\": 2827.35}], \"deductions\": [{\"invoice\": \"INV-127643\", \"amount\": 291.71, \"code\": \"UNMAPPED\"}], \"on_account\": 0.00, \"needs_review\": true, \"reason\": \"Payment of 2,827.35 plus deduction 291.71 equals the 3,119.06 open on INV-127643, but customer code SS1 (possibly short ship) is not mapped for C024.\"}",
- "input_tokens": 6557,
- "output_tokens": 273,
- "cost_usd": 0.03169,
- "latency_s": 2.9
-}

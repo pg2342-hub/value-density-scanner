@@ -1,8 +1,0 @@
-{
- "model": "claude-opus-5-5",
- "text": "{\"customer\": \"C015\", \"applications\": [{\"invoice\": \"INV-133943\", \"amount\": 4390.51}], \"deductions\": [{\"invoice\": \"INV-133943\", \"amount\": 911.15, \"code\": \"UNMAPPED\"}], \"on_account\": 0.00, \"needs_review\": true, \"reason\": \"Payment of 4,390.51 plus the 911.15 deduction exactly equals INV-133943's open 5,301.66, but Lowell Plastics' code PRC-ADJ is not mapped (it likely means PRICING), so a reviewer must confirm the code.\"}",
- "input_tokens": 6211,
- "output_tokens": 317,
- "cost_usd": 0.03118,
- "latency_s": 5.18
-}

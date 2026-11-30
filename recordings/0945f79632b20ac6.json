@@ -1,8 +1,0 @@
-{
- "model": "claude-opus-5-5",
- "text": "{\"customer\": \"C017\", \"applications\": [{\"invoice\": \"INV-110513\", \"amount\": 8309.75}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Remittance cites INV-101513, which does not exist, and Hartwell's open INV-110513 matches the exact amount of 8,309.75, so this is treated as a transposed invoice number.\"}",
- "input_tokens": 5952,
- "output_tokens": 305,
- "cost_usd": 0.02991,
- "latency_s": 3.42
-}

@@ -38,9 +38,9 @@
      "source": "claude",
      "outcome": "correct",
      "blocked": [],
-     "cost_usd": 0.0275,
-     "latency_s": 1.39,
-     "reason": "Payer Westbrook Pump and Valve (C022) referenced PO51550, which matches open invoice INV-103387 exactly at 3,258.56.",
+     "cost_usd": 0.02769,
+     "latency_s": 1.41,
+     "reason": "The remittance cites PO51550, which matches open invoice INV-103387 for Westbrook Pump and Valve (C022), and the amount ties exactly at 3,258.56.",
      "proposal": {
       "customer": "C022",
       "applications": [
@@ -52,7 +52,7 @@
       "deductions": [],
       "on_account": 0.0,
       "needs_review": false,
-      "reason": "Payer Westbrook Pump and Valve (C022) referenced PO51550, which matches open invoice INV-103387 exactly at 3,258.56."
+      "reason": "The remittance cites PO51550, which matches open invoice INV-103387 for Westbrook Pump and Valve (C022), and the amount ties exactly at 3,258.56."
      }
     },
     {
@@ -83,9 +83,9 @@
      "source": "claude",
      "outcome": "correct",
      "blocked": [],
-     "cost_usd": 0.03024,
-     "latency_s": 3.12,
-     "reason": "Granite State Bottling paid INV-102071 at 2,653.16, and the 290.52 short-ship deduction brings the total to exactly the 2,943.68 open balance.",
+     "cost_usd": 0.03,
+     "latency_s": 2.31,
+     "reason": "The remittance names open invoice INV-102071 (2,943.68), and the 2,653.16 payment plus the 290.52 short-ship deduction equals that balance exactly.",
      "proposal": {
       "customer": "C014",
       "applications": [
@@ -103,7 +103,7 @@
       ],
       "on_account": 0.0,
       "needs_review": false,
-      "reason": "Granite State Bottling paid INV-102071 at 2,653.16, and the 290.52 short-ship deduction brings the total to exactly the 2,943.68 open balance."
+      "reason": "The remittance names open invoice INV-102071 (2,943.68), and the 2,653.16 payment plus the 290.52 short-ship deduction equals that balance exactly."
      }
     },
     {
@@ -112,9 +112,9 @@
      "source": "claude",
      "outcome": "correct",
      "blocked": [],
-     "cost_usd": 0.03162,
-     "latency_s": 3.79,
-     "reason": "The remittance cites INV-100414, which does not exist, so it was matched to Kessler's open INV-100441 (transposed digits), whose open amount ties exactly at 4,270.27.",
+     "cost_usd": 0.03201,
+     "latency_s": 3.92,
+     "reason": "INV-100414 does not exist, and the referenced amount ties exactly to Kessler's open INV-100441 (transposed digits), not to the similar INV-100411 for 11,598.09.",
      "proposal": {
       "customer": "C003",
       "applications": [
@@ -126,7 +126,7 @@
       "deductions": [],
       "on_account": 0.0,
       "needs_review": false,
-      "reason": "The remittance cites INV-100414, which does not exist, so it was matched to Kessler's open INV-100441 (transposed digits), whose open amount ties exactly at 4,270.27."
+      "reason": "INV-100414 does not exist, and the referenced amount ties exactly to Kessler's open INV-100441 (transposed digits), not to the similar INV-100411 for 11,598.09."
      }
     },
     {
@@ -157,9 +157,9 @@
      "source": "claude",
      "outcome": "correct",
      "blocked": [],
-     "cost_usd": 0.03025,
-     "latency_s": 2.18,
-     "reason": "Parent Arbor Industries Holdings paid Arbor Paper Mill's two November invoices, which total exactly 27,220.48.",
+     "cost_usd": 0.02981,
+     "latency_s": 2.05,
+     "reason": "The parent company Arbor Industries Holdings paid for Arbor Paper Mill's two November invoices, which total exactly 27,220.48.",
      "proposal": {
       "customer": "C012",
       "applications": [
@@ -175,7 +175,7 @@
       "deductions": [],
       "on_account": 0.0,
       "needs_review": false,
-      "reason": "Parent Arbor Industries Holdings paid Arbor Paper Mill's two November invoices, which total exactly 27,220.48."
+      "reason": "The parent company Arbor Industries Holdings paid for Arbor Paper Mill's two November invoices, which total exactly 27,220.48."
      }
     },
     {
@@ -184,9 +184,9 @@
      "source": "claude",
      "outcome": "correct",
      "blocked": [],
-     "cost_usd": 0.02978,
-     "latency_s": 2.27,
-     "reason": "Payment plus the 358.33 deduction ties exactly to INV-100311, but customer code DC-17 is not mapped to a standard code.",
+     "cost_usd": 0.03,
+     "latency_s": 2.11,
+     "reason": "Payment plus the 358.33 deduction ties exactly to INV-100311's 11,154.39 open balance, but customer code DC-17 is not mapped to a standard code.",
      "proposal": {
       "customer": "C003",
       "applications": [
@@ -204,7 +204,7 @@
       ],
       "on_account": 0.0,
       "needs_review": true,
-      "reason": "Payment plus the 358.33 deduction ties exactly to INV-100311, but customer code DC-17 is not mapped to a standard code."
+      "reason": "Payment plus the 358.33 deduction ties exactly to INV-100311's 11,154.39 open balance, but customer code DC-17 is not mapped to a standard code."
      }
     }
    ],
@@ -223,11 +223,12 @@
     "hours_today": 250.0,
     "hours_after": 81.2,
     "gross_usd": 8328,
-    "verification_usd": 2706,
+    "saved_usd": 5621,
+    "verification_usd": 1041,
     "model_usd": 56,
     "risk_usd": 0,
     "net_usd": 5565,
-    "value_density": 2.0
+    "value_density": 5.1
    },
    "model_usd_per_item": 0.0299
   },
@@ -396,11 +397,12 @@
     "hours_today": 533.3,
     "hours_after": 200.0,
     "gross_usd": 16912,
-    "verification_usd": 6342,
+    "saved_usd": 10570,
+    "verification_usd": 2114,
     "model_usd": 24,
     "risk_usd": 0,
     "net_usd": 10546,
-    "value_density": 1.7
+    "value_density": 4.9
    },
    "model_usd_per_item": 0.006
   },
@@ -526,6 +528,7 @@
     "hours_today": 300.0,
     "hours_after": 50.0,
     "gross_usd": 10440,
+    "saved_usd": 8700,
     "verification_usd": 1740,
     "model_usd": 15,
     "risk_usd": 0,
@@ -656,11 +659,12 @@
     "hours_today": 50.0,
     "hours_after": 11.2,
     "gross_usd": 1538,
-    "verification_usd": 346,
+    "saved_usd": 1192,
+    "verification_usd": 154,
     "model_usd": 1,
     "risk_usd": 0,
     "net_usd": 1191,
-    "value_density": 3.4
+    "value_density": 7.7
    },
    "model_usd_per_item": 0.004
   },
@@ -850,6 +854,7 @@
     "hours_today": 250.0,
     "hours_after": 25.0,
     "gross_usd": 7690,
+    "saved_usd": 6921,
     "verification_usd": 769,
     "model_usd": 15,
     "risk_usd": 0,
@@ -861,9 +866,9 @@
  },
  "ranking": [
   "quotes",
-  "ap_match",
   "returns",
   "cash_application",
-  "order_inbox"
+  "order_inbox",
+  "ap_match"
  ]
 }

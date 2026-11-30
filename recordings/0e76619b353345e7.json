@@ -1,8 +1,0 @@
-{
- "model": "claude-opus-5-5",
- "text": "{\"customer\": \"C004\", \"applications\": [{\"invoice\": \"INV-108511\", \"amount\": 8371.31}], \"deductions\": [{\"invoice\": \"INV-108511\", \"amount\": 154.72, \"code\": \"DAMAGED\"}], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Payment of 8,371.31 plus the stated 154.72 damaged-goods deduction ties exactly to Northgate's open INV-108511 balance of 8,526.03.\"}",
- "input_tokens": 5967,
- "output_tokens": 232,
- "cost_usd": 0.02851,
- "latency_s": 1.99
-}

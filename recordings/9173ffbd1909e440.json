@@ -1,8 +1,0 @@
-{
- "model": "claude-opus-5-5",
- "text": "{\"customer\": \"C020\", \"applications\": [{\"invoice\": \"INV-134784\", \"amount\": 15895.02}, {\"invoice\": \"INV-134843\", \"amount\": 2868.11}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Remittance POs P54418 and PO93939 match C020 invoices INV-134784 and INV-134843, which together equal the 18,763.13 payment exactly.\"}",
- "input_tokens": 6207,
- "output_tokens": 233,
- "cost_usd": 0.02949,
- "latency_s": 2.02
-}

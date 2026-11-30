@@ -1,8 +1,0 @@
-{
- "model": "claude-opus-5-5",
- "text": "{\"customer\": \"C002\", \"applications\": [{\"invoice\": \"INV-108131\", \"amount\": 17173.51}, {\"invoice\": \"INV-108194\", \"amount\": 16199.79}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Parent Brightwater Foods Inc paid C002's two September invoices, which total exactly 33,373.30.\"}",
- "input_tokens": 5953,
- "output_tokens": 210,
- "cost_usd": 0.02801,
- "latency_s": 1.93
-}

@@ -1,8 +1,0 @@
-{
- "model": "claude-opus-5-5",
- "text": "{\"customer\": \"C024\", \"applications\": [{\"invoice\": \"INV-127585\", \"amount\": 6618.16}], \"deductions\": [], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Redstone Brewing's remittance cites PO P94410, which matches open invoice INV-127585 for exactly 6,618.16.\"}",
- "input_tokens": 6550,
- "output_tokens": 197,
- "cost_usd": 0.03014,
- "latency_s": 3.0
-}

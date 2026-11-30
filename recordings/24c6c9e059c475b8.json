@@ -1,8 +1,0 @@
-{
- "model": "claude-opus-5-5",
- "text": "{\"customer\": \"C024\", \"applications\": [{\"invoice\": \"INV-111547\", \"amount\": 11464.73}], \"deductions\": [{\"invoice\": \"INV-111547\", \"amount\": 789.53, \"code\": \"DAMAGED\"}], \"on_account\": 0.00, \"needs_review\": false, \"reason\": \"Remittance names INV-111547; the 11,464.73 payment plus the 789.53 damaged-goods deduction equals the 12,254.26 open balance.\"}",
- "input_tokens": 5963,
- "output_tokens": 236,
- "cost_usd": 0.02857,
- "latency_s": 2.44
-}
