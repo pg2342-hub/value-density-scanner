@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parent.parent
 REPO = "value-density-scanner"
 
 PAGE_CSS = """
-.board{margin:32px 0 0;border:1px solid var(--rule);border-radius:16px;background:#fbfaf6;overflow:hidden;scroll-margin-top:24px}
+.board{margin:32px 0 0;border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;overflow:hidden;scroll-margin-top:24px}
 .bar-top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:16px 24px;border-bottom:1px solid var(--rule)}
 .bar-top .seg{margin:0}
 .cap{margin:0;color:var(--ink-2);font-size:14px}
@@ -47,7 +47,7 @@ PAGE_CSS = """
 .hint{margin:0;color:var(--ink-2);font-size:14px}
 .legend .rules{background:var(--rule-soft);border-color:var(--rule)}
 .legend .over{background:repeating-linear-gradient(45deg,var(--paper) 0 3px,var(--rule) 3px 5px);border-color:var(--ink-2)}
-.chart{border:1px solid var(--rule);border-radius:16px;background:#fbfaf6;padding:16px 18px}
+.chart{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:16px 18px}
 .chart svg{display:block;width:100%;height:auto}
 .chart text{font-family:var(--sans);fill:var(--ink-2);font-size:12px;font-variant-numeric:tabular-nums}
 .chart .big{font-family:var(--serif);fill:var(--ink);font-size:17px}
